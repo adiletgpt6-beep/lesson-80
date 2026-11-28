@@ -12,7 +12,7 @@
  "fps": 30,
  "width": 1920,
  "height": 1080,
- "durationInFrames": 52090,
+ "durationInFrames": 52060,
  "plannedFrames": 54000,
  "timing_note": "estimate unless beat.timing == 'audio'; blocked lines absent or replaced ([ПЕД])",
  "stats": {
@@ -104,13 +104,13 @@
    "id": "h11",
    "title": "Зикр жыйыны жана жакшы ниет",
    "from": 43351,
-   "frames": 5823,
+   "frames": 5793,
    "planned_seconds": 200
   },
   {
    "id": "h12",
    "title": "Жыйынтык жана дуба",
-   "from": 49174,
+   "from": 49144,
    "frames": 2916,
    "planned_seconds": 110
   }
@@ -3872,7 +3872,7 @@
     "Бектур кумурасындагы тыйындарды санап, мечитке садака салууну ниет кылат"
    ],
    "from": 47514,
-   "frames": 1660,
+   "frames": 1630,
    "beats": [
     {
      "key": "h11-s04#0",
@@ -3964,7 +3964,7 @@
      "speaker": null,
      "text": "Бектур тыйындарды садака кутусуна салат; кутунун үстүндө жылдызча жанат",
      "from": 1540,
-     "frames": 120,
+     "frames": 90,
      "timing": "fixed",
      "audio": null
     }
@@ -3991,7 +3991,7 @@
     "Сегиз жылдыз бирден жаркырайт",
     "балдар кол чабышат"
    ],
-   "from": 49174,
+   "from": 49144,
    "frames": 1576,
    "beats": [
     {
@@ -4109,7 +4109,7 @@
    "animation": [
     "Устаз жана балдар колдорун жайып дуба кылышат"
    ],
-   "from": 50750,
+   "from": 50720,
    "frames": 1340,
    "beats": [
     {

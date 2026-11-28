@@ -4,8 +4,8 @@
 
 ## Уроки 010 и 011 — Studio VID-005 (Issue #14)
 
-Шестой урок устаза (запись 1:30:51) → два самостоятельных урока: **010 «Аллахка эч нерсе окшобойт: Аллахтын алты заты сыпаты»** (29:15) и
-**011 «Аллах угат, көрөт, билет: сегиз субути сыпат жана сооп»** (28:56). Статус — [lessons/VID-005/STATUS.md](lessons/VID-005/STATUS.md),
+Шестой урок устаза (запись 1:30:51) → два самостоятельных урока: **010 «Аллахка эч нерсе окшобойт: Аллахтын алты заты сыпаты»** (29:13) и
+**011 «Аллах угат, көрөт, билет: сегиз субути сыпат жана сооп»** (28:55). Статус — [lessons/VID-005/STATUS.md](lessons/VID-005/STATUS.md),
 производство — [production/lesson-010-011/HANDOFF.md](production/lesson-010-011/HANDOFF.md), отчёт — [production/lesson-010-011/REPORT.md](production/lesson-010-011/REPORT.md).
 
 ## Уроки 008 и 009 — Studio VID-004 (Issue #10)
@@ -29,8 +29,8 @@
 | 007 | Жан дүйнө кантип өсөт? Ыймандын 11 тепкичи | VID-003 | 28:35 | [lesson-007-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-007-final) | `lessons/R07` |
 | 008 | Аллах — Жалгыз: таухид жана Ыклас сүрөсү | VID-004 (Issue #10) | 31:12 | [lesson-008-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-008-final) | `lessons/R08`, `production/lesson-008-009` |
 | 009 | Убакыт жана ийгиликтин төрт ачкычы: Аср сүрөсү | VID-004 | 28:24 | [lesson-009-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-009-final) | `lessons/R09` |
-| 010 | Аллахка эч нерсе окшобойт: Аллахтын алты заты сыпаты | VID-005 (Issue #14) | 29:15 | [lesson-010-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-010-final) | `lessons/R10`, `production/lesson-010-011` |
-| 011 | Аллах угат, көрөт, билет: сегиз субути сыпат жана сооп | VID-005 | 28:56 | [lesson-011-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-011-final) | `lessons/R11` |
+| 010 | Аллахка эч нерсе окшобойт: Аллахтын алты заты сыпаты | VID-005 (Issue #14) | 29:13 | [lesson-010-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-010-final) | `lessons/R10`, `production/lesson-010-011` |
+| 011 | Аллах угат, көрөт, билет: сегиз субути сыпат жана сооп | VID-005 | 28:55 | [lesson-011-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-011-final) | `lessons/R11` |
 
 Темы обложек — `shared/lesson-cover/lessons/001–011.json` (один шаблон для всех 80 уроков).
 **О «003»:** опубликованный урок 003 — «Таза жүрөк» из VID-002 (`lessons/R03`). Папка `lessons/003` — внутренний
