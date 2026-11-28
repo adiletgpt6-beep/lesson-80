@@ -37,3 +37,9 @@ VID-005 (Issue #14) сделать два самостоятельных уро�
 - ElevenLabs: ключ без права `user_read` (баланс не читается API), но генерация работает; потрачено 872 (ASR) + 916 (тест) +
   6 771 (массовая озвучка) + ≈490 (обратная проверка) кредитов.
 - OpenAI audio API: `credit_balance_exhausted`. PyTorch-колёса недоступны → локальная MMS не ставится; вместо неё Scribe.
+
+## 5. Выдача (2026-11-28)
+Релизы [lesson-010-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-010-final) (00:29:13) и
+[lesson-011-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-011-final) (00:28:55); страницы просмотра
+[010](https://claude.ai/artifact/P6MdsW2NvbrSkgSyxQoUe3), [011](https://claude.ai/artifact/NLe4J1shT7gU96kNDAvBbb) (приватные; плеер
+собирается `production/lesson-010-011/watch_page.py` из MP4 релиза). Проверки — REPORT.md.
