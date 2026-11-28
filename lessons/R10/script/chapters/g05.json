@@ -1,0 +1,116 @@
+{
+ "id": "g05",
+ "title_ky": "1. Вужуд — Аллах бар",
+ "planned_seconds": 100,
+ "source_ideas": [
+  "K17"
+ ],
+ "scenes": [
+  {
+   "id": "g05-s01",
+   "title_ky": "Аллах бар болгону үчүн аалам бар",
+   "setting": "класс, доска",
+   "camera": "доска ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "1. ВУЖУД = Аллах БАР",
+    "Аллах бар → аалам бар"
+   ],
+   "animation": [
+    "Биринчи жылдыз жанат",
+    "устаз «ВУЖУД» деп жазат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Биринчи заты сыпат — Важибул-вужуд. Кыскасы — Вужуд.",
+     "source": [
+      "K17 00:08:15–00:08:56"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кайталагылачы: Вужуд!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Вужуд!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Вужуд — Аллахтын бар болушу. Аллахтын бар болушу — важип, башкача айтканда, сөзсүз.",
+     "source": [
+      "K17 00:08:15–00:08:56"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах болбосо, бул аалам болбойт эле. Эч нерсе болбойт эле.",
+     "source": [
+      "K17 00:08:15–00:08:56"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах бар болгондуктан бул аалам бар.",
+     "source": [
+      "K17 00:08:15–00:08:56"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бектур, сенин дептериңде сүрөт бар. Аны ким тарткан?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Мен өзүм тарттым!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мына! Сүрөт бар болсо — аны тарткан бар. Бул кооз аалам бар болсо — аны жараткан Аллах бар.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "visual",
+     "seconds": 3.0,
+     "description": "Биринчи жылдыз «ВУЖУД» деген жазуу менен жаркырайт"
+    }
+   ]
+  }
+ ]
+}

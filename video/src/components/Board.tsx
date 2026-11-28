@@ -38,7 +38,7 @@ export const StarStrip: React.FC<{ chapter: string; sparkle: number; frame: numb
   const lit = starsLit[chapter] ?? 0;
   const strip = stripFor(chapter);
   const n = strip.labels.length;
-  const gap = n <= 5 ? 190 : n <= 6 ? 168 : 88;
+  const gap = n <= 5 ? 190 : n <= 6 ? 168 : n <= 8 ? 130 : 88;
   const x0 = BOARD.x + BOARD.w / 2 - ((n - 1) * gap) / 2;
   return (
     <g transform={`translate(${x0} ${BOARD.y + 58})`}>
