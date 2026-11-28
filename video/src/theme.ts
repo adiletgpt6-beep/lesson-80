@@ -37,12 +37,16 @@ export const starsLit: Record<string, number> = {
   // lesson 008: four sides of tawhid/Ikhlas; lesson 009: four keys of surah al-Asr
   c00: 0, c01: 0, c02: 1, c03: 1, c04: 2, c05: 3, c06: 3, c07: 3, c08: 4, c09: 4, c10: 4, c11: 4, c12: 4,
   d00: 0, d01: 0, d02: 0, d03: 1, d04: 2, d05: 3, d06: 4, d07: 4, d08: 4, d09: 4, d10: 4, d11: 4, d12: 4, d13: 4, d14: 4, d15: 4,
+  // lesson 010: six essential attributes (g05 = 1st … g11 = 6th); lesson 011: eight affirmative attributes (h01 … h08)
+  g00: 0, g01: 0, g02: 0, g03: 0, g04: 0, g05: 1, g06: 2, g07: 3, g08: 3, g09: 4, g10: 5, g11: 6, g12: 6,
+  h00: 0, h01: 1, h02: 2, h03: 3, h04: 4, h05: 5, h06: 6, h07: 7, h08: 8, h09: 8, h10: 8, h11: 8, h12: 8,
   b00: 0, b01: 1, b02: 2, b03: 4, b04: 5, b05: 6, b06: 7, b07: 8, b08: 9, b09: 10, b10: 11, b11: 11, b12: 11, b13: 11,
 };
 // Chapters whose first scene lights a new star (sparkle animation).
 export const newStarChapters = new Set(["ch03", "ch06", "ch07", "ch09", "ch13", "a01", "a02", "a03", "a04", "a05", "a06",
   "b01", "b02", "b03", "b04", "b05", "b06", "b07", "b08", "b09", "b10",
-  "c02", "c04", "c05", "c08", "d03", "d04", "d05", "d06"]);
+  "c02", "c04", "c05", "c08", "d03", "d04", "d05", "d06",
+  "g05", "g06", "g07", "g09", "g10", "g11", "h01", "h02", "h03", "h04", "h05", "h06", "h07", "h08"]);
 
 export const STAR_LABELS = ["ТААНУУ", "СҮЙҮҮ", "ИБАДАТ", "ЖАКШЫЛЫК", "КЫЙЫНЧЫЛЫК"];
 
@@ -52,6 +56,8 @@ export const stripFor = (chapter: string): Strip => {
   if (/^a\d\d$/.test(chapter)) return { kind: "pillar", labels: ["АЛЛАХ", "ПЕРИШТЕ", "КИТЕП", "ПАЙГАМБАР", "ТАГДЫР", "АКЫРЕТ"] };
   if (/^c\d\d$/.test(chapter)) return { kind: "star", labels: ["ЖАРАТУУЧУ", "ИБАДАТ", "ЫСЫМДАР", "ЫКЛАС"] };
   if (/^d\d\d$/.test(chapter)) return { kind: "key", labels: ["ЫЙМАН", "АМАЛ", "АКЫЙКАТ", "САБЫР"] };
+  if (/^g\d\d$/.test(chapter)) return { kind: "star", labels: ["ВУЖУД", "КЫДАМ", "БАКА", "ВАХДАНИЯ", "ОКШОШУ ЖОК", "КЫЯМ"] };
+  if (/^h\d\d$/.test(chapter)) return { kind: "star", labels: ["ХАЯТ", "ИЛИМ", "САМЪ", "БАСАР", "КУДРАТ", "ИРАДА", "КАЛАМ", "ТАКВИН"] };
   if (/^b\d\d$/.test(chapter)) return { kind: "step", labels: Array.from({ length: 11 }, (_, i) => String(i + 1)) };
   return { kind: "star", labels: STAR_LABELS };
 };

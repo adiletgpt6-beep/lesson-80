@@ -103,3 +103,5 @@ import { boardPlans67 } from "./boardPlans67";
 Object.assign(boardPlans, boardPlans67);
 import { boardPlans89 } from "./boardPlans89";
 Object.assign(boardPlans, boardPlans89);
+import { boardPlans1011 } from "./boardPlans1011";
+Object.assign(boardPlans, boardPlans1011);

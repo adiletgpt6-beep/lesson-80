@@ -1,0 +1,226 @@
+{
+ "id": "g12",
+ "title_ky": "Кайталоо",
+ "planned_seconds": 140,
+ "source_ideas": [
+  "K16",
+  "K17",
+  "K18",
+  "K21",
+  "K40",
+  "K49",
+  "K52"
+ ],
+ "scenes": [
+  {
+   "id": "g12-s01",
+   "title_ky": "Алты жылдыз",
+   "setting": "класс, доска",
+   "camera": "доска ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "1. ВУЖУД — бар",
+    "2. КЫДАМ — башталышы жок",
+    "3. БАКА — аягы жок",
+    "4. ВАХДАНИЯ — жалгыз",
+    "5. МУХАЛАФА — окшошу жок",
+    "6. КЫЯМ — Өзүнөн-өзү бар"
+   ],
+   "animation": [
+    "Алты жылдыз бирден жаркырайт",
+    "балдар кол чабышат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кана, балдар, бүгүнкү алты жылдызды кайталайлы!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Биринчиси — Вужуд: Аллах бар. Ал болбосо, эч нерсе болмок эмес.",
+     "source": [
+      "K17 00:08:15–00:08:56"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Экинчиси — Кыдам: Аллахтын башталышы жок!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Туура. Үчүнчүсү — Бака: Аллахтын аягы жок, Ал түбөлүк.",
+     "source": [
+      "K21 00:11:41–00:12:30"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Төртүнчүсү — Вахдания: Аллах Жалгыз!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азамат! Бешинчиси — Мухалафатун лил-хавадис: Аллах эч бир жаратылганга окшобойт.",
+     "source": [
+      "K49 00:30:37–00:31:52"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Алтынчысы — Кыямун бинафсихи: Аллах Өзүнөн-өзү бар, эч кимге муктаж эмес.",
+     "source": [
+      "K52 00:32:40–00:33:17"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул алтоо — заты сыпаттар. Аллахтын Өзүнө гана таандык.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "visual",
+     "seconds": 3.0,
+     "description": "Алты жылдыз тең жанып, балдар кол чабышат"
+    }
+   ]
+  },
+  {
+   "id": "g12-s02",
+   "title_ky": "Үй тапшырма",
+   "setting": "класс, доска",
+   "camera": "устаз ири план → балдарга",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "Үй тапшырма: 1) алты сыпатты үйдөгүлөргө айт",
+    "2) тилегиңди Аллахтан сура",
+    "3) Аллахтын бир жаратканын карап «Субханаллах» де"
+   ],
+   "animation": [
+    "Устаз үч жылдызча тартып, ар бирине тапшырма жазат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Үйгө үч тапшырма бар.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Биринчиси: бүгүнкү алты сыпатты ата-энеңерге, бир туугандарыңарга айтып бергиле.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Экинчиси: бир нерсе керек болсо, дубаңды Аллахка гана кылгыла.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Үчүнчүсү: асманды, гүлдү, кумурсканы карап, «Субханаллах» дегиле — Аллахтын улуулугун эстейли.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Мен кумурсканы карайм!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Мен апама алты жылдызды айтып берем!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кийинки сабакта Аллахтын сегиз субути сыпатын үйрөнөбүз: Аллах угат, көрөт, билет, сүйлөйт… Абдан кызыктуу болот.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Субханака ла ильма лана илла ма алламтана, иннака антал-Алимул-Хаким».",
+     "source": [
+      "K01 00:01:02–00:01:27"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах баарыбыздан ыраазы болсун. Көрүшкөнчө, балдар! Ассалому алейкум!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Ваалейкум ассалам, устаз!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "visual",
+     "seconds": 3.0,
+     "description": "Устаз менен балдар кол булгалап коштошушат"
+    }
+   ]
+  }
+ ]
+}

@@ -9,7 +9,11 @@ export type CutawayId =
   // lessons 008 / 009 (Studio VID-004)
   | "junkStorm" | "heartBody" | "phoneApps" | "earthSun" | "kaabaNight" | "desertStone" | "camelRock" | "boatRudders" | "lightSpeed"
   | "worldMap" | "mountainAsk" | "scaleHeart" | "dayCycle" | "sandCastle" | "familyCar" | "grandpaWill" | "grandpaChest" | "studyNight" | "oldHouse"
-  | "taxiRoad" | "horseBag";
+  | "taxiRoad" | "horseBag"
+  // lessons 010 / 011 (Studio VID-005)
+  | "ragTree" | "sunMoon" | "rainBread" | "ridwanTree" | "starsFade" | "antGrain" | "whaleSea" | "motherHearts" | "villageCity" | "nightMosque"
+  | "zikrLight" | "earthLights" | "movingTruck" | "library" | "honkStreet" | "whisperDua" | "fogNight" | "seedSoil" | "bigStars" | "socksLetter"
+  | "forkPath" | "mountNight" | "inkSea" | "phoneStars" | "coinBox" | "clinic";
 
 export const visualCutaways: Record<string, CutawayId> = {
   "ch01-s01#1": "nature",
@@ -76,11 +80,14 @@ import dataR06 from "../timeline-R06.json";
 import dataR07 from "../timeline-R07.json";
 import dataR08 from "../timeline-R08.json";
 import dataR09 from "../timeline-R09.json";
+import dataR10 from "../timeline-R10.json";
+import dataR11 from "../timeline-R11.json";
 import { visual67, scene67, line67 } from "./scenePlan67";
 import { visual89, scene89, line89 } from "./scenePlan89";
+import { visual1011, scene1011, line1011 } from "./scenePlan1011";
 type B = { key: string; type: string; text: string };
 export const starBeats = new Set(
-  [data, dataR04, dataR05, dataR06, dataR07, dataR08, dataR09].flatMap((d) => (d as unknown as { scenes: { beats: B[] }[] }).scenes).flatMap((s) => s.beats)
+  [data, dataR04, dataR05, dataR06, dataR07, dataR08, dataR09, dataR10, dataR11].flatMap((d) => (d as unknown as { scenes: { beats: B[] }[] }).scenes).flatMap((s) => s.beats)
     .filter((b) => b.type === "visual" && /жылдыз/i.test(b.text) && /жан|жаркыра|жылт/i.test(b.text)).map((b) => b.key),
 );
 
@@ -92,3 +99,7 @@ Object.assign(lineCutaways, line67);
 Object.assign(visualCutaways, visual89);
 Object.assign(sceneCutaways, scene89);
 Object.assign(lineCutaways, line89);
+// lessons 010 / 011: production/lesson-010-011/cutaways.py
+Object.assign(visualCutaways, visual1011);
+Object.assign(sceneCutaways, scene1011);
+Object.assign(lineCutaways, line1011);

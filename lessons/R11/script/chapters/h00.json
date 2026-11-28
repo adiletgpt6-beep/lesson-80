@@ -1,0 +1,118 @@
+{
+ "id": "h00",
+ "title_ky": "Ачылыш",
+ "planned_seconds": 110,
+ "source_ideas": [
+  "K60"
+ ],
+ "scenes": [
+  {
+   "id": "h00-s01",
+   "title_ky": "Салам, достор!",
+   "setting": "класс, доска",
+   "camera": "жалпы план → орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "ЗАТЫ СЫПАТТАР — 6 ✓",
+    "бүгүн: СУБУТИ СЫПАТТАР — 8"
+   ],
+   "animation": [
+    "Устаз кол булгалап учурашат",
+    "балдар жылмайып кол булгалашат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ассалому алейкум, балдар!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Ваалейкум ассалам, устаз!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сабакты Аллахтын аты менен баштайлы: Бисмиллахир рахманир рахим.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Өткөн сабакта Аллахтын алты заты сыпатын үйрөндүк. Ким эстейт?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Вужуд — Аллах бар! Кыдам — башталышы жок! Бака — аягы жок!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Вахдания — Аллах Жалгыз! Мухалафатун лил-хавадис — эч нерсеге окшобойт! Кыямун бинафсихи — Өзүнөн-өзү бар!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азаматсыңар! Алтоону тең эстеп калыпсыңар.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Булар — заты сыпаттар. Эми кийинкиси — субути сыпаттар.",
+     "source": [
+      "K60 00:38:44–00:38:51"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Субути сыпаттар — сегизөө. Доскадагы сегиз жылдызды көрдүңөрбү? Ар бирин үйрөнгөн сайын бирден жанат.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Экрандын алдындагы балдар, силер да санап тургула: бүгүн сегиз жылдыз жандырабыз!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "visual",
+     "seconds": 3.0,
+     "description": "Доскада сегиз бош жылдыз пайда болуп, жылт-жылт этет"
+    }
+   ]
+  }
+ ]
+}
