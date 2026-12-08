@@ -33,7 +33,14 @@
 вставок и параметры `caption`/`noMecca` у `WorldMap` (по умолчанию поведение прежних уроков не меняется).
 
 ## 4. Ресурсы на 2026-12-08
-- ElevenLabs (тариф creator, MCP `account_get_usage`): израсходовано 28 094 из 121 257 → остаток **93 163**. При первом замере
+- ElevenLabs (тариф creator, MCP `account_get_usage`): израсходовано 28 193 из 121 257 → остаток **93 064**. При первом замере
   в этом цикле (после ASR) было 7 805. Озвучка: тест 2 443 + массовая 7 513 + 8 158 + перезапись хоров 32; обратная
   проверка Scribe — остальное.
 - OpenAI / MMS не использовались.
+
+## 5. Выдача (2026-12-08)
+Релизы [lesson-012-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-012-final) (00:33:04) и
+[lesson-013-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-013-final) (00:33:25); страницы просмотра
+[012](https://claude.ai/artifact/F9ZBn8xS7DcdFfDLETyaP5), [013](https://claude.ai/artifact/6gfzfAWEK6h9dUw6Yh2XH2) (приватные; плеер
+собирается `production/lesson-012-013/watch_page.py` из MP4 релиза). Проверки — REPORT.md. Если CI долго не получает раннер —
+запасной локальный рендер `production/lesson-012-013/local_render.sh` (≈8–10 кадров/с на 4 ядрах).
