@@ -1,0 +1,4892 @@
+{
+ "lesson": {
+  "id": "R12",
+  "number": 12,
+  "title": "Ыйман — Аллах менен байланыш",
+  "subtitle": "Таза жүрөк жана чыныгы бакыт",
+  "opening_scene": "i00-s01",
+  "final_scene": "i16-s02",
+  "cover": true,
+  "topic": "Ыйман — Аллах менен байланыш: таза жүрөк жана чыныгы бакыт"
+ },
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "durationInFrames": 59527,
+ "plannedFrames": 54000,
+ "timing_note": "estimate unless beat.timing == 'audio'; blocked lines absent or replaced ([ПЕД])",
+ "stats": {
+  "lines": 268,
+  "audio": 268,
+  "estimate": 0,
+  "replaced": 0,
+  "dropped_scenes": []
+ },
+ "chapters": [
+  {
+   "id": "i00",
+   "title": "Ачылыш",
+   "from": 0,
+   "frames": 2375,
+   "planned_seconds": 100
+  },
+  {
+   "id": "i01",
+   "title": "Ыйман деген эмне?",
+   "from": 2375,
+   "frames": 3462,
+   "planned_seconds": 150
+  },
+  {
+   "id": "i02",
+   "title": "Ички дүйнө күчтүү",
+   "from": 5837,
+   "frames": 1794,
+   "planned_seconds": 110
+  },
+  {
+   "id": "i03",
+   "title": "Дуба — жүрөктүн байланышы",
+   "from": 7631,
+   "frames": 4604,
+   "planned_seconds": 200
+  },
+  {
+   "id": "i04",
+   "title": "Бакыт кайда жашайт?",
+   "from": 12235,
+   "frames": 4991,
+   "planned_seconds": 260
+  },
+  {
+   "id": "i05",
+   "title": "Чыныгы бакыттын ачкычы",
+   "from": 17226,
+   "frames": 2476,
+   "planned_seconds": 160
+  },
+  {
+   "id": "i06",
+   "title": "Беш убак байланыш",
+   "from": 19702,
+   "frames": 4481,
+   "planned_seconds": 300
+  },
+  {
+   "id": "i07",
+   "title": "Пайгамбардын жана сахабалардын ыйманы",
+   "from": 24183,
+   "frames": 3004,
+   "planned_seconds": 180
+  },
+  {
+   "id": "i08",
+   "title": "Жүрөктө кимге орун?",
+   "from": 27187,
+   "frames": 3375,
+   "planned_seconds": 230
+  },
+  {
+   "id": "i09",
+   "title": "Чынчыл жана кичипейил жүрөк",
+   "from": 30562,
+   "frames": 2297,
+   "planned_seconds": 170
+  },
+  {
+   "id": "i10",
+   "title": "Зикир — жүрөктүн тынчтыгы",
+   "from": 32859,
+   "frames": 5440,
+   "planned_seconds": 290
+  },
+  {
+   "id": "i11",
+   "title": "Тилден эмес — жүрөктөн",
+   "from": 38299,
+   "frames": 3929,
+   "planned_seconds": 220
+  },
+  {
+   "id": "i12",
+   "title": "Чынчылдык көз көргөндөн башталат",
+   "from": 42228,
+   "frames": 4840,
+   "planned_seconds": 300
+  },
+  {
+   "id": "i13",
+   "title": "Намаз — жүрөктүн машыгуусу",
+   "from": 47068,
+   "frames": 2831,
+   "planned_seconds": 220
+  },
+  {
+   "id": "i14",
+   "title": "Текеберлик белгиси",
+   "from": 49899,
+   "frames": 2393,
+   "planned_seconds": 200
+  },
+  {
+   "id": "i15",
+   "title": "Жүрөк — денебиздин падышасы",
+   "from": 52292,
+   "frames": 4132,
+   "planned_seconds": 250
+  },
+  {
+   "id": "i16",
+   "title": "Корутунду",
+   "from": 56424,
+   "frames": 3103,
+   "planned_seconds": 200
+  }
+ ],
+ "scenes": [
+  {
+   "id": "i00-s01",
+   "chapter": "i00",
+   "chapterTitle": "Ачылыш",
+   "title": "Салам, достор!",
+   "setting": "класс, доска",
+   "camera": "жалпы план → орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "бүгүн: ЫЙМАН = АЛЛАХ МЕНЕН БАЙЛАНЫШ",
+    "жүрөк ♥ — таза болсун"
+   ],
+   "animation": [
+    "Устаз кол булгалап учурашат",
+    "балдар жылмайып кол булгалашат"
+   ],
+   "from": 0,
+   "frames": 2375,
+   "beats": [
+    {
+     "key": "i00-s01#cover",
+     "type": "cover",
+     "speaker": null,
+     "text": "80 САБАКТЫН 12-САБАГЫ · Ыйман — Аллах менен байланыш: таза жүрөк жана чыныгы бакыт",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "i00-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ассалому алейкум, балдар!",
+     "from": 90,
+     "frames": 69,
+     "timing": "audio",
+     "audio": "ch00-s01_1_43891c4c4ba288b1.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i00-s01#1",
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Ваалейкум ассалам, устаз!",
+     "from": 159,
+     "frames": 95,
+     "timing": "audio",
+     "audio": "ch00-s01_2_f367e1a255bca5da.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i00-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сабакты периштелердин кооз дубасы менен баштайлы: «Субханака ла ильма лана илла ма алламтана, иннака антал-Алимул-Хаким».",
+     "from": 254,
+     "frames": 330,
+     "timing": "audio",
+     "audio": "i00-s01_2_485dee3007e71400.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i00-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мааниси: «Оо, Аллах, Сен Улуксуң! Сен үйрөткөндөн башка биз эч нерсе билбейбиз. Сен — Билүүчү, Даанасың». Бул — Бакара сүрөсүнүн отуз экинчи аяты.",
+     "from": 584,
+     "frames": 433,
+     "timing": "audio",
+     "audio": "i00-s01_3_2878a49c98193d70.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i00-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кана, эстейличи: өткөн сабактарда Аллахтын сыпаттарын үйрөндүк. Аллах угат, көрөт, билет.",
+     "from": 1017,
+     "frames": 272,
+     "timing": "audio",
+     "audio": "i00-s01_4_c7b7f0d929c00d50.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i00-s01#5",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Аллахка эч нерсе окшобойт, устаз!",
+     "from": 1289,
+     "frames": 126,
+     "timing": "audio",
+     "audio": "i00-s01_5_50715a7eba574f8f.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i00-s01#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азамат, Айзада! Бүгүн болсо абдан маанилүү бир суроо коёбуз: ыйман деген эмне?",
+     "from": 1415,
+     "frames": 239,
+     "timing": "audio",
+     "audio": "i00-s01_6_328c87d2f4e79495.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i00-s01#7",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз бүгүн аны бир сөз менен түшүндүрөт: ыйман — бул байланыш. Аллах менен болгон байланыш.",
+     "from": 1654,
+     "frames": 250,
+     "timing": "audio",
+     "audio": "i00-s01_7_7334c09b6cd3fdd0.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i00-s01#8",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Байланыш? Телефондогу байланыш сыяктуубу?",
+     "from": 1904,
+     "frames": 133,
+     "timing": "audio",
+     "audio": "i00-s01_8_17cea2383701fa0d.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i00-s01#9",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Экрандын алдындагы балдар, силер да биз менен кошо ойлонгула. Суроо берсем, үйдөн жооп бергиле, макулбу?",
+     "from": 2037,
+     "frames": 248,
+     "timing": "audio",
+     "audio": "i00-s01_9_77d253b57248d94f.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i00-s01#10",
+     "type": "visual",
+     "speaker": null,
+     "text": "Доскада «ЫЙМАН = БАЙЛАНЫШ» деп жазылат, жанында жүрөк тартылат",
+     "from": 2285,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "i01-s01",
+   "chapter": "i01",
+   "chapterTitle": "Ыйман деген эмне?",
+   "title": "Абсолюттук Күчкө байлоо",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "ЫЙМАН = жүрөктү АЛЛАХКА байлоо",
+    "ааламды кармап турган — АЛЛАХ"
+   ],
+   "animation": [
+    "Устаз доскага жүрөк тартып, андан жогору карай жип сызат"
+   ],
+   "from": 2375,
+   "frames": 1218,
+   "beats": [
+    {
+     "key": "i01-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Ыйман деген эмне?",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 1
+    },
+    {
+     "key": "i01-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ыйман деген эмне? Ар бирибиздин ичибизде сезимдер бар.",
+     "from": 90,
+     "frames": 148,
+     "timing": "audio",
+     "audio": "i01-s01_0_287fc749df542234.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i01-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ыйман — ошол эң күчтүү сезимибизди, жүрөгүбүздү Аллахка байлоо.",
+     "from": 238,
+     "frames": 196,
+     "timing": "audio",
+     "audio": "i01-s01_1_f302e6bc4bd19242.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i01-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бүт ааламды ким кармап турат? Асманды, жерди, күндү, жылдыздарды?",
+     "from": 434,
+     "frames": 226,
+     "timing": "audio",
+     "audio": "i01-s01_2_c2b8c34d56d8e120.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i01-s01#3",
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Аллах!",
+     "from": 660,
+     "frames": 63,
+     "timing": "audio",
+     "audio": "ch08-s02_5_3967c38d1237ff48.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i01-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Туура. Бүт ааламды Аллах кармап турат. Андан күчтүү эч ким жок.",
+     "from": 723,
+     "frames": 196,
+     "timing": "audio",
+     "audio": "i01-s01_4_963bafd9798d9a07.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i01-s01#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошон үчүн ыйман — эң күчтүү Ээге жүрөгүңдү байлоо. Жүрөк ошондо бекем болот.",
+     "from": 919,
+     "frames": 239,
+     "timing": "audio",
+     "audio": "i01-s01_5_dfdd44bc966d4fe5.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i01-s01#6",
+     "type": "pause",
+     "speaker": null,
+     "text": "балдар ойлонот",
+     "from": 1158,
+     "frames": 60,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "i01-s02",
+   "chapter": "i01",
+   "chapterTitle": "Ыйман деген эмне?",
+   "title": "Коркпойбуз",
+   "setting": "асман: комета жана жер",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "«Аларды сактоо Аны чарчатпайт» — Бакара, 255",
+    "✓ коркпойбуз — Аллахка таянабыз"
+   ],
+   "animation": [
+    "Космосто комета учуп өтөт, жер шары тынч айланат"
+   ],
+   "from": 3593,
+   "frames": 2244,
+   "beats": [
+    {
+     "key": "i01-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошон үчүн коркпой, кыжалат болбой жашагыла, дейт устаз.",
+     "from": 0,
+     "frames": 155,
+     "timing": "audio",
+     "audio": "i01-s02_0_f2b194059c2658bd.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i01-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кээде жаңылыктан угабыз: «Комета учуп келе жатат экен», «асманда мындай болуп кетет экен». Эл дүрбөлөңгө түшөт.",
+     "from": 155,
+     "frames": 258,
+     "timing": "audio",
+     "audio": "i01-s02_1_535aa0632d14ab25.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i01-s02#2",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Устаз, мен да бир жолу укканда коркуп кеткем…",
+     "from": 413,
+     "frames": 143,
+     "timing": "audio",
+     "audio": "i01-s02_2_0f57affd13dd0043.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i01-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Түшүнөм, Айзада. Бирок эстегин: ааламдын Ээси уктабайт, чарчабайт.",
+     "from": 556,
+     "frames": 200,
+     "timing": "audio",
+     "audio": "i01-s02_3_e8ec885c5ab78312.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i01-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда Аятул-Курсиде мындай дейт: «Ва сиъа курсийюхус-самавати вал-ард, ва ла йаудухуу хифзухума, ва хувал-Алийюл-Азым».",
+     "from": 756,
+     "frames": 354,
+     "timing": "audio",
+     "audio": "i01-s02_4_39b709c065821f0a.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i01-s02#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мааниси: «Анын Курсийи асмандар менен жерди камтыйт. Аларды сактоо Аны чарчатпайт. Ал — Бийик, Улуу».",
+     "from": 1110,
+     "frames": 323,
+     "timing": "audio",
+     "audio": "i01-s02_5_396891aeccdee7c7.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i01-s02#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бардыгын коргоп, сактап, ар бирин өз жолунда айлантып туруу Аллахты эч кыйнабайт.",
+     "from": 1433,
+     "frames": 232,
+     "timing": "audio",
+     "audio": "i01-s02_6_d991026985c7e46e.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i01-s02#7",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул — Бакара сүрөсүнүн эки жүз элүү бешинчи аяты, Аятул-Курси.",
+     "from": 1665,
+     "frames": 176,
+     "timing": "audio",
+     "audio": "i01-s02_7_4bd6a516e1f3924b.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i01-s02#8",
+     "type": "visual",
+     "speaker": null,
+     "text": "Комета жер шарынан алыс учуп өтөт; жер тынч айланат, жылдыздар жымыңдайт",
+     "from": 1841,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "i01-s02#9",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Анда биз коркпойбуз! Аллахка таянабыз!",
+     "from": 1961,
+     "frames": 128,
+     "timing": "audio",
+     "audio": "i01-s02_9_8985e562c5bea049.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i01-s02#10",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мына ушул — ыймандын биринчи пайдасы: жүрөк тынч болот.",
+     "from": 2089,
+     "frames": 155,
+     "timing": "audio",
+     "audio": "i01-s02_10_5aa9b6f75fd1d37b.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i02-s01",
+   "chapter": "i02",
+   "chapterTitle": "Ички дүйнө күчтүү",
+   "title": "Он жана токсон",
+   "setting": "деңиздеги муз тоо",
+   "camera": "жалпы план → суу астына",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "СЫРТЫБЫЗ — 10",
+    "ИЧИБИЗ — 90",
+    "жүрөк · акыл · сезим"
+   ],
+   "animation": [
+    "Камера суунун үстүндөгү кичинекей муз тоодон суу астындагы чоң бөлүгүнө түшөт"
+   ],
+   "from": 5837,
+   "frames": 1794,
+   "beats": [
+    {
+     "key": "i02-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Ички дүйнө күчтүү",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 2
+    },
+    {
+     "key": "i02-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Байланыш кантип түзүлөт? Жүрөк жана акыл аркылуу.",
+     "from": 90,
+     "frames": 145,
+     "timing": "audio",
+     "audio": "i02-s01_0_a06e32b1d3661809.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i02-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Дүйнөдө Аллахка ишенген адамдар да бар, ишенбеген адамдар да бар.",
+     "from": 235,
+     "frames": 167,
+     "timing": "audio",
+     "audio": "i02-s01_1_90965dcca93a94ce.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i02-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз мындай салыштырат: адамдын сырткы нерсесинен ички нерсеси алда канча күчтүү.",
+     "from": 402,
+     "frames": 217,
+     "timing": "audio",
+     "audio": "i02-s01_2_558c43a815a170ef.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i02-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мисалы, жүздүн ону — сыртыбызда, калган токсону — ичибизде.",
+     "from": 619,
+     "frames": 189,
+     "timing": "audio",
+     "audio": "i02-s01_3_1d6668dbeb3d5a54.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i02-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Деңиздеги муз тоону элестеткиле. Суунун үстүндө кичинекей учу гана көрүнөт. Ал эми чоң бөлүгү суунун астында жашырылган.",
+     "from": 808,
+     "frames": 294,
+     "timing": "audio",
+     "audio": "i02-s01_4_b29f74f00666e3a2.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i02-s01#5",
+     "type": "visual",
+     "speaker": null,
+     "text": "Камера суунун астына түшөт: муз тоонун чоң бөлүгү көрүнөт",
+     "from": 1102,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "i02-s01#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Биз да ошондойбуз: ичибизде толгон-токой сезим, ой, тилек бар. Ичибиз күчтүү.",
+     "from": 1222,
+     "frames": 236,
+     "timing": "audio",
+     "audio": "i02-s01_6_c822eb6e6ba41d32.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i02-s01#7",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Анда жүрөгүбүздү таза кармашыбыз керек экен да!",
+     "from": 1458,
+     "frames": 131,
+     "timing": "audio",
+     "audio": "i02-s01_7_d07653e99312114a.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i02-s01#8",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Дал ушундай, Айзада! Ошол ички дүйнө Аллах менен байланышканда, бүт адам өзгөрөт.",
+     "from": 1589,
+     "frames": 205,
+     "timing": "audio",
+     "audio": "i02-s01_8_80f0517204d9bb8d.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i03-s01",
+   "chapter": "i03",
+   "chapterTitle": "Дуба — жүрөктүн байланышы",
+   "title": "Кол жайып дуба кылганда",
+   "setting": "бөлмө: дуба",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "кол жайып → жүрөктөн дуба",
+    "Аллахты көрбөйбүз — бирок Ал угат ✓"
+   ],
+   "animation": [
+    "Бала түнкү бөлмөдө кол жайып дуба кылат",
+    "жүрөгүнөн жарык чыгат"
+   ],
+   "from": 7631,
+   "frames": 1483,
+   "beats": [
+    {
+     "key": "i03-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Дуба — жүрөктүн байланышы",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 3
+    },
+    {
+     "key": "i03-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мисалы, сен Аллахка ишенесиң. Отуруп алып, кол жайдың.",
+     "from": 90,
+     "frames": 169,
+     "timing": "audio",
+     "audio": "i03-s01_0_fb32952bcfe97e99.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Көзүңдү жумуп, Аллахты эстеп, Андан жардам сурай баштадың: «Аллахым, менин муктаждыгымды Сен көрүп турасың».",
+     "from": 259,
+     "frames": 287,
+     "timing": "audio",
+     "audio": "i03-s01_1_c0351a565bb22ef7.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жаныңда эч ким жок. Сен эч кимди көзүң менен көрбөйсүң.",
+     "from": 546,
+     "frames": 153,
+     "timing": "audio",
+     "audio": "i03-s01_2_90ff2f62a69683ad.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анда кантип байланышып атасың? Кайсы көзүң менен?",
+     "from": 699,
+     "frames": 143,
+     "timing": "audio",
+     "audio": "i03-s01_3_753a11e2776d8fde.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s01#4",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Жүрөк менен!",
+     "from": 842,
+     "frames": 61,
+     "timing": "audio",
+     "audio": "i03-s01_4_414843a22a517c81.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s01#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ооба. Рухуң, жүрөгүң, акылың менен Аллахка кайрыласың.",
+     "from": 903,
+     "frames": 178,
+     "timing": "audio",
+     "audio": "i03-s01_5_87525676fb2292b0.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s01#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда: «Мага дуба кылгыла, Мен силерге жооп берем», — дейт. Бул — Гафир сүрөсүнүн алтымышынчы аяты.",
+     "from": 1081,
+     "frames": 282,
+     "timing": "audio",
+     "audio": "g01-s02_5_f8150875bb7d6f76.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s01#7",
+     "type": "visual",
+     "speaker": null,
+     "text": "Бала кол жайып дуба кылат; терезеден жылдыздар көрүнөт, жүрөгүнөн жылуу жарык таралат",
+     "from": 1363,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "i03-s02",
+   "chapter": "i03",
+   "chapterTitle": "Дуба — жүрөктүн байланышы",
+   "title": "Аввал, Ахир, Захир, Батин",
+   "setting": "класс, доска",
+   "camera": "доска ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "Аввал · Ахир · Захир · Батин — Хадид, 3",
+    "белгилерин көрөбүз ✓",
+    "Аллахты бул дүйнөдө көрө албайбыз"
+   ],
+   "animation": [
+    "Доскада төрт ысым жазылат",
+    "жанында тоо, гүл, жылдыз белгилери пайда болот"
+   ],
+   "from": 9114,
+   "frames": 1472,
+   "beats": [
+    {
+     "key": "i03-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда Өзү жөнүндө: «Хувал-Аввалу вал-Ахиру ваз-Захиру вал-Батин», — дейт.",
+     "from": 0,
+     "frames": 236,
+     "timing": "audio",
+     "audio": "i03-s02_0_61d991abd8ce595d.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Ал — Биринчи жана Акыркы, Ал — Ачык жана Жашыруун». Анын башталышы да, аягы да жок.",
+     "from": 236,
+     "frames": 270,
+     "timing": "audio",
+     "audio": "i03-s02_1_8762a93b69cb1b33.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул — Хадид сүрөсүнүн үчүнчү аяты.",
+     "from": 506,
+     "frames": 116,
+     "timing": "audio",
+     "audio": "i03-s02_2_8513b047837964ab.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллахтын «ачык» жагын — Анын белгилерин — жараткан нерселеринен көрөбүз: тоолордон, гүлдөрдөн, жылдыздардан.",
+     "from": 622,
+     "frames": 291,
+     "timing": "audio",
+     "audio": "i03-s02_3_2abaf6cc3c828bb7.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бирок Аллахты Өзүн бул дүйнөдө көрө албайбыз. Көзүбүздүн да, акылыбыздын да күчү жетпейт.",
+     "from": 913,
+     "frames": 232,
+     "timing": "audio",
+     "audio": "i03-s02_4_667b82547d6e4886.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s02#5",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Анда дуба кылганда биз Аллахка жүрөгүбүз менен гана кайрылабыз да?",
+     "from": 1145,
+     "frames": 167,
+     "timing": "audio",
+     "audio": "i03-s02_5_2879014bc5de7444.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s02#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Туура! Дуба кылып отурганда биз жүрөгүбүз менен байланышабыз.",
+     "from": 1312,
+     "frames": 160,
+     "timing": "audio",
+     "audio": "i03-s02_6_ba040adc5bc46947.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i03-s03",
+   "chapter": "i03",
+   "chapterTitle": "Дуба — жүрөктүн байланышы",
+   "title": "Чын жүрөктөн",
+   "setting": "класс, доска",
+   "camera": "устаз ири план → балдарга",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "чын жүрөк → БАЙЛАНЫШ → жүрөк жеңилдейт",
+    "адамдын жүзү — урматтуу",
+    "бетке урбайбыз ✗"
+   ],
+   "animation": [
+    "Устаз эки колун жайып көрсөтөт, анан колун бетине сыйпайт"
+   ],
+   "from": 10586,
+   "frames": 1649,
+   "beats": [
+    {
+     "key": "i03-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жүрөгүңдөгү тилекти тилиң менен айтып, колуңду көтөрүп сурап атасың.",
+     "from": 0,
+     "frames": 164,
+     "timing": "audio",
+     "audio": "i03-s03_0_122a1d4355f9effb.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Эгер бул чын жүрөктөн болсо — ортодо байланыш түзүлөт.",
+     "from": 164,
+     "frames": 148,
+     "timing": "audio",
+     "audio": "i03-s03_1_a90d34440b8ff79c.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Байланыш түзүлгөндө ички дүйнөң жеңилдейт, өзгөчө бир тынчтык келет.",
+     "from": 312,
+     "frames": 182,
+     "timing": "audio",
+     "audio": "i03-s03_2_834e69c327bc674c.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s03#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Дубанын аягында колубузду бетибизге сыйпайбыз. Адамдын жүзү — эң урматтуу жер.",
+     "from": 494,
+     "frames": 222,
+     "timing": "audio",
+     "audio": "i03-s03_3_7cde1b2702aa6499.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s03#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах адамдын жүзүн ушунчалык көркөм кылып жараткан. Адамдар бири-бирине жүзүн карап саламдашат.",
+     "from": 716,
+     "frames": 232,
+     "timing": "audio",
+     "audio": "i03-s03_4_53e22fd63c81d608.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s03#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошон үчүн Пайгамбарыбыз саллаллаху алейхи ва саллам: «Урушуп калсаңар да, бетке урбагыла», — деп тыюу салган.",
+     "from": 948,
+     "frames": 261,
+     "timing": "audio",
+     "audio": "i03-s03_5_03d34cfdbf6a085a.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s03#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул хадисти имам Бухари жана имам Муслим жеткирген.",
+     "from": 1209,
+     "frames": 150,
+     "timing": "audio",
+     "audio": "h03-s02_2_33a52025c198c00a.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s03#7",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Анда мен эч качан эч кимдин бетине урбайм!",
+     "from": 1359,
+     "frames": 128,
+     "timing": "audio",
+     "audio": "i03-s03_7_26ce65da00ea7f60.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i03-s03#8",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азамат, Бектур! Жүз — Аллахтын кереметинин бири.",
+     "from": 1487,
+     "frames": 162,
+     "timing": "audio",
+     "audio": "i03-s03_8_bef6c4c6a5addbab.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i04-s01",
+   "chapter": "i04",
+   "chapterTitle": "Бакыт кайда жашайт?",
+   "title": "Ондун бири",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "БАКЫТ: 10 → дүйнө нерселери",
+    "90 → АЛЛАХ менен байланыш",
+    "(устаздын салыштыруусу)"
+   ],
+   "animation": [
+    "Устаз доскада тегерек тартып, аны ондон бир бөлүккө бөлөт"
+   ],
+   "from": 12235,
+   "frames": 1496,
+   "beats": [
+    {
+     "key": "i04-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Бакыт кайда жашайт?",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 4
+    },
+    {
+     "key": "i04-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Эми ушул байланыш адамдын рухуна заряд алып келет.",
+     "from": 90,
+     "frames": 131,
+     "timing": "audio",
+     "audio": "i04-s01_0_4865b6aed4cf91a9.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз мындай деп түшүндүрөт: бакыттын ону — дүйнөдөгү нерселерде, калган токсону — Аллах менен болгон байланышта.",
+     "from": 221,
+     "frames": 289,
+     "timing": "audio",
+     "audio": "i04-s01_1_deca8324136529b6.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул сандар — устаздын салыштыруусу, түшүнүү үчүн. Негизгиси: чоң бакыт — Аллахка жакын болууда.",
+     "from": 510,
+     "frames": 261,
+     "timing": "audio",
+     "audio": "i04-s01_2_613d0c8f38f34858.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Телефонду заряддаганыбыз сыяктуу, заряд жүз пайыз толгондо — жүрөккө бакыт кирет.",
+     "from": 771,
+     "frames": 212,
+     "timing": "audio",
+     "audio": "i04-s01_3_2ecd464bbbee30e3.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ал эми жашоодо издеген бакыттын ону гана Аллах жараткан нерселерде.",
+     "from": 983,
+     "frames": 171,
+     "timing": "audio",
+     "audio": "i04-s01_4_aa9955d8756d015b.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s01#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда: «Билгиле, жүрөктөр Аллахты эскерүү менен тынчыйт», — дейт. Бул тууралуу азыр дагы сүйлөшөбүз.",
+     "from": 1154,
+     "frames": 282,
+     "timing": "audio",
+     "audio": "i04-s01_5_c941a0d8d26bf848.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s01#6",
+     "type": "pause",
+     "speaker": null,
+     "text": "балдар ойлонот",
+     "from": 1436,
+     "frames": 60,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "i04-s02",
+   "chapter": "i04",
+   "chapterTitle": "Бакыт кайда жашайт?",
+   "title": "Жаңы телефон",
+   "setting": "үйдөгү бөлмө",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "жаңы телефон → 2–3 күн кубаныч → ?",
+    "бакыт → кайра бош"
+   ],
+   "animation": [
+    "Бала жаңы кутуну ачып кубанат",
+    "бир нече күндөн кийин телефонду ыргытып, жүзү кайгырат"
+   ],
+   "from": 13731,
+   "frames": 1268,
+   "beats": [
+    {
+     "key": "i04-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мисалы, бирөө: «Жаңы iPhone алам», — деп жатат.",
+     "from": 0,
+     "frames": 140,
+     "timing": "audio",
+     "audio": "i04-s02_0_4f942ab1b325b8b8.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Үч-төрт ай тырышып иштеп, акча чогултуп, акыры аны сатып алды.",
+     "from": 140,
+     "frames": 169,
+     "timing": "audio",
+     "audio": "i04-s02_1_7364b345ec409bea.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Алганда кубаныч келет. Бирок эки-үч күндөн кийин ал сезим жок болуп кетет.",
+     "from": 309,
+     "frames": 186,
+     "timing": "audio",
+     "audio": "i04-s02_2_e11846f457e20748.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s02#3",
+     "type": "visual",
+     "speaker": null,
+     "text": "Бала жаңы телефонду кубанып ачат; күндөр өтөт (календардын барактары учат); бала телефонду столго коюп, зеригип отурат",
+     "from": 495,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "i04-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Силерде да болдубу, балдар? Жаңы оюнчук алдыңар, бир жума кубандыңар, анан бурчта калып калды.",
+     "from": 615,
+     "frames": 229,
+     "timing": "audio",
+     "audio": "i04-s02_4_941b199c1dd6d108.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s02#5",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Ооба! Мен радио менен башкарылган машинамды бир жума ойноп, анан шкафка салып койгом.",
+     "from": 844,
+     "frames": 212,
+     "timing": "audio",
+     "audio": "i04-s02_5_c92afa55ae7d8ca3.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s02#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мына, Бектур. Оюнчук жаман эмес. Бирок ал жүрөктү толук бакытка толтура албайт.",
+     "from": 1056,
+     "frames": 212,
+     "timing": "audio",
+     "audio": "i04-s02_6_2148a81a67038e13.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i04-s03",
+   "chapter": "i04",
+   "chapterTitle": "Бакыт кайда жашайт?",
+   "title": "Чоңураак машина",
+   "setting": "шаар жолу, гараж",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "машина → джип → Феррари → учак ...",
+    "БАКЫТ ✗ толбойт"
+   ],
+   "animation": [
+    "Жолдо машиналар бирин-бири алмаштырып чоңоёт",
+    "жанындагы «бакыт» шкаласы көтөрүлбөйт"
+   ],
+   "from": 14999,
+   "frames": 2227,
+   "beats": [
+    {
+     "key": "i04-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Адамдын акчасы көбөйгөн сайын эмне кылат? Адегенде кымбат машина алып көрөт.",
+     "from": 0,
+     "frames": 178,
+     "timing": "audio",
+     "audio": "i04-s03_0_62e5e3fda598a730.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бир жумадан кийин бакыты кетип калат. Анан чоңураак джип алат. Ал да болбойт.",
+     "from": 178,
+     "frames": 203,
+     "timing": "audio",
+     "audio": "i04-s03_1_ced5c36f56c40c7e.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анан Феррари, анан Бугатти алып көрөт. Ал да бакыт бербейт.",
+     "from": 381,
+     "frames": 162,
+     "timing": "audio",
+     "audio": "i04-s03_2_3fc28f29eb30b55f.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s03#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Он миң квадрат чоң үй курат. Кирип жашаса — бир бурчунда эле калат.",
+     "from": 543,
+     "frames": 171,
+     "timing": "audio",
+     "audio": "i04-s03_3_d97ba240fcc6c65b.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s03#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Саякаттап, өзүнүн учагын алып учуп көрөт. Бирок жүрөгүнө бакыт кайра эле келбейт.",
+     "from": 714,
+     "frames": 212,
+     "timing": "audio",
+     "audio": "i04-s03_4_8dba82a08dbdadce.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s03#5",
+     "type": "visual",
+     "speaker": null,
+     "text": "Чоң бош үйдүн бир бурчунда жалгыз отурган адамдын көлөкөсү; терезеден учак учуп өтөт",
+     "from": 926,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "i04-s03#6",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Устаз, анда байлык жаман бекен?",
+     "from": 1046,
+     "frames": 131,
+     "timing": "audio",
+     "audio": "i04-s03_6_08755bcb3df1bb67.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s03#7",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жок, Айзада, байлык жаман эмес. Адал байлык менен жакшылык кылса — сооп. Бирок бакытты байлыктан гана издесе — таппайт.",
+     "from": 1177,
+     "frames": 301,
+     "timing": "audio",
+     "audio": "i04-s03_7_c0c7a2adac064464.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s03#8",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сен издеген ар бир нерседен табылган бакыт — жүздөн он гана.",
+     "from": 1478,
+     "frames": 164,
+     "timing": "audio",
+     "audio": "i04-s03_8_77be9dd2605ba30a.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s03#9",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жандуу болсун, жансыз болсун — үйүң, машинаң, акчаң — алар жалгыз гана сага толук бакыт алып келе албайт.",
+     "from": 1642,
+     "frames": 279,
+     "timing": "audio",
+     "audio": "i04-s03_9_40a679dca0c1eaf2.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i04-s03#10",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Атаңды, апаңды, бир туугандарыңды сүйгүлө — бул жакшы! Бирок жүрөктүн эң терең жеринде — Аллахка болгон сүйүү.",
+     "from": 1921,
+     "frames": 306,
+     "timing": "audio",
+     "audio": "i04-s03_10_36b987a7dcd21c04.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i05-s01",
+   "chapter": "i05",
+   "chapterTitle": "Чыныгы бакыттын ачкычы",
+   "title": "Үч ачкыч",
+   "setting": "класс, доска",
+   "camera": "доска ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "ЧЫНЫГЫ БАКЫТ: 1. ТААНУУ · 2. СҮЙҮҮ · 3. КУЛЧУЛУК",
+    "→ Аллах ЫЙМАН берет"
+   ],
+   "animation": [
+    "Доскада үч ачкыч тартылат, ар бири жүрөк формасындагы кулпуну ачат"
+   ],
+   "from": 17226,
+   "frames": 992,
+   "beats": [
+    {
+     "key": "i05-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Чыныгы бакыттын ачкычы",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 5
+    },
+    {
+     "key": "i05-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анда чыныгы бакыт качан келет?",
+     "from": 90,
+     "frames": 114,
+     "timing": "audio",
+     "audio": "i05-s01_0_f3483446c0a5901a.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i05-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллахты таанып, Аллахты сүйгөндө. Анан Аллахка кулчулук кылганда.",
+     "from": 204,
+     "frames": 198,
+     "timing": "audio",
+     "audio": "i05-s01_1_b7d23dc5cb2d1eea.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i05-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Эсиңерде болсо, төртүнчү жана бешинчи сабактарда «эмне үчүн жаралдык?» деп үйрөнгөнбүз. Мына ошол үчөө.",
+     "from": 402,
+     "frames": 253,
+     "timing": "audio",
+     "audio": "i05-s01_2_904a58784bcafa16.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i05-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ушул үчөөнү аткарганда Аллах сага ыйман насип кылат.",
+     "from": 655,
+     "frames": 148,
+     "timing": "audio",
+     "audio": "i05-s01_3_5a83819c6bdccda6.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i05-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах сага ыйман берсе — демек, сен менен Аллахтын ортосунда байланыш бар.",
+     "from": 803,
+     "frames": 189,
+     "timing": "audio",
+     "audio": "i05-s01_4_c28387f5b82c32cf.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i05-s02",
+   "chapter": "i05",
+   "chapterTitle": "Чыныгы бакыттын ачкычы",
+   "title": "Телефон чалуу",
+   "setting": "бөлмө: телефон",
+   "camera": "ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "чалдың → «гудок…» → ЖООП келди! → ЫЙМАН кирди",
+    "жооп көбөйсө → ыйман ӨСӨТ"
+   ],
+   "animation": [
+    "Телефондо «байланышууда…» деген жазуу, сигнал белгилери бирден толот, анан жашыл «жооп берилди» белгиси жанат"
+   ],
+   "from": 18218,
+   "frames": 1484,
+   "beats": [
+    {
+     "key": "i05-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз мындай мисал келтирет. Сен телефон чалдың. Гудок кетти, кетти… Албай жатат.",
+     "from": 0,
+     "frames": 241,
+     "timing": "audio",
+     "audio": "i05-s02_0_524da82c39b0f255.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i05-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анан бир күнү — жооп берди! Ошол сыяктуу, Аллах сенин чакырыгыңа жооп бергенде, жүрөгүңө ыйман кирет.",
+     "from": 241,
+     "frames": 258,
+     "timing": "audio",
+     "audio": "i05-s02_1_402c776d15b01539.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i05-s02#2",
+     "type": "visual",
+     "speaker": null,
+     "text": "Телефондо сигнал белгилери бирден толуп, жашыл «жооп» белгиси жанат",
+     "from": 499,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "i05-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Эгер жооп тынбай келип турса — ыйман өсөт, күчөйт.",
+     "from": 589,
+     "frames": 153,
+     "timing": "audio",
+     "audio": "i05-s02_3_8a64822b6bbce772.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i05-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жүрөгүң жеңилдеп, жашоонун чыныгы бакытын сезе баштайсың.",
+     "from": 742,
+     "frames": 153,
+     "timing": "audio",
+     "audio": "i05-s02_4_579a5865444d65d3.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i05-s02#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда чыныгы ыймандуулар жөнүндө: «Аларга аяттар окулса, ыймандары күчөйт», — дейт. Бул — Анфал сүрөсүнүн экинчи аяты.",
+     "from": 895,
+     "frames": 337,
+     "timing": "audio",
+     "audio": "i05-s02_5_f5cf86a1839e7f35.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i05-s02#6",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Анда ар бир жолу Аллах менен байланышсак, ыйманыбыз көбөйөт экен да!",
+     "from": 1232,
+     "frames": 174,
+     "timing": "audio",
+     "audio": "i05-s02_6_446405cd7d8cb2e4.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i05-s02#7",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Дал ушундай, Бектур!",
+     "from": 1406,
+     "frames": 78,
+     "timing": "audio",
+     "audio": "i05-s02_7_b943f695289f952b.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i06-s01",
+   "chapter": "i06",
+   "chapterTitle": "Беш убак байланыш",
+   "title": "Күнүнө беш жолу",
+   "setting": "класс, доска",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "БЕШ УБАК НАМАЗ = күнүнө 5 жолу байланыш",
+    "багымдат · бешим · аср · шам · куптан"
+   ],
+   "animation": [
+    "Доскада күн чыгыштан батышка беш чекит менен жылат: беш убак"
+   ],
+   "from": 19702,
+   "frames": 1060,
+   "beats": [
+    {
+     "key": "i06-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Беш убак байланыш",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 6
+    },
+    {
+     "key": "i06-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах бизге мындай деп буюрган: күнүнө беш убак Мени менен байланышкыла.",
+     "from": 90,
+     "frames": 189,
+     "timing": "audio",
+     "audio": "i06-s01_0_15167d7782186657.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул — беш убак намаз. Күнүнө беш жолу «байланышка чыгабыз».",
+     "from": 279,
+     "frames": 167,
+     "timing": "audio",
+     "audio": "i06-s01_1_f1bd562db1616fb1.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кана, балдар, беш убакты санап көргүлөчү!",
+     "from": 446,
+     "frames": 124,
+     "timing": "audio",
+     "audio": "i06-s01_2_922acc4427b07694.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s01#3",
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Багымдат, бешим, аср, шам, куптан!",
+     "from": 570,
+     "frames": 174,
+     "timing": "audio",
+     "audio": "i06-s01_3_35d2abaf81d18776.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азаматсыңар! Аллах Куранда: «Намаз ыймандууларга белгиленген убакта парз кылынды», — дейт. Ниса сүрөсү, жүз үчүнчү аят.",
+     "from": 744,
+     "frames": 316,
+     "timing": "audio",
+     "audio": "i06-s01_4_d43eee2d0c854f8f.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i06-s02",
+   "chapter": "i06",
+   "chapterTitle": "Беш убак байланыш",
+   "title": "Розеткада ток жок",
+   "setting": "бөлмө: розетка жана заряддагыч",
+   "camera": "ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "заряддагыч ✓ · розетка ✓ · ТОК ✗ → заряд жок",
+    "намаз ✓ · жүрөк ✗ → «жооп» жок"
+   ],
+   "animation": [
+    "Телефон розеткага сайылган, бирок батарея белгиси кызыл бойдон",
+    "анан ток келип, жашыл толот"
+   ],
+   "from": 20762,
+   "frames": 887,
+   "beats": [
+    {
+     "key": "i06-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Эми ойлонгула. Сен заряддагычты розеткага сайдың.",
+     "from": 0,
+     "frames": 133,
+     "timing": "audio",
+     "audio": "i06-s02_0_d57b1a77102ddba4.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бирок станциядан ток келбей жатат. Телефон заряд алабы?",
+     "from": 133,
+     "frames": 155,
+     "timing": "audio",
+     "audio": "i06-s02_1_febf54de06029ded.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s02#2",
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Албайт!",
+     "from": 288,
+     "frames": 56,
+     "timing": "audio",
+     "audio": "i06-s02_2_cf56bae96cb44a22.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Биздики да ошондой. Намаз окудук, Аллахка кайрылдык. Бирок жүрөк «жооп» сезбесе — эмнеге?",
+     "from": 344,
+     "frames": 260,
+     "timing": "audio",
+     "audio": "i06-s02_3_707e8b90bad24646.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s02#4",
+     "type": "pause",
+     "speaker": null,
+     "text": "балдар ойлонот",
+     "from": 604,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "i06-s02#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жүрөктө көйгөй бар.",
+     "from": 694,
+     "frames": 73,
+     "timing": "audio",
+     "audio": "i06-s02_5_4c5cace0eddeb658.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s02#6",
+     "type": "visual",
+     "speaker": null,
+     "text": "Батарея кызыл бойдон турат; анан зым аркылуу жарык келип, батарея жашыл түскө толот",
+     "from": 767,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "i06-s03",
+   "chapter": "i06",
+   "chapterTitle": "Беш убак байланыш",
+   "title": "Аллах жүрөккө карайт",
+   "setting": "класс, доска",
+   "camera": "устаз ири план → балдарга",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "Аллах карайт → ЖҮРӨККӨ ♥ (Муслим)",
+    "жүрөктү тазалоо ← КУРАН + СҮННӨТ"
+   ],
+   "animation": [
+    "Доскада жүрөк тартылат, аны «Куран» жана «Сүннөт» деген эки китеп курчап турат"
+   ],
+   "from": 21649,
+   "frames": 1198,
+   "beats": [
+    {
+     "key": "i06-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам мындай деген: «Аллах силердин келбетиңерге, мал-мүлкүңөргө карабайт. Ал жүрөгүңөргө жана амалыңарга карайт».",
+     "from": 0,
+     "frames": 361,
+     "timing": "audio",
+     "audio": "i06-s03_0_fec4d1e023dbdf88.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул хадисти имам Муслим жеткирген.",
+     "from": 361,
+     "frames": 107,
+     "timing": "audio",
+     "audio": "i06-s03_1_604baeca95ffc4b4.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошол жүрөгүңдү канчалык эмгектенип тазаласаң — ошончолук жакшы.",
+     "from": 468,
+     "frames": 176,
+     "timing": "audio",
+     "audio": "i06-s03_2_0e56fb518ef54ce3.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s03#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аны эмнеге карап тазалайбыз? Куранга жана хадиске карап.",
+     "from": 644,
+     "frames": 171,
+     "timing": "audio",
+     "audio": "i06-s03_3_2993c532324d09dd.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s03#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Көчөдөгү ар кимдин сөзүнө карап жүрөк тазаланбайт. Жүрөктүн тазалыгынын жолун Куран менен хадис көрсөтөт.",
+     "from": 815,
+     "frames": 248,
+     "timing": "audio",
+     "audio": "i06-s03_4_ac173e49116034fa.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s03#5",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Демек, жүрөктүн «инструкциясы» — Куран экен да!",
+     "from": 1063,
+     "frames": 135,
+     "timing": "audio",
+     "audio": "i06-s03_5_e8469899394174ce.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i06-s04",
+   "chapter": "i06",
+   "chapterTitle": "Беш убак байланыш",
+   "title": "Ыйман зарядталат",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "ар бир намаз → ыйман ⚡ күчөйт",
+    "ыйман: күчөйт ↑ · алсырайт ↓"
+   ],
+   "animation": [
+    "Доскадагы батарея белгиси ар бир «намаз» деген жазуу менен бир бөлүккө толот"
+   ],
+   "from": 22847,
+   "frames": 1336,
+   "beats": [
+    {
+     "key": "i06-s04#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жүрөк тазаланган учурда Аллах кайра «жооп» берет.",
+     "from": 0,
+     "frames": 135,
+     "timing": "audio",
+     "audio": "i06-s04_0_83e9f6378c966f87.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s04#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Намаз окудуң — байланыш болду. Ошентип ар бир жолу ыйманың кубатталат, заряд толо баштайт.",
+     "from": 135,
+     "frames": 239,
+     "timing": "audio",
+     "audio": "i06-s04_1_0bc695d1c726232b.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s04#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кээ бир адамдар: «Ыйман көбөйбөйт, азайбайт», — дешет.",
+     "from": 374,
+     "frames": 153,
+     "timing": "audio",
+     "audio": "i06-s04_2_1ee1dd7906d8da9d.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s04#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз түшүндүрөт: ыйман бир, эки, үч болуп санала турган нерсе эмес. Бирок анын кубаты батареядай толот, азаят.",
+     "from": 527,
+     "frames": 316,
+     "timing": "audio",
+     "audio": "i06-s04_3_559b4b879670c13e.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s04#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ыйман күчөгөн сайын кубаттуу болот.",
+     "from": 843,
+     "frames": 109,
+     "timing": "audio",
+     "audio": "i06-s04_4_8f417a716e43ef63.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s04#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кыскасы, балдар: жакшы иш кылсак — ыйманыбыз күчөйт; күнөө кылсак — алсырайт. Ошон үчүн аны дайыма «заряддайбыз».",
+     "from": 952,
+     "frames": 294,
+     "timing": "audio",
+     "audio": "i06-s04_5_abb4a8cf3629072e.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i06-s04#6",
+     "type": "visual",
+     "speaker": null,
+     "text": "Батарея белгиси бирден толуп, жашыл түскө өтөт",
+     "from": 1246,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "i07-s01",
+   "chapter": "i07",
+   "chapterTitle": "Пайгамбардын жана сахабалардын ыйманы",
+   "title": "Ыймандын үлгүсү",
+   "setting": "класс, доска",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "Пайгамбарыбыз (с.а.в.) — ыймандын ҮЛГҮСҮ",
+    "таза жүрөк → толук ыйман"
+   ],
+   "animation": [
+    "Доскада жылдыз тартылып, анын жанына «үлгү» деп жазылат"
+   ],
+   "from": 24183,
+   "frames": 877,
+   "beats": [
+    {
+     "key": "i07-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Пайгамбардын жана сахабалардын ыйманы",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 7
+    },
+    {
+     "key": "i07-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва салламдын ыйманы толук болгон.",
+     "from": 90,
+     "frames": 150,
+     "timing": "audio",
+     "audio": "i07-s01_0_309da2b533bdec9e.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i07-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ал намаз окуганда Аллахка ушунчалык таза жүрөк менен кайрылган.",
+     "from": 240,
+     "frames": 169,
+     "timing": "audio",
+     "audio": "i07-s01_1_64954acdd36e7690.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i07-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анын ыйманында эч бир кемчилик болгон эмес. Ал — ыймандын үлгүсү.",
+     "from": 409,
+     "frames": 191,
+     "timing": "audio",
+     "audio": "i07-s01_2_7e052a27d8feb462.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i07-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда: «Аллахтын Элчисинде силер үчүн эң сонун үлгү бар», — дейт. Ахзаб сүрөсү, жыйырма биринчи аят.",
+     "from": 600,
+     "frames": 277,
+     "timing": "audio",
+     "audio": "i07-s01_3_4c4efb4b982a7a1a.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i07-s02",
+   "chapter": "i07",
+   "chapterTitle": "Пайгамбардын жана сахабалардын ыйманы",
+   "title": "Сахабалардын суроосу",
+   "setting": "класс, доска",
+   "camera": "устаз ири план → балдарга",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "сахабалар (р.а.): «Сизди көргөндө ыйманыбыз күчөйт…»",
+    "→ ыйман күчөйт ↑ · алсырайт ↓ (Муслим)"
+   ],
+   "animation": [
+    "Доскада толкун сызыгы тартылат: өйдө-төмөн"
+   ],
+   "from": 25060,
+   "frames": 2127,
+   "beats": [
+    {
+     "key": "i07-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сахабалар радиаллаху анхум да ушуну сезишкен.",
+     "from": 0,
+     "frames": 128,
+     "timing": "audio",
+     "audio": "i07-s02_0_b7be83707ba79a48.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i07-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бир сахаба Пайгамбарыбызга келип мындай дейт: «Сиздин жаныңызда отурганда ыйманыбыз күчөйт. Үйгө кеткенде төмөндөп кетет».",
+     "from": 128,
+     "frames": 299,
+     "timing": "audio",
+     "audio": "i07-s02_1_6c99e8472ad0c5f2.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i07-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам: «Эгер силер мени менен отургандай дайыма ошол абалда болсоңор, периштелер силер менен жолдо кол алышмак», — деген.",
+     "from": 427,
+     "frames": 340,
+     "timing": "audio",
+     "audio": "i07-s02_2_d0329d20c91b3cc9.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i07-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул хадисти имам Муслим жеткирген. Демек, ыймандын күчөп-алсырашы сахабаларда да болгон.",
+     "from": 767,
+     "frames": 236,
+     "timing": "audio",
+     "audio": "i07-s02_3_ae3da9c02b5f7696.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i07-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Периштелер алейхиссалам болсо Аллах эмне буйруса ошону аткарат, эч качан каршы чыкпайт.",
+     "from": 1003,
+     "frames": 229,
+     "timing": "audio",
+     "audio": "i07-s02_4_6603ca5760369e9d.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i07-s02#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Куранда: «Алар Аллахтын буйругуна каршы чыкпайт, буюрулганды аткарышат», — делет. Тахрим сүрөсү, алтынчы аят.",
+     "from": 1232,
+     "frames": 301,
+     "timing": "audio",
+     "audio": "i07-s02_5_60ec46d02fd79ee8.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i07-s02#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "А биз адамбыз. Буйруктарды толук аткара албай, ката кетирип калабыз.",
+     "from": 1533,
+     "frames": 189,
+     "timing": "audio",
+     "audio": "i07-s02_6_b159fe5c753c9b57.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i07-s02#7",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сахабалардын ыйманы абдан жогору болгон. Алар Пайгамбарды көрүшкөн, аяттардын түшкөнүнө күбө болушкан.",
+     "from": 1722,
+     "frames": 255,
+     "timing": "audio",
+     "audio": "i07-s02_7_e593b85fb4696a66.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i07-s02#8",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Эң негизгиси — алардын жүрөктөрү Аллахка чынчыл болгон.",
+     "from": 1977,
+     "frames": 150,
+     "timing": "audio",
+     "audio": "i07-s02_8_a20eef7d97f44df0.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i08-s01",
+   "chapter": "i08",
+   "chapterTitle": "Жүрөктө кимге орун?",
+   "title": "Жүрөк — бир бөлмө",
+   "setting": "бөлмө: жүрөк",
+   "camera": "ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "жүрөк ♥: оюнчук · телефон · акча ... → орун калбайт ✗",
+    "жүрөктүн төрү → АЛЛАХКА болгон сүйүү ✓"
+   ],
+   "animation": [
+    "Жүрөк формасындагы бөлмөгө оюнчуктар, телефон, акча толо баштайт",
+    "анан алар жайгашып, ортодо жарык орун пайда болот"
+   ],
+   "from": 27187,
+   "frames": 1429,
+   "beats": [
+    {
+     "key": "i08-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Жүрөктө кимге орун?",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 8
+    },
+    {
+     "key": "i08-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Намазда Аллахтан кечирим сурап дуба кылабыз.",
+     "from": 90,
+     "frames": 121,
+     "timing": "audio",
+     "audio": "i08-s01_0_06b13d51cf448a35.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i08-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бирок жүрөгүбүз жанагы «ондун бирине» — дүйнөнүн нерселерине болгон сүйүүгө толуп кетсе эмне болот?",
+     "from": 211,
+     "frames": 258,
+     "timing": "audio",
+     "audio": "i08-s01_1_a0645d642832dca1.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i08-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жүрөктүн бүт көңүлү ошого бурулуп, «бакыт ушул нерседе гана» деп ойлосок — Аллах менен байланыш алсырайт.",
+     "from": 469,
+     "frames": 263,
+     "timing": "audio",
+     "audio": "i08-s01_2_52a2f682d407ac8c.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i08-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз насаат кылат: жүрөктө Аллахка болгон сүйүү менен дүйнөгө болгон ашыкча сүйүү бирге батпайт. Бирөө толуп кетсе, экинчисине орун калбайт.",
+     "from": 732,
+     "frames": 352,
+     "timing": "audio",
+     "audio": "i08-s01_3_99f0d9f6504ec9a9.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i08-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошон үчүн оюнчукту да, телефонду да колдонобуз, бирок жүрөгүбүздүн ээси кылбайбыз.",
+     "from": 1084,
+     "frames": 225,
+     "timing": "audio",
+     "audio": "i08-s01_4_545ca0bb439f0cee.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i08-s01#5",
+     "type": "visual",
+     "speaker": null,
+     "text": "Жүрөк-бөлмөдөгү буюмдар текчелерге жайгашат; ортодо жарык орун ачылат",
+     "from": 1309,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "i08-s02",
+   "chapter": "i08",
+   "chapterTitle": "Жүрөктө кимге орун?",
+   "title": "Сүйгөн адам айтканды аткарат",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "Аллахты СҮЙҮҮ → айтканын аткаруу → жүрөк таза → байланыш ⚡ күчөйт"
+   ],
+   "animation": [
+    "Доскада жебелер менен чынжыр тартылат"
+   ],
+   "from": 28616,
+   "frames": 907,
+   "beats": [
+    {
+     "key": "i08-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Адам Аллахты сүйгөндө, Анын айтканын толук аткарат. Жүрөгүн таза кармайт.",
+     "from": 0,
+     "frames": 191,
+     "timing": "audio",
+     "audio": "i08-s02_0_5d7a875388710275.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i08-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошондо Аллах менен болгон байланыш өтө күчөйт. Ыйман зарядталат, кубатталат.",
+     "from": 191,
+     "frames": 207,
+     "timing": "audio",
+     "audio": "i08-s02_1_45d40c389b7ec155.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i08-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мисалы, апаңды жакшы көрсөң — анын «сабагыңды даярда» деген сөзүн кубанып аткарасың да.",
+     "from": 398,
+     "frames": 207,
+     "timing": "audio",
+     "audio": "i08-s02_2_270a4ace4b24fa8d.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i08-s02#3",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Ооба! Апам кубанат деп мен бөлмөмдү да жыйнайм.",
+     "from": 605,
+     "frames": 145,
+     "timing": "audio",
+     "audio": "i08-s02_3_1239f8b9e42f5904.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i08-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мына! Аллахты сүйгөн адам да Анын буйругун кубанып аткарат.",
+     "from": 750,
+     "frames": 157,
+     "timing": "audio",
+     "audio": "i08-s02_4_373dd6791a0496ea.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i08-s03",
+   "chapter": "i08",
+   "chapterTitle": "Жүрөктө кимге орун?",
+   "title": "Азга да ыраазы",
+   "setting": "класс, доска",
+   "camera": "устаз ири план → балдарга",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "ыйман күчөйт → ар нерседен бакыт → ЫРААЗЫ → ШҮГҮР"
+   ],
+   "animation": [
+    "Устаз балдарга кайрылып, колун жүрөгүнө коёт"
+   ],
+   "from": 29523,
+   "frames": 1039,
+   "beats": [
+    {
+     "key": "i08-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ыймандын заряды көтөрүлө баштаганда, биз таптакыр башка абалга өтөбүз.",
+     "from": 0,
+     "frames": 174,
+     "timing": "audio",
+     "audio": "i08-s03_0_d095909484593d4e.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i08-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аз болобу, көп болобу — ар бир нерседен бакыт таба баштайбыз.",
+     "from": 174,
+     "frames": 171,
+     "timing": "audio",
+     "audio": "i08-s03_1_0429ea4d4274f95d.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i08-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бакыт тапканда ыраазы болобуз. Ыраазы болгон адам жүрөгү менен Аллахка дайыма шүгүр кылат.",
+     "from": 345,
+     "frames": 222,
+     "timing": "audio",
+     "audio": "i08-s03_2_418c394da70887df.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i08-s03#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда: «Эгер шүгүр кылсаңар, Мен силерге дагы көбөйтөм», — дейт. Ибрахим сүрөсү, жетинчи аят.",
+     "from": 567,
+     "frames": 272,
+     "timing": "audio",
+     "audio": "i08-s03_3_e2d60a3c56d951d1.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i08-s03#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ыйман андан да күчөсө, адам ибадатты сүйүп, күнү-түнү Аллахты эстеп жүрөт.",
+     "from": 839,
+     "frames": 200,
+     "timing": "audio",
+     "audio": "i08-s03_4_3e8f4e13dc140d66.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i09-s01",
+   "chapter": "i09",
+   "chapterTitle": "Чынчыл жана кичипейил жүрөк",
+   "title": "Жүрөк Аллахка чынчыл болсун",
+   "setting": "класс, доска",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "ЧЫНЧЫЛ жүрөк → байланыш ✓",
+    "«Раббим, айтканыңды аткарам!»"
+   ],
+   "animation": [
+    "Устаз колун жүрөгүнө коюп сүйлөйт"
+   ],
+   "from": 30562,
+   "frames": 1634,
+   "beats": [
+    {
+     "key": "i09-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Чынчыл жана кичипейил жүрөк",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 9
+    },
+    {
+     "key": "i09-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз айткысы келген негизги сөз мына ушул: жүрөк Аллахка чынчыл болушу керек.",
+     "from": 90,
+     "frames": 198,
+     "timing": "audio",
+     "audio": "i09-s01_0_ef54693f3abc4da6.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i09-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жүрөк Аллахка чынчыл болгондо байланыш курулат.",
+     "from": 288,
+     "frames": 135,
+     "timing": "audio",
+     "audio": "i09-s01_1_a3b008a2aac90cbc.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i09-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Эгер жүрөктө чынчылдык жок болсо — «жооп» келбей турат. Жүрөк тазаланып ачылганда гана жооп келет.",
+     "from": 423,
+     "frames": 250,
+     "timing": "audio",
+     "audio": "i09-s01_2_d3f0b1f0da1ebd32.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i09-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анан Аллахтын алдында өзүбүздү кичине сезсек. Кичипейил болсок.",
+     "from": 673,
+     "frames": 176,
+     "timing": "audio",
+     "audio": "i09-s01_3_ab89bcc39d83cd05.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i09-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ичибизден: «Раббим, Сен эмне десең, мен аткарам. Сен намаз оку дедиң — мен окуйм», — десек.",
+     "from": 849,
+     "frames": 250,
+     "timing": "audio",
+     "audio": "i09-s01_4_c83e321595b01aae.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i09-s01#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ушундай учурда Аллах бизге «жооп» берет. Ыйманыбыз кайрадан көтөрүлөт.",
+     "from": 1099,
+     "frames": 203,
+     "timing": "audio",
+     "audio": "i09-s01_5_4d700186e32a99d5.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i09-s01#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ыймандуулар Куранда: «Сами‘на ва ата‘на — уктук жана баш ийдик», — дешет. Бакара сүрөсү, эки жүз сексен бешинчи аят.",
+     "from": 1302,
+     "frames": 332,
+     "timing": "audio",
+     "audio": "i09-s01_6_a1a6d948a9ce0029.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i09-s02",
+   "chapter": "i09",
+   "chapterTitle": "Чынчыл жана кичипейил жүрөк",
+   "title": "Он бир тепкич",
+   "setting": "класс, доска",
+   "camera": "доска ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "007-сабак: ЫЙМАНДЫН 11 ТЕПКИЧИ",
+    "⟳ байланыш аркылуу айланат"
+   ],
+   "animation": [
+    "Доскада он бир тепкичтүү шаты тартылып, айланма жебе пайда болот"
+   ],
+   "from": 32196,
+   "frames": 663,
+   "beats": [
+    {
+     "key": "i09-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мурунку сабакта устаз он бир нерсени жазып берген эле. Алар кайра-кайра айланып турат.",
+     "from": 0,
+     "frames": 203,
+     "timing": "audio",
+     "audio": "i09-s02_0_683de3b588ef6db3.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i09-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошол он бир нерсе ушул байланыш аркылуу ишке ашат.",
+     "from": 203,
+     "frames": 145,
+     "timing": "audio",
+     "audio": "i09-s02_1_edb5ffb914b956b7.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i09-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жетинчи сабакта «Жан дүйнө кантип өсөт? Ыймандын он бир тепкичи» деп үйрөнгөнбүз. Эсиңердеби?",
+     "from": 348,
+     "frames": 255,
+     "timing": "audio",
+     "audio": "i09-s02_2_ffb83bfb71fe7cca.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i09-s02#3",
+     "type": "pause",
+     "speaker": null,
+     "text": "балдар эстешет",
+     "from": 603,
+     "frames": 60,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "i10-s01",
+   "chapter": "i10",
+   "chapterTitle": "Зикир — жүрөктүн тынчтыгы",
+   "title": "Ыймандын таттуу даамы",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "ЫЙМАН — таттуу 🍯 даамы бар",
+    "«Жүрөктөр Аллахты эскерүү менен тынчыйт» — Раад, 28"
+   ],
+   "animation": [
+    "Доскада бал идиши тартылат, андан жүрөккө жебе"
+   ],
+   "from": 32859,
+   "frames": 1832,
+   "beats": [
+    {
+     "key": "i10-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Зикир — жүрөктүн тынчтыгы",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 10
+    },
+    {
+     "key": "i10-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ыймандын даамы, лаззаты бар.",
+     "from": 90,
+     "frames": 99,
+     "timing": "audio",
+     "audio": "i10-s01_0_e58b2191fc38cf6b.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жүрөк өзүнүн Жаратуучусу менен байланышканда, андан чоң жыргал табат.",
+     "from": 189,
+     "frames": 182,
+     "timing": "audio",
+     "audio": "i10-s01_1_dee3a274dff62f92.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам: «Үч нерсе кимде болсо, ал ыймандын таттуулугун сезет», — деген. Биринчиси — Аллахты жана Анын Элчисин баарынан көбүрөөк сүйүү. Бул хадисти Бухари жана Муслим жеткирген.",
+     "from": 371,
+     "frames": 512,
+     "timing": "audio",
+     "audio": "i10-s01_2_72a091e25300b2c9.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошон үчүн Аллах Куранда мындай дейт: «Ыйман келтиргендердин жүрөктөрү Аллахты эскерүү менен тынчыйт. Билгиле, жүрөктөр Аллахты эскерүү менен гана тынчыйт».",
+     "from": 883,
+     "frames": 385,
+     "timing": "audio",
+     "audio": "i10-s01_3_c32b9de93d390230.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Арабча: «Ала би зикриллахи татмаиннул-кулуб». Бул — Раад сүрөсүнүн жыйырма сегизинчи аяты.",
+     "from": 1268,
+     "frames": 255,
+     "timing": "audio",
+     "audio": "i10-s01_4_4ef659d9ace34624.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s01#5",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Устаз, зикир деген эмнени билдирет?",
+     "from": 1523,
+     "frames": 121,
+     "timing": "audio",
+     "audio": "i10-s01_5_d427b47640c53965.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s01#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллахты зикир кылуу — бул Аллах менен байланыш. Мисал айтайынбы?",
+     "from": 1644,
+     "frames": 188,
+     "timing": "audio",
+     "audio": "i10-s01_6_b7fed75b03e3d70f.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i10-s02",
+   "chapter": "i10",
+   "chapterTitle": "Зикир — жүрөктүн тынчтыгы",
+   "title": "Субханаллах",
+   "setting": "тоо этеги, гүлдөр",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "СУБХАНАЛЛАХ = «Аллах кемчиликсиз!»",
+    "жаратылышка таң калганда"
+   ],
+   "animation": [
+    "Көпөлөк гүлдөн гүлгө конот",
+    "тоолордун артынан күн нурлары чыгат"
+   ],
+   "from": 34691,
+   "frames": 1367,
+   "beats": [
+    {
+     "key": "i10-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сен жаратылган бир кооз нерсени көрдүң. Ага карап отуруп таң калдың.",
+     "from": 0,
+     "frames": 178,
+     "timing": "audio",
+     "audio": "i10-s02_0_99fd9a0e12be38c5.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Аллахым, Сен муну ушундай сонун жаратыпсың! Субханаллах! Сенин жаратууңда эч кандай кемчилик жок».",
+     "from": 178,
+     "frames": 265,
+     "timing": "audio",
+     "audio": "i10-s02_1_cb26de92a685007d.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Сен бардык нерсени өз ордуна жаратасың. Сенин жаратууңда биз түшүнбөгөн сырлар, кереметтер бар».",
+     "from": 443,
+     "frames": 263,
+     "timing": "audio",
+     "audio": "i10-s02_2_baae1a716b35de48.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мына ушинтип жүрөгүң менен, акылың менен Аллахтын улуулугун кабыл алып, «Субханаллах» дейсиң.",
+     "from": 706,
+     "frames": 248,
+     "timing": "audio",
+     "audio": "i10-s02_3_d90aa27f15d401c8.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s02#4",
+     "type": "visual",
+     "speaker": null,
+     "text": "Көпөлөк гүлгө конот; шүүдүрүм тамчысы күн нуруна жаркырайт",
+     "from": 954,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "i10-s02#5",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Мен көпөлөктүн канатын көргөндө «Субханаллах!» дегем.",
+     "from": 1074,
+     "frames": 155,
+     "timing": "audio",
+     "audio": "i10-s02_5_f098c6f9f212b3fc.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s02#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кандай сонун, Айзада! Ошол — чыныгы зикир.",
+     "from": 1229,
+     "frames": 138,
+     "timing": "audio",
+     "audio": "i10-s02_6_c7bb32be55ee8ecd.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i10-s03",
+   "chapter": "i10",
+   "chapterTitle": "Зикир — жүрөктүн тынчтыгы",
+   "title": "Алхамдулиллах",
+   "setting": "үй: дасторкон",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "АЛХАМДУЛИЛЛАХ = «Мактоо Аллахка!»",
+    "жакшылык келгенде → Сенден, Аллахым!"
+   ],
+   "animation": [
+    "Үй-бүлө дасторкондо отурат",
+    "ысык нан, чай",
+    "бала колун көтөрүп «Алхамдулиллах» дейт"
+   ],
+   "from": 36058,
+   "frames": 1147,
+   "beats": [
+    {
+     "key": "i10-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анан сага бир жакшылык келди. Бир кубаныч келди.",
+     "from": 0,
+     "frames": 128,
+     "timing": "audio",
+     "audio": "i10-s03_0_48d75d6bff0092f5.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Аллахым, бул жакшылык Сенден гана. Мен кыйын болгонум үчүн эмес, Сен мээримдүү болгонуң үчүн».",
+     "from": 128,
+     "frames": 246,
+     "timing": "audio",
+     "audio": "i10-s03_1_1b1a40ddd3defacf.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Сен баарын көрүп, угуп, билип турасың. Ушул жакшылыкты мага Сен бердиң. Алхамдулиллах!»",
+     "from": 374,
+     "frames": 239,
+     "timing": "audio",
+     "audio": "i10-s03_2_a84e504bff219653.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s03#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Сага мактоо болсун. Сен бербесең, ким берет эле?» — деп жүрөктөн айтасың.",
+     "from": 613,
+     "frames": 196,
+     "timing": "audio",
+     "audio": "i10-s03_3_b9818de92a42482c.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s03#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда: «Силердеги ар бир жакшылык — Аллахтан», — дейт. Нахл сүрөсү, элүү үчүнчү аят.",
+     "from": 809,
+     "frames": 248,
+     "timing": "audio",
+     "audio": "i10-s03_4_2b9e703b9e61411d.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s03#5",
+     "type": "visual",
+     "speaker": null,
+     "text": "Үй-бүлө дасторкондо жылмаят; бала колун көтөрүп шүгүр айтат",
+     "from": 1057,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "i10-s04",
+   "chapter": "i10",
+   "chapterTitle": "Зикир — жүрөктүн тынчтыгы",
+   "title": "Аллаху акбар",
+   "setting": "тоо, шаркыратма",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "АЛЛАХУ АКБАР = «Аллах Улук!»",
+    "таң калыштуу нерсе → муну Аллах гана кыла алат"
+   ],
+   "animation": [
+    "Чоң шаркыратма тоодон агат",
+    "анын үстүндө асан-үсөн пайда болот"
+   ],
+   "from": 37205,
+   "frames": 1094,
+   "beats": [
+    {
+     "key": "i10-s04#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анан жашоодо бир таң калыштуу нерсени көрдүң.",
+     "from": 0,
+     "frames": 114,
+     "timing": "audio",
+     "audio": "i10-s04_0_24349424bc1c7bd5.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s04#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Муну бир гана Аллах кыла алат. Аллахым, муну Сен гана кыла аласың. Сен Улуксуң! Аллаху акбар!»",
+     "from": 114,
+     "frames": 282,
+     "timing": "audio",
+     "audio": "i10-s04_1_44e47df33ec4103d.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s04#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Таң калуучу нерсени көргөндө акылыбыз да, жүрөгүбүз да таң калат. Ошондо «Аллаху акбар» дейбиз.",
+     "from": 396,
+     "frames": 268,
+     "timing": "audio",
+     "audio": "i10-s04_2_ce265a05dc26e47f.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s04#3",
+     "type": "visual",
+     "speaker": null,
+     "text": "Шаркыратманын үстүндө асан-үсөн жаркырайт; канаттуулар учуп өтөт",
+     "from": 664,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "i10-s04#4",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Мен Ысык-Көлдү биринчи көргөндө «Аллаху акбар!» дегем!",
+     "from": 784,
+     "frames": 150,
+     "timing": "audio",
+     "audio": "i10-s04_4_4b817a25d9bcae87.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i10-s04#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азамат, Бектур! Ысык-Көл да — Аллахтын кереметинин бири.",
+     "from": 934,
+     "frames": 160,
+     "timing": "audio",
+     "audio": "i10-s04_5_0c946f6f04331a02.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i11-s01",
+   "chapter": "i11",
+   "chapterTitle": "Тилден эмес — жүрөктөн",
+   "title": "Тасбих санап эле…",
+   "setting": "бөлмө: тасбих",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "тил менен гана ✗ → жүрөк тынчыбайт",
+    "жүрөк + акыл + тил ✓ → байланыш"
+   ],
+   "animation": [
+    "Бир бала тасбих санап, бирок телевизорду карап отурат",
+    "экинчи бала көзүн жумуп, маанисин ойлоп айтат — анын жанында жарык пайда болот"
+   ],
+   "from": 38299,
+   "frames": 1334,
+   "beats": [
+    {
+     "key": "i11-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Тилден эмес — жүрөктөн",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 11
+    },
+    {
+     "key": "i11-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Субханаллахтын ар бирин айтканда жүрөктөн, акылдан таң калып айтсак — байланыш ошондой болот.",
+     "from": 90,
+     "frames": 232,
+     "timing": "audio",
+     "audio": "i11-s01_0_3fbef4f1897ea452.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i11-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жөн эле тил менен «Субханаллах, Субханаллах» деп, башка жакты карап, тасбих санап отурсак…",
+     "from": 322,
+     "frames": 243,
+     "timing": "audio",
+     "audio": "i11-s01_1_75556e2fd47674d7.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i11-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анда Аллахты эстеген жокпуз. Жүрөк зикирден тынчтык таба албайт.",
+     "from": 565,
+     "frames": 178,
+     "timing": "audio",
+     "audio": "i11-s01_2_19e5f81321d10ef0.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i11-s01#3",
+     "type": "pause",
+     "speaker": null,
+     "text": "балдар ойлонот",
+     "from": 743,
+     "frames": 60,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "i11-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кана, балдар, ким туура кылып атат? Телевизорду карап санаганбы, же маанисин ойлоп айтканбы?",
+     "from": 803,
+     "frames": 255,
+     "timing": "audio",
+     "audio": "i11-s01_4_8ddac847bd7a2f39.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i11-s01#5",
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Маанисин ойлоп айткан!",
+     "from": 1058,
+     "frames": 87,
+     "timing": "audio",
+     "audio": "i11-s01_5_82aceacf0b989b9d.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i11-s01#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Туура. Зикирдин саны да сооп, бирок жүрөк менен айтылса — андан да сонун.",
+     "from": 1145,
+     "frames": 189,
+     "timing": "audio",
+     "audio": "i11-s01_6_9750716df115957b.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i11-s02",
+   "chapter": "i11",
+   "chapterTitle": "Тилден эмес — жүрөктөн",
+   "title": "Намаздан кийинки үч зикир",
+   "setting": "класс, доска",
+   "camera": "доска ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "намаздан кийин: Субханаллах 33 · Алхамдулиллах 33 · Аллаху акбар 34 (Муслим)",
+    "маанисин ойлоп!"
+   ],
+   "animation": [
+    "Доскада үч сөз жана сандар жазылат, ар бирине кичинекей сүрөт: гүл, нан, тоо"
+   ],
+   "from": 39633,
+   "frames": 1376,
+   "beats": [
+    {
+     "key": "i11-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул үч сөздү биз күн сайын намаздан кийин айтабыз.",
+     "from": 0,
+     "frames": 131,
+     "timing": "audio",
+     "audio": "i11-s02_0_c4744c952d69a8ed.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i11-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам намаздан кийин отуз үч жолу Субханаллах, отуз үч жолу Алхамдулиллах, отуз төрт жолу Аллаху акбар деп айтууну үйрөткөн. Бул хадисти имам Муслим жеткирген.",
+     "from": 131,
+     "frames": 500,
+     "timing": "audio",
+     "audio": "i11-s02_1_7067d97ab19faaf7.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i11-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ар бирин айтканда маанисин көз алдыңа келтирип айтсаң — таң калып, баалап, ыраазы болуп — жүрөгүң эс ала баштайт.",
+     "from": 631,
+     "frames": 277,
+     "timing": "audio",
+     "audio": "i11-s02_2_f11cd6a0305c9795.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i11-s02#3",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Гүлдү элестетип — Субханаллах, нанды элестетип — Алхамдулиллах, тоону элестетип — Аллаху акбар!",
+     "from": 908,
+     "frames": 318,
+     "timing": "audio",
+     "audio": "i11-s02_3_a266299ccfc70566.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i11-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кандай сонун ойлоп таптың, Айзада! Ушинтип айтып көргүлө, балдар.",
+     "from": 1226,
+     "frames": 150,
+     "timing": "audio",
+     "audio": "i11-s02_4_cc85bb1be2341a32.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i11-s03",
+   "chapter": "i11",
+   "chapterTitle": "Тилден эмес — жүрөктөн",
+   "title": "Баары Аллахтан",
+   "setting": "класс, доска",
+   "camera": "устаз ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "Аллах «БОЛ» десе → болот",
+    "Аллах каалабаса → эч ким кыла албайт"
+   ],
+   "animation": [
+    "Устаз доскага «БОЛ!» деп жазат"
+   ],
+   "from": 41009,
+   "frames": 1219,
+   "beats": [
+    {
+     "key": "i11-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бүт нерсе Аллахтан. Аллах «бол» десе — болот.",
+     "from": 0,
+     "frames": 155,
+     "timing": "audio",
+     "audio": "i11-s03_0_b4ca38487d1c3539.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i11-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах «болбосун» десе — эч качан болбойт. Жерди казып, дүйнөнүн аркы бетине чыгып кетсең да, ал иш болбойт.",
+     "from": 155,
+     "frames": 282,
+     "timing": "audio",
+     "audio": "i11-s03_1_3048b6f973b49ac9.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i11-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам Ибн Аббаска радиаллаху анху: «Бүт адамдар чогулуп сага пайда келтирейин десе да, Аллах жазбаса — келтире алышпайт», — деп үйрөткөн. Бул хадисти имам Тирмизи жеткирген.",
+     "from": 437,
+     "frames": 481,
+     "timing": "audio",
+     "audio": "i11-s03_2_5bd8aee273bf52d9.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i11-s03#3",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Анда эмнеден болсо да коркпойбуз, Аллахка таянабыз!",
+     "from": 918,
+     "frames": 153,
+     "timing": "audio",
+     "audio": "i11-s03_3_af722afded844f69.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i11-s03#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Туура, Бектур. Мына, ыймандын дагы бир пайдасы.",
+     "from": 1071,
+     "frames": 148,
+     "timing": "audio",
+     "audio": "i11-s03_4_da21027362a228fc.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i12-s01",
+   "chapter": "i12",
+   "chapterTitle": "Чынчылдык көз көргөндөн башталат",
+   "title": "Адегенде адамдарга чынчыл",
+   "setting": "үй: сынган ваза",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "жүрөктү тазалоо ← ЧЫНЧЫЛДЫК",
+    "1) көз көргөндөргө чынчыл → 2) Аллахка чынчыл"
+   ],
+   "animation": [
+    "Бала вазаны сындырып алат",
+    "апасы келгенде ал чындыкты айтат",
+    "апасы аны кучактайт"
+   ],
+   "from": 42228,
+   "frames": 1851,
+   "beats": [
+    {
+     "key": "i12-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Чынчылдык көз көргөндөн башталат",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 12
+    },
+    {
+     "key": "i12-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жүрөктү тазалоо үчүн эмне керек? Чынчылдык.",
+     "from": 90,
+     "frames": 131,
+     "timing": "audio",
+     "audio": "i12-s01_0_9313ae69c0f990dd.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i12-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Эч кимди алдабайсың. Биринчи — көзүң көрүп тургандарды алдабаганга үйрөн.",
+     "from": 221,
+     "frames": 203,
+     "timing": "audio",
+     "audio": "i12-s01_1_b4b645245a8012e4.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i12-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Көзүң көргөндөрдү алдабаганга үйрөнсөң, андан кийин жүрөгүң көзүң көрбөгөн Аллахка чынчыл болот.",
+     "from": 424,
+     "frames": 236,
+     "timing": "audio",
+     "audio": "i12-s01_2_f1610f7b8b9d8d63.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i12-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Эгер көзүң көрүп тургандарды алдай берсең — жүрөгүң Аллахка эч качан чынчыл боло албайт.",
+     "from": 660,
+     "frames": 210,
+     "timing": "audio",
+     "audio": "i12-s01_3_4460fef9a7aaa33f.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i12-s01#4",
+     "type": "visual",
+     "speaker": null,
+     "text": "Бала сынган вазанын жанында турат; апасы кирип келет; бала чындыкты айтат, апасы аны кучактап жылмаят",
+     "from": 870,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "i12-s01#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам: «Чынчылдык жакшылыкка, жакшылык бейишке алып барат», — деген. Бул хадисти Бухари жана Муслим жеткирген.",
+     "from": 990,
+     "frames": 361,
+     "timing": "audio",
+     "audio": "i12-s01_5_c7d768a78e621423.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i12-s01#6",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Устаз, мен бир жолу сүттү төгүп алып, «мышык төктү» дегем… Анан уялгам.",
+     "from": 1351,
+     "frames": 214,
+     "timing": "audio",
+     "audio": "i12-s01_6_e8653879814f1493.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i12-s01#7",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Айзада, муну айтканың — чынчылдык! Эми ар дайым чындыкты айтабыз, макулбу?",
+     "from": 1565,
+     "frames": 217,
+     "timing": "audio",
+     "audio": "i12-s01_7_0bd2dc2bb9db760d.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i12-s01#8",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Макул, устаз!",
+     "from": 1782,
+     "frames": 69,
+     "timing": "audio",
+     "audio": "e04-s02_4_1f17acc2ad1ee76b.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i12-s02",
+   "chapter": "i12",
+   "chapterTitle": "Чынчылдык көз көргөндөн башталат",
+   "title": "Кадам-кадам менен",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "чынчылдык → кадам · кадам · кадам ↑",
+    "бир күндө эмес — дайыма тырышуу"
+   ],
+   "animation": [
+    "Доскада тепкич тартылат, кичинекей адамча тепкичтен өйдө көтөрүлөт"
+   ],
+   "from": 44079,
+   "frames": 1052,
+   "beats": [
+    {
+     "key": "i12-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул көп убакыт алат. «Бир күндө эле чынчыл болуп калам» деп ойлобогула.",
+     "from": 0,
+     "frames": 169,
+     "timing": "audio",
+     "audio": "i12-s02_0_51daf49f4dfa9fd3.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i12-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Этап-этап менен, дайыма өзүңдү көзөмөлдөп, өзгөртүп отуруп — анан ошол абалга жетесиң.",
+     "from": 169,
+     "frames": 220,
+     "timing": "audio",
+     "audio": "i12-s02_1_1cb73ab29b64c13d.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i12-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кудайды олуттуу көрбөгөн адам адамдарды алдап жүрүп, Кудайды да алдай алам деп ойлойт.",
+     "from": 389,
+     "frames": 205,
+     "timing": "audio",
+     "audio": "i12-s02_2_c833526cddb29d3b.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i12-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошон үчүн устаз кайталайт: Кудайга чынчыл болуу үчүн, адегенде көзүң көргөндөргө чынчыл бол.",
+     "from": 594,
+     "frames": 248,
+     "timing": "audio",
+     "audio": "i12-s02_3_224bab1549ad31b8.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i12-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Канчалык көп билген сайын, Аллахка жакындаган сайын, ошончолук туура болууга тырышыш керек.",
+     "from": 842,
+     "frames": 210,
+     "timing": "audio",
+     "audio": "i12-s02_4_ddd5dd54f0bc8e58.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i12-s03",
+   "chapter": "i12",
+   "chapterTitle": "Чынчылдык көз көргөндөн башталат",
+   "title": "Адамдарга «рахмат»",
+   "setting": "мектеп: класс",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "адамдарга «РАХМАТ» → Аллахка ШҮГҮР",
+    "«Адамдарга ыраазы болбогон Аллахка шүгүр кылбайт» (Абу Дауд, Тирмизи)"
+   ],
+   "animation": [
+    "Бала мугалимге гүл берип «рахмат» дейт",
+    "апасына чай куюп берет"
+   ],
+   "from": 45131,
+   "frames": 867,
+   "beats": [
+    {
+     "key": "i12-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Шүгүр да ошондой. Адегенде адамдарга ыраазычылык айт. Анан Аллахка шүгүр кыласың.",
+     "from": 0,
+     "frames": 225,
+     "timing": "audio",
+     "audio": "i12-s03_0_a9a7d421dd4c6a92.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i12-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сага жакшылык кылган адамга «рахмат» айта албасаң — Аллахка да шүгүр кыла албайсың.",
+     "from": 225,
+     "frames": 189,
+     "timing": "audio",
+     "audio": "i12-s03_1_97fb42ef590898bb.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i12-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам: «Адамдарга ыраазычылык билдирбеген Аллахка шүгүр кылбайт», — деген. Бул хадисти Абу Дауд жана Тирмизи жеткирген.",
+     "from": 414,
+     "frames": 363,
+     "timing": "audio",
+     "audio": "i12-s03_2_a674609022a44407.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i12-s03#3",
+     "type": "visual",
+     "speaker": null,
+     "text": "Бала мугалимге гүл берет; кыз апасына чай куюп берет, апасы жылмаят",
+     "from": 777,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "i12-s04",
+   "chapter": "i12",
+   "chapterTitle": "Чынчылдык көз көргөндөн башталат",
+   "title": "Убадага бек бол",
+   "setting": "класс, доска",
+   "camera": "устаз ири план → балдарга",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "УБАДА → аткарабыз ✓",
+    "адамдарга ишеним ↔ Аллахка ишеним"
+   ],
+   "animation": [
+    "Устаз эки колун кармаштырып «убада» белгисин көрсөтөт"
+   ],
+   "from": 45998,
+   "frames": 1070,
+   "beats": [
+    {
+     "key": "i12-s04#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азыр адамдар бири-бирине ишенбей калышкан.",
+     "from": 0,
+     "frames": 121,
+     "timing": "audio",
+     "audio": "i12-s04_0_c6dd592202901b6f.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i12-s04#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз бир кишиге убада берген эле. Бирок убакыт келгенде мүмкүнчүлүгү болбой, мөөнөтүн жылдырууга туура келди. Ал киши дароо ишенбей калды.",
+     "from": 121,
+     "frames": 332,
+     "timing": "audio",
+     "audio": "i12-s04_1_a0def99fbdc4b018.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i12-s04#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз мындай дейт: адамга ишене албасаң — Аллахка да ишенүү кыйын болот.",
+     "from": 453,
+     "frames": 198,
+     "timing": "audio",
+     "audio": "i12-s04_2_5be739a01302d64f.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i12-s04#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошон үчүн убада берсек — аткарабыз. Аткара албай калсак — алдын ала айтып, кечирим сурайбыз. Аллах Куранда: «Убаданы аткаргыла», — дейт. Исра сүрөсү, отуз төртүнчү аят.",
+     "from": 651,
+     "frames": 419,
+     "timing": "audio",
+     "audio": "i12-s04_3_d2e18e45ade61057.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i13-s01",
+   "chapter": "i13",
+   "chapterTitle": "Намаз — жүрөктүн машыгуусу",
+   "title": "Ички «настройка»",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "НАМАЗ ×5 → жүрөктүн «настройкасы» оңолот",
+    "окубасак → бузулат ✗"
+   ],
+   "animation": [
+    "Доскада радионун тегерек баскычы тартылат",
+    "ал бурулуп, ызы-чуу толкуну түз толкунга айланат"
+   ],
+   "from": 47068,
+   "frames": 1093,
+   "beats": [
+    {
+     "key": "i13-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Намаз — жүрөктүн машыгуусу",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 13
+    },
+    {
+     "key": "i13-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошон үчүн Аллах намазды кандай кылган? Күнүнө беш жолу. Аллахты дайыма эскерип туруу үчүн.",
+     "from": 90,
+     "frames": 227,
+     "timing": "audio",
+     "audio": "i13-s01_0_51c08f1c7a988504.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i13-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бузулуп кетебиз дегенде сырткы келбетибиз эмес — ички «настройкабыз» бузулат.",
+     "from": 317,
+     "frames": 196,
+     "timing": "audio",
+     "audio": "i13-s01_1_e41765bdbb747207.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i13-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Беш убак намаз окуп, Аллах менен байланышып турсаң — күн өткөн сайын жүрөгүң өзгөрө баштайт.",
+     "from": 513,
+     "frames": 222,
+     "timing": "audio",
+     "audio": "i13-s01_2_a565e98c7a909056.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i13-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда: «Намаз адамды жаман, уят иштерден токтотот», — дейт. Анкабут сүрөсү, кырк бешинчи аят.",
+     "from": 735,
+     "frames": 268,
+     "timing": "audio",
+     "audio": "i13-s01_3_f709eaedbeebff8b.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i13-s01#4",
+     "type": "visual",
+     "speaker": null,
+     "text": "Радионун баскычы бурулат; ызы-чуу толкуну акырындап таза, түз толкунга айланат",
+     "from": 1003,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "i13-s02",
+   "chapter": "i13",
+   "chapterTitle": "Намаз — жүрөктүн машыгуусу",
+   "title": "Кырк күн тырышсак",
+   "setting": "класс, доска",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "40 КҮН жүрөктөн намаз → мүнөз өзгөрөт: жоош · сабырдуу · ачууланбайт"
+   ],
+   "animation": [
+    "Доскада календардын кырк күнү бирден белгиленет"
+   ],
+   "from": 48161,
+   "frames": 970,
+   "beats": [
+    {
+     "key": "i13-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз өз тажрыйбасынан айтат: кырк күн бирдей Аллах менен жүрөктөн байланышсаң — өзгөрөсүң.",
+     "from": 0,
+     "frames": 229,
+     "timing": "audio",
+     "audio": "i13-s02_0_965853590194fc05.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i13-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мүнөзүң өзгөрөт. Ички сезимдериң өзгөрөт. Бир аз жоош болуп каласың.",
+     "from": 229,
+     "frames": 189,
+     "timing": "audio",
+     "audio": "i13-s02_1_0eb2756f239ed6c5.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i13-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мурункудай бирөө бир нерсе десе эле жарылып кетпейсиң. Тынч болосуң, сабыр кыласың.",
+     "from": 418,
+     "frames": 214,
+     "timing": "audio",
+     "audio": "i13-s02_2_614fb5ef06a21853.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i13-s02#3",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Мен да кырк күн намазымды калтырбай окуп көрөм!",
+     "from": 632,
+     "frames": 126,
+     "timing": "audio",
+     "audio": "i13-s02_3_1ce82e313a7941a1.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i13-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азамат, Бектур! Календарга белги коюп жүр. Кырк күндөн кийин айтып бересиң, макулбу?",
+     "from": 758,
+     "frames": 212,
+     "timing": "audio",
+     "audio": "i13-s02_4_c406f62215b5aec2.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i13-s03",
+   "chapter": "i13",
+   "chapterTitle": "Намаз — жүрөктүн машыгуусу",
+   "title": "Денең намазда, оюң базарда",
+   "setting": "класс, доска",
+   "camera": "устаз ири план → балдарга",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "денең намазда · оюң базарда ✗",
+    "оюбуз — Аллахта ✓"
+   ],
+   "animation": [
+    "Устаз башын чайкап жылмаят",
+    "анан колун жүрөгүнө коёт"
+   ],
+   "from": 49131,
+   "frames": 768,
+   "beats": [
+    {
+     "key": "i13-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Намазда ката кетирүү көбүнчө оюбуз башка жакка кетип калганда болот.",
+     "from": 0,
+     "frames": 171,
+     "timing": "audio",
+     "audio": "i13-s03_0_4de97161f65aacd7.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i13-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Денең намазда турат, а оюң базарда жүрөт.",
+     "from": 171,
+     "frames": 135,
+     "timing": "audio",
+     "audio": "i13-s03_1_b9a1f36228bec58e.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i13-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошон үчүн намазга турганда: «Мен азыр Аллахтын алдында турам», — деп эстейбиз. Куранда: «Намазында моюн сунгандар ийгиликке жетишти», — делет. Муъминун сүрөсү, биринчи жана экинчи аяттар.",
+     "from": 306,
+     "frames": 462,
+     "timing": "audio",
+     "audio": "i13-s03_2_cca0a9ded21258a6.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i14-s01",
+   "chapter": "i14",
+   "chapterTitle": "Текеберлик белгиси",
+   "title": "Бирөө катаңды айтса",
+   "setting": "мектеп короосу",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "катаңды айтышса: ачууланба ✗ → ук → ойлон → кабыл ал ✓"
+   ],
+   "animation": [
+    "Мектеп короосунда кичинекей бала Бектурга бир нерсе айтат",
+    "Бектур адегенде кабагын бүркөйт, анан ойлонуп, жылмаят"
+   ],
+   "from": 49899,
+   "frames": 1614,
+   "beats": [
+    {
+     "key": "i14-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Текеберлик белгиси",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 14
+    },
+    {
+     "key": "i14-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бирөө бир нерсе деп койсо эле жарылып, урушуп кетсең — демек, сенде текеберлик бар.",
+     "from": 90,
+     "frames": 193,
+     "timing": "audio",
+     "audio": "i14-s01_0_76f9b4ff5be12491.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i14-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бирөө сенин кемчилигиңди айтса: биринчи угуп, ойлонуп көр. Токтоп тур. Чын эле болушу мүмкүн.",
+     "from": 283,
+     "frames": 232,
+     "timing": "audio",
+     "audio": "i14-s01_1_7a73b5ed081bfe6b.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i14-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Эгер чын болсо — мойнуңа алып, оңдойсуң.",
+     "from": 515,
+     "frames": 124,
+     "timing": "audio",
+     "audio": "i14-s01_2_f134958ea0e9b739.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i14-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Адамдын текеберлиги өзүнөн кичүү же алсыз бирөө анын кемчилигин айтканда билинет.",
+     "from": 639,
+     "frames": 214,
+     "timing": "audio",
+     "audio": "i14-s01_3_9ee8a3c02dc50391.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i14-s01#4",
+     "type": "visual",
+     "speaker": null,
+     "text": "Кичинекей бала Бектурдун бут кийиминин боосун көрсөтөт; Бектур адегенде ачууланат, анан ылдый карап, боосун байлап, рахмат айтат",
+     "from": 853,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "i14-s01#5",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Устаз, ал менин бут кийимимдин боосу чечилип калганын айтыптыр… Мен адегенде ачууланып кеттим.",
+     "from": 973,
+     "frames": 229,
+     "timing": "audio",
+     "audio": "i14-s01_5_271dbeae8e0881dc.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i14-s01#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бирок кийин рахмат айттың го, Бектур? Мына ушул — текеберликти жеңгениң!",
+     "from": 1202,
+     "frames": 178,
+     "timing": "audio",
+     "audio": "i14-s01_6_ddb759edfe7fb366.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i14-s01#7",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кемчилигиңди кабыл алып: «А, менде ушундай нерсе бар экен», — десең — анда сенде текеберлик жок.",
+     "from": 1380,
+     "frames": 234,
+     "timing": "audio",
+     "audio": "i14-s01_7_71c2cb65d0bf76cc.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i14-s02",
+   "chapter": "i14",
+   "chapterTitle": "Текеберлик белгиси",
+   "title": "Сезимдерди тарбиялайбыз",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "ар бирибизде: ачуу · текеберлик · кубаныч · мээрим",
+    "текеберликти ӨСТҮРБӨЙБҮЗ — ТАРБИЯЛАЙБЫЗ"
+   ],
+   "animation": [
+    "Доскада кичинекей көчөт тартылат",
+    "бир бутагы кайчы менен кыркылат"
+   ],
+   "from": 51513,
+   "frames": 779,
+   "beats": [
+    {
+     "key": "i14-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Текеберлик сезими ар бир адамдын ичинде бар. Аллах аны коюп койгон.",
+     "from": 0,
+     "frames": 176,
+     "timing": "audio",
+     "audio": "i14-s02_0_e8c57ae01415b254.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i14-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Биз аны өстүрбөй, тарбиялап, кармап турушубуз керек.",
+     "from": 176,
+     "frames": 145,
+     "timing": "audio",
+     "audio": "i14-s02_1_7d1f9aa99217b02e.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i14-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сыртыбыз ар башка болгону менен, ичибиздеги сезимдер окшош.",
+     "from": 321,
+     "frames": 155,
+     "timing": "audio",
+     "audio": "i14-s02_2_b205d8d3967f841f.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i14-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда: «Нафсын тазалаган адам ийгиликке жетти», — дейт. Шамс сүрөсү, тогузунчу аят.",
+     "from": 476,
+     "frames": 243,
+     "timing": "audio",
+     "audio": "i14-s02_3_04af9515c888b601.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i14-s02#4",
+     "type": "pause",
+     "speaker": null,
+     "text": "балдар ойлонот",
+     "from": 719,
+     "frames": 60,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "i15-s01",
+   "chapter": "i15",
+   "chapterTitle": "Жүрөк — денебиздин падышасы",
+   "title": "Ички «настройка» жана Пайгамбар",
+   "setting": "класс, доска",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "ачуулануу · кубаныч · мээрим → баарыбызда бар",
+    "Пайгамбарыбыз (с.а.в.) → мүнөздү ОҢДОО үчүн келген"
+   ],
+   "animation": [
+    "Доскада үч бет белгиси тартылат: ачуулуу, кубанычтуу, мээримдүү"
+   ],
+   "from": 52292,
+   "frames": 1573,
+   "beats": [
+    {
+     "key": "i15-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Жүрөк — денебиздин падышасы",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 15
+    },
+    {
+     "key": "i15-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мисалы, бир адамда ачуулануу сезими күчтүү. Экинчисинде — кубаныч сезими. Үчүнчүсүндө — мээрим сезими.",
+     "from": 90,
+     "frames": 270,
+     "timing": "audio",
+     "audio": "i15-s01_0_a8c2fddd0f7ae836.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i15-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Негизи бардыгыбыз окшошпуз, ичибизде ушул сезимдердин баары бар. Болгону ар ким ар түрдүү тарбияланган.",
+     "from": 360,
+     "frames": 265,
+     "timing": "audio",
+     "audio": "i15-s01_1_5f40f45e5e2850ad.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i15-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам ошол ички сезимдерибизди оңдоп, түзөп, «настройкалап» берүү үчүн келген.",
+     "from": 625,
+     "frames": 263,
+     "timing": "audio",
+     "audio": "i15-s01_2_6adedad1df31d4ed.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i15-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз: «Мен жакшы мүнөздү толуктоо үчүн жиберилдим», — деген. Бул хадисти имам Ахмад жеткирген.",
+     "from": 888,
+     "frames": 270,
+     "timing": "audio",
+     "audio": "i15-s01_3_f4c3b750f189cd88.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i15-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Адам кантип көрбөй туруп Раббисине ыйман келтирет? Кантип туура жолду табат?",
+     "from": 1158,
+     "frames": 203,
+     "timing": "audio",
+     "audio": "i15-s01_4_fbb5d8005d4f04e0.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i15-s01#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мунун баары жүрөгүбүздөгү «настройкадан» башталат. Ал оңолсо — калганы да оңоло баштайт.",
+     "from": 1361,
+     "frames": 212,
+     "timing": "audio",
+     "audio": "i15-s01_5_09eec6c2be53987b.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i15-s02",
+   "chapter": "i15",
+   "chapterTitle": "Жүрөк — денебиздин падышасы",
+   "title": "Бир кесим эт",
+   "setting": "класс, доска",
+   "camera": "доска ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "«Денеде бир кесим эт бар… ал — ЖҮРӨК» (Бухари, Муслим)",
+    "жүрөк ✊ = муштумдай"
+   ],
+   "animation": [
+    "Доскада адамдын силуэти, ортосунда жүрөк жарык чачат",
+    "жүрөк оңолгондо бүт силуэт жашыл түскө боёлот"
+   ],
+   "from": 53865,
+   "frames": 1266,
+   "beats": [
+    {
+     "key": "i15-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыздын хадисинде мындай делет: «Денеде бир кесим эт бар. Ал оңолсо — бүт дене оңолот. Ал бузулса — бүт дене бузулат. Билгиле, ал — жүрөк».",
+     "from": 0,
+     "frames": 399,
+     "timing": "audio",
+     "audio": "i15-s02_0_5d5fa38433938097.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i15-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул хадисти имам Бухари жана имам Муслим жеткирген.",
+     "from": 399,
+     "frames": 150,
+     "timing": "audio",
+     "audio": "h03-s02_2_33a52025c198c00a.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i15-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ар бирибиздин жүрөгүбүз өзүбүздүн муштумубуздай болот.",
+     "from": 549,
+     "frames": 148,
+     "timing": "audio",
+     "audio": "i15-s02_2_9c72e0197db43d5b.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i15-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кана, балдар, муштумуңарды түйүп көргүлөчү. Мына, жүрөгүңөр ушундай!",
+     "from": 697,
+     "frames": 182,
+     "timing": "audio",
+     "audio": "i15-s02_3_d5f72b9b28f9a4ba.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i15-s02#4",
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Ушунчалык кичинекейби?",
+     "from": 879,
+     "frames": 89,
+     "timing": "audio",
+     "audio": "i15-s02_4_c06a9d381bf8d879.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i15-s02#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кичинекей, бирок бүт денени башкарат. Ошон үчүн аны таза кармайбыз.",
+     "from": 968,
+     "frames": 178,
+     "timing": "audio",
+     "audio": "i15-s02_5_fe3e78024df962d3.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i15-s02#6",
+     "type": "visual",
+     "speaker": null,
+     "text": "Силуэттин ортосундагы жүрөк жаркырап, бүт дене жашыл нурга боёлот",
+     "from": 1146,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "i15-s03",
+   "chapter": "i15",
+   "chapterTitle": "Жүрөк — денебиздин падышасы",
+   "title": "Аллахтын достору",
+   "setting": "асман: түнкү жылдыздар",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "АУЛИЯ = Аллахтын достору",
+    "тазалык · таква · илим · ыйман",
+    "«Аллахтын досторуна коркуу да, кайгы да жок» — Юнус, 62"
+   ],
+   "animation": [
+    "Түнкү асманда жылдыздар бирден жанат"
+   ],
+   "from": 55131,
+   "frames": 1293,
+   "beats": [
+    {
+     "key": "i15-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жүрөгүң тазаланган сайын Аллахка жакындай бересиң. Бардык нерседе Аллахка чынчыл болосуң.",
+     "from": 0,
+     "frames": 222,
+     "timing": "audio",
+     "audio": "i15-s03_0_bd06e801691bf5b1.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i15-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ушундай адамдарды «аулия» дешет. Аулия — арабча «Аллахтын достору» деген сөз.",
+     "from": 222,
+     "frames": 234,
+     "timing": "audio",
+     "audio": "i15-s03_1_cdeeff690bd44efe.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i15-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Алар бул даражага тазалык, таква, илим жана ыйман менен жетишкен.",
+     "from": 456,
+     "frames": 200,
+     "timing": "audio",
+     "audio": "i15-s03_2_a7d47bb7f3a1ec82.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i15-s03#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда: «Билгиле, Аллахтын досторуна коркуу да жок, кайгы да жок», — дейт. Юнус сүрөсү, алтымыш экинчи аят.",
+     "from": 656,
+     "frames": 316,
+     "timing": "audio",
+     "audio": "i15-s03_3_13fa4be9d4ef2921.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i15-s03#4",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Биз да Аллахтын досу боло алабызбы?",
+     "from": 972,
+     "frames": 114,
+     "timing": "audio",
+     "audio": "i15-s03_4_32d5c8681a559f60.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i15-s03#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Албетте, Айзада! Ыйман келтирип, жүрөгүн таза кармаган ар бир адам Аллахка жакын.",
+     "from": 1086,
+     "frames": 207,
+     "timing": "audio",
+     "audio": "i15-s03_5_0762fda0cfdeaa91.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "i16-s01",
+   "chapter": "i16",
+   "chapterTitle": "Корутунду",
+   "title": "Эмнени үйрөндүк?",
+   "setting": "класс, доска",
+   "camera": "жалпы план → доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "1. ЫЙМАН = Аллах менен байланыш",
+    "2. Бакыт → таануу · сүйүү · кулчулук",
+    "3. Беш убак намаз ⚡",
+    "4. Зикир — жүрөктөн",
+    "5. Чынчылдык · шүгүр · убада",
+    "6. Жүрөк — падыша"
+   ],
+   "animation": [
+    "Доскада сабактын негизги ойлору бирден пайда болот"
+   ],
+   "from": 56424,
+   "frames": 1373,
+   "beats": [
+    {
+     "key": "i16-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Корутунду",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 16
+    },
+    {
+     "key": "i16-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кана, балдар, бүгүнкү сабакты эстейли. Ыйман деген эмне?",
+     "from": 90,
+     "frames": 174,
+     "timing": "audio",
+     "audio": "i16-s01_0_ad2b715027a06538.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i16-s01#1",
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Аллах менен байланыш!",
+     "from": 264,
+     "frames": 83,
+     "timing": "audio",
+     "audio": "i16-s01_1_68c499454716b4d8.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i16-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азаматсыңар! Чыныгы бакыт кайда?",
+     "from": 347,
+     "frames": 124,
+     "timing": "audio",
+     "audio": "i16-s01_2_ce23f517f9999b11.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i16-s01#3",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Аллахты таанууда, сүйүүдө жана Ага кулчулук кылууда!",
+     "from": 471,
+     "frames": 169,
+     "timing": "audio",
+     "audio": "i16-s01_3_5b377ae61338d6f7.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i16-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Күнүнө канча жолу «байланышка чыгабыз»?",
+     "from": 640,
+     "frames": 128,
+     "timing": "audio",
+     "audio": "i16-s01_4_a00971a7096d82a9.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i16-s01#5",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Беш жолу — беш убак намаз!",
+     "from": 768,
+     "frames": 112,
+     "timing": "audio",
+     "audio": "i16-s01_5_2bb38b618c12dbbf.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i16-s01#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Чынчылдык кайдан башталат?",
+     "from": 880,
+     "frames": 102,
+     "timing": "audio",
+     "audio": "i16-s01_6_1c238fc3515c3360.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i16-s01#7",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Апабызга, досторубузга чынчыл болуудан!",
+     "from": 982,
+     "frames": 131,
+     "timing": "audio",
+     "audio": "i16-s01_7_d2bcee678c1de546.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i16-s01#8",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мына, азаматсыңар! Жүрөк — денебиздин падышасы. Аны таза кармайлы.",
+     "from": 1113,
+     "frames": 200,
+     "timing": "audio",
+     "audio": "i16-s01_8_5b612710300fa039.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i16-s01#9",
+     "type": "pause",
+     "speaker": null,
+     "text": "балдар ойлонот",
+     "from": 1313,
+     "frames": 60,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "i16-s02",
+   "chapter": "i16",
+   "chapterTitle": "Корутунду",
+   "title": "Кийинки сабакка чейин",
+   "setting": "класс, доска",
+   "camera": "устаз ири план → жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "тапшырма: ✓ 5 убак намаз · ✓ зикир маанисин ойлоп · ✓ 3 кишиге «рахмат»",
+    "кийинки сабак: АДАЛ ТАМАК жана ТУУРА ЖОЛ"
+   ],
+   "animation": [
+    "Устаз жылмайып балдарга кол булгалайт",
+    "балдар китептерин жыйнашат"
+   ],
+   "from": 57797,
+   "frames": 1730,
+   "beats": [
+    {
+     "key": "i16-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Үй тапшырмасы: бүгүн үч кишиге чын жүрөктөн «рахмат» айткыла. Намаздан кийинки зикирди маанисин ойлоп айткыла.",
+     "from": 0,
+     "frames": 287,
+     "timing": "audio",
+     "audio": "i16-s02_0_bc4fd829afdeb763.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i16-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кийинки сабакта устаз жүрөккө сырттан эмне таасир этерин айтат: адал тамак, Туура жол жана Аллахтын кулу болуу.",
+     "from": 287,
+     "frames": 299,
+     "timing": "audio",
+     "audio": "i16-s02_1_f238e64f07937e9b.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i16-s02#2",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Тамак да жүрөккө таасир этеби?! Кызык экен!",
+     "from": 586,
+     "frames": 133,
+     "timing": "audio",
+     "audio": "i16-s02_2_9c14926ddc7ae4ed.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i16-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сабакты дуба менен бүтүрөлү: «Раббана атина фид-дунья хасана, ва фил-ахирати хасана, ва кина азабан-нар».",
+     "from": 719,
+     "frames": 325,
+     "timing": "audio",
+     "audio": "i16-s02_3_56450f6691ac19df.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "i16-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Раббибиз, бизге бул дүйнөдө да жакшылык бер, акыретте да жакшылык бер, бизди оттун азабынан сакта». Бакара сүрөсү, эки жүз биринчи аят.",
+     "from": 1044,
+     "frames": 332,
+     "timing": "audio",
+     "audio": "i16-s02_4_edf20cc7309ba4bf.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i16-s02#5",
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Амин!",
+     "from": 1376,
+     "frames": 56,
+     "timing": "audio",
+     "audio": "d09-s03_5_9ee9fb2be6291640.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i16-s02#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ассалому алейкум, балдар! Кийинки сабакта жолуккуча!",
+     "from": 1432,
+     "frames": 135,
+     "timing": "audio",
+     "audio": "j19-s03_6_2797230153beeec6.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i16-s02#7",
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Ваалейкум ассалам!",
+     "from": 1567,
+     "frames": 73,
+     "timing": "audio",
+     "audio": "j19-s03_7_42203656336c39f3.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "i16-s02#8",
+     "type": "visual",
+     "speaker": null,
+     "text": "Балдар кол булгалашат; доскада «Жүрөк — таза болсун ♥» деген жазуу калат",
+     "from": 1640,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  }
+ ]
+}

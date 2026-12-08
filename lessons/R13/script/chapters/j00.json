@@ -1,0 +1,110 @@
+{
+ "id": "j00",
+ "title_ky": "Ачылыш",
+ "planned_seconds": 110,
+ "source_ideas": [
+  "L57"
+ ],
+ "scenes": [
+  {
+   "id": "j00-s01",
+   "title_ky": "Кайра салам!",
+   "setting": "класс, доска",
+   "camera": "жалпы план → орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "өткөн сабак: ЫЙМАН = Аллах менен байланыш",
+    "бүгүн: АДАЛ ТАМАК · ТУУРА ЖОЛ · АЛЛАХТЫН КУЛУ"
+   ],
+   "animation": [
+    "Устаз кол булгалап учурашат",
+    "балдар партага отурушат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ассалому алейкум, балдар!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Ваалейкум ассалам, устаз!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бисмиллахир-Рахманир-Рахим. Сабакты Аллахтын аты менен баштайбыз.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кана, эстейличи: өткөн сабакта ыйман деген эмне деп үйрөндүк?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Ыйман — Аллах менен байланыш!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Жүрөк — денебиздин падышасы, аны таза кармайбыз!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азаматсыңар! Бүгүн болсо устаз бир кызыктуу суроону ачат: жүрөктү сырттан эмне өзгөртөт?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аны биринчи кезекте эмне өзгөртөт? Биздин жеген тамагыбыз.",
+     "source": [
+      "L57 00:31:06–00:31:24"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анда баштайлы! Экрандын алдындагы балдар, силер да биз менен ойлонгула, макулбу?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "visual",
+     "seconds": 3.0,
+     "description": "Доскада «АДАЛ ТАМАК» жана «ТУУРА ЖОЛ» деген сөздөр жазылат"
+    }
+   ]
+  }
+ ]
+}

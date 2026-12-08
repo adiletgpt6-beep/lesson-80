@@ -1,0 +1,4803 @@
+{
+ "lesson": {
+  "id": "R13",
+  "number": 13,
+  "title": "Адал тамак жана Туура жол",
+  "subtitle": "Аллахтын кулу болуу",
+  "opening_scene": "j00-s01",
+  "final_scene": "j19-s03",
+  "cover": true,
+  "topic": "Адал тамак жана Туура жол: Аллахтын кулу болуу"
+ },
+ "fps": 30,
+ "width": 1920,
+ "height": 1080,
+ "durationInFrames": 60178,
+ "plannedFrames": 54000,
+ "timing_note": "estimate unless beat.timing == 'audio'; blocked lines absent or replaced ([ПЕД])",
+ "stats": {
+  "lines": 253,
+  "audio": 253,
+  "estimate": 0,
+  "replaced": 0,
+  "dropped_scenes": []
+ },
+ "chapters": [
+  {
+   "id": "j00",
+   "title": "Ачылыш",
+   "from": 0,
+   "frames": 1591,
+   "planned_seconds": 110
+  },
+  {
+   "id": "j01",
+   "title": "Кошунанын тоогу",
+   "from": 1591,
+   "frames": 3548,
+   "planned_seconds": 230
+  },
+  {
+   "id": "j02",
+   "title": "Аллахты алдай албайбыз",
+   "from": 5139,
+   "frames": 3782,
+   "planned_seconds": 240
+  },
+  {
+   "id": "j03",
+   "title": "Белек окуясы жана дуба",
+   "from": 8921,
+   "frames": 3653,
+   "planned_seconds": 260
+  },
+  {
+   "id": "j04",
+   "title": "Тообо — жүрөктү жуу",
+   "from": 12574,
+   "frames": 2602,
+   "planned_seconds": 220
+  },
+  {
+   "id": "j05",
+   "title": "Халалан тайибан",
+   "from": 15176,
+   "frames": 2386,
+   "planned_seconds": 200
+  },
+  {
+   "id": "j06",
+   "title": "Жүз жол — бир Туура жол",
+   "from": 17562,
+   "frames": 2834,
+   "planned_seconds": 230
+  },
+  {
+   "id": "j07",
+   "title": "Кул — сыймыктуу наам",
+   "from": 20396,
+   "frames": 2971,
+   "planned_seconds": 230
+  },
+  {
+   "id": "j08",
+   "title": "Эки гана жол",
+   "from": 23367,
+   "frames": 3301,
+   "planned_seconds": 250
+  },
+  {
+   "id": "j09",
+   "title": "Фатихадагы Туура жол",
+   "from": 26668,
+   "frames": 2836,
+   "planned_seconds": 220
+  },
+  {
+   "id": "j10",
+   "title": "Издеген табат",
+   "from": 29504,
+   "frames": 2644,
+   "planned_seconds": 240
+  },
+  {
+   "id": "j11",
+   "title": "Текеберлик — жүрөктүн оорусу",
+   "from": 32148,
+   "frames": 2377,
+   "planned_seconds": 230
+  },
+  {
+   "id": "j12",
+   "title": "Мухаммад аль-Амин",
+   "from": 34525,
+   "frames": 3112,
+   "planned_seconds": 260
+  },
+  {
+   "id": "j13",
+   "title": "Эмне үчүн кээ бир тамак арам?",
+   "from": 37637,
+   "frames": 3458,
+   "planned_seconds": 260
+  },
+  {
+   "id": "j14",
+   "title": "Намаз качан парз болот?",
+   "from": 41095,
+   "frames": 3100,
+   "planned_seconds": 230
+  },
+  {
+   "id": "j15",
+   "title": "Арак — жамандыктын энеси",
+   "from": 44195,
+   "frames": 1249,
+   "planned_seconds": 170
+  },
+  {
+   "id": "j16",
+   "title": "Шайтан — адамдын душманы",
+   "from": 45444,
+   "frames": 2905,
+   "planned_seconds": 250
+  },
+  {
+   "id": "j17",
+   "title": "Бизди эмне коргойт?",
+   "from": 48349,
+   "frames": 3467,
+   "planned_seconds": 260
+  },
+  {
+   "id": "j18",
+   "title": "Аллахтын кечиримдүүлүгү",
+   "from": 51816,
+   "frames": 4473,
+   "planned_seconds": 280
+  },
+  {
+   "id": "j19",
+   "title": "Корутунду",
+   "from": 56289,
+   "frames": 3889,
+   "planned_seconds": 240
+  }
+ ],
+ "scenes": [
+  {
+   "id": "j00-s01",
+   "chapter": "j00",
+   "chapterTitle": "Ачылыш",
+   "title": "Кайра салам!",
+   "setting": "класс, доска",
+   "camera": "жалпы план → орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "өткөн сабак: ЫЙМАН = Аллах менен байланыш",
+    "бүгүн: АДАЛ ТАМАК · ТУУРА ЖОЛ · АЛЛАХТЫН КУЛУ"
+   ],
+   "animation": [
+    "Устаз кол булгалап учурашат",
+    "балдар партага отурушат"
+   ],
+   "from": 0,
+   "frames": 1591,
+   "beats": [
+    {
+     "key": "j00-s01#cover",
+     "type": "cover",
+     "speaker": null,
+     "text": "80 САБАКТЫН 13-САБАГЫ · Адал тамак жана Туура жол: Аллахтын кулу болуу",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "j00-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ассалому алейкум, балдар!",
+     "from": 90,
+     "frames": 69,
+     "timing": "audio",
+     "audio": "ch00-s01_1_43891c4c4ba288b1.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j00-s01#1",
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Ваалейкум ассалам, устаз!",
+     "from": 159,
+     "frames": 95,
+     "timing": "audio",
+     "audio": "ch00-s01_2_f367e1a255bca5da.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j00-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бисмиллахир-Рахманир-Рахим. Сабакты Аллахтын аты менен баштайбыз.",
+     "from": 254,
+     "frames": 184,
+     "timing": "audio",
+     "audio": "j00-s01_2_db053aa55752f2f8.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j00-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кана, эстейличи: өткөн сабакта ыйман деген эмне деп үйрөндүк?",
+     "from": 438,
+     "frames": 188,
+     "timing": "audio",
+     "audio": "j00-s01_3_459a97adbf7497e1.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j00-s01#4",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Ыйман — Аллах менен байланыш!",
+     "from": 626,
+     "frames": 109,
+     "timing": "audio",
+     "audio": "j00-s01_4_fb509b2909d28729.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j00-s01#5",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Жүрөк — денебиздин падышасы, аны таза кармайбыз!",
+     "from": 735,
+     "frames": 160,
+     "timing": "audio",
+     "audio": "j00-s01_5_3a97f9c3748b56bb.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j00-s01#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азаматсыңар! Бүгүн болсо устаз бир кызыктуу суроону ачат: жүрөктү сырттан эмне өзгөртөт?",
+     "from": 895,
+     "frames": 234,
+     "timing": "audio",
+     "audio": "j00-s01_6_9b197b3c81fd0595.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j00-s01#7",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аны биринчи кезекте эмне өзгөртөт? Биздин жеген тамагыбыз.",
+     "from": 1129,
+     "frames": 169,
+     "timing": "audio",
+     "audio": "j00-s01_7_8bf8576489261e6b.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j00-s01#8",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анда баштайлы! Экрандын алдындагы балдар, силер да биз менен ойлонгула, макулбу?",
+     "from": 1298,
+     "frames": 203,
+     "timing": "audio",
+     "audio": "j00-s01_8_17eea3d572a2ad8b.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j00-s01#9",
+     "type": "visual",
+     "speaker": null,
+     "text": "Доскада «АДАЛ ТАМАК» жана «ТУУРА ЖОЛ» деген сөздөр жазылат",
+     "from": 1501,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "j01-s01",
+   "chapter": "j01",
+   "chapterTitle": "Кошунанын тоогу",
+   "title": "Адалдыгына көңүл бурабыз",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "тамак → ЖҮРӨККӨ таасир этет",
+    "АДАЛ ✓ · АРАМ ✗"
+   ],
+   "animation": [
+    "Устаз доскага жүрөк жана табак тартып, ортосуна жебе коёт"
+   ],
+   "from": 1591,
+   "frames": 898,
+   "beats": [
+    {
+     "key": "j01-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Кошунанын тоогу",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 1
+    },
+    {
+     "key": "j01-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жеп жаткан тамагыбызга көңүл буруп, анын адалдыгына карап жешибиз керек.",
+     "from": 90,
+     "frames": 162,
+     "timing": "audio",
+     "audio": "j01-s01_0_1c37a34d97f60c85.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j01-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда пайгамбарларга: «Таза нерселерден жегиле жана жакшы иштерди кылгыла», — дейт. Муъминун сүрөсү, элүү биринчи аят.",
+     "from": 252,
+     "frames": 308,
+     "timing": "audio",
+     "audio": "j01-s01_1_bca7831a261b665b.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j01-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Адалдын да, арамдын да ар түрдүү түрлөрү бар.",
+     "from": 560,
+     "frames": 135,
+     "timing": "audio",
+     "audio": "j01-s01_2_5a43144c8ed7361a.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j01-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кээ бир нерсе өзү эле арам. Ал эми кээде адал нерсе да арам болуп калышы мүмкүн.",
+     "from": 695,
+     "frames": 203,
+     "timing": "audio",
+     "audio": "j01-s01_3_361c499ec3c8f7ec.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j01-s02",
+   "chapter": "j01",
+   "chapterTitle": "Кошунанын тоогу",
+   "title": "Тоок окуясы",
+   "setting": "айыл: эки короо",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "уурдап алса → АРАМ ✗",
+    "сатып алса, ээси ыраазы → АДАЛ ✓"
+   ],
+   "animation": [
+    "Тосмонун аркы жагында кошунанын тоогу басып жүрөт"
+   ],
+   "from": 2489,
+   "frames": 1827,
+   "beats": [
+    {
+     "key": "j01-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мисалы, Адилет кошунасынын тоогун көрүп калды.",
+     "from": 0,
+     "frames": 121,
+     "timing": "audio",
+     "audio": "j01-s02_0_cb6e61ecbe89dde4.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j01-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Акырын кармап алып келип, союп жеп койду. Ал тоок өзү адал эле.",
+     "from": 121,
+     "frames": 184,
+     "timing": "audio",
+     "audio": "j01-s02_1_8de101eaea683f89.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j01-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бирок ал уурдап келгени үчүн эмне болду? Арам кылып алды.",
+     "from": 305,
+     "frames": 164,
+     "timing": "audio",
+     "audio": "j01-s02_2_4d95deb1ac88917e.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j01-s02#3",
+     "type": "visual",
+     "speaker": null,
+     "text": "Тосмонун аркы жагында тоок басып жүрөт; көлөкө тосмонун жанына жакындап, токтоп калат",
+     "from": 469,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "j01-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Эми башка учур. Адилет кошунасына кирди: «Тоок союп жегим келип калды. Ушул тоогуңузду мага сатып бериңизчи», — деди.",
+     "from": 589,
+     "frames": 299,
+     "timing": "audio",
+     "audio": "j01-s02_4_47eac79e0e3d2e68.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j01-s02#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сатып алып, кошунасын ыраазы кылып, алып чыгып союп жеди. Бул тоок — адал болду.",
+     "from": 888,
+     "frames": 220,
+     "timing": "audio",
+     "audio": "j01-s02_5_57093713ecf707da.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j01-s02#6",
+     "type": "visual",
+     "speaker": null,
+     "text": "Эки кошуна саламдашып, бирөө акча берет, экинчиси тоокту кармап берет; экөө тең жылмаят",
+     "from": 1108,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "j01-s02#7",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда: «Бири-бириңердин мал-мүлкүңөрдү арам жол менен жебегиле», — дейт. Ниса сүрөсү, жыйырма тогузунчу аят.",
+     "from": 1198,
+     "frames": 289,
+     "timing": "audio",
+     "audio": "j01-s02_7_10c974f6a8e09cbb.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j01-s02#8",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Тоок бир эле тоок, бирок бирөөндө — арам, экинчисинде — адал экен!",
+     "from": 1487,
+     "frames": 207,
+     "timing": "audio",
+     "audio": "j01-s02_8_5978690891cbebb5.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j01-s02#9",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Дал ушундай, Бектур! Айырма — кантип алганыбызда.",
+     "from": 1694,
+     "frames": 133,
+     "timing": "audio",
+     "audio": "j01-s02_9_b8b0412582c37111.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j01-s03",
+   "chapter": "j01",
+   "chapterTitle": "Кошунанын тоогу",
+   "title": "Аллах ичибизди көрөт",
+   "setting": "класс, доска",
+   "camera": "устаз ири план → балдарга",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "Аллах көрөт: ишибизди ✓ · оюбузду ✓ · ниетибизди ✓"
+   ],
+   "animation": [
+    "Устаз колун жүрөгүнө коюп сүйлөйт"
+   ],
+   "from": 4316,
+   "frames": 823,
+   "beats": [
+    {
+     "key": "j01-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах ичибиздеги бардык нерсени көрүп турат.",
+     "from": 0,
+     "frames": 119,
+     "timing": "audio",
+     "audio": "j01-s03_0_6273b728ad71981f.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j01-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Жөн эле алып жей берсем деле боло берет», — деген ойду да Аллах көрүп турат. Жүрөгүң кандай экенин көрүп турат.",
+     "from": 119,
+     "frames": 250,
+     "timing": "audio",
+     "audio": "j01-s03_1_afd130b490ea3447.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j01-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах сага ошого жараша мамиле кылат.",
+     "from": 369,
+     "frames": 112,
+     "timing": "audio",
+     "audio": "j01-s03_2_01231c45b5a68994.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j01-s03#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Куранда: «Сөзүңөрдү жашырсаңар да, ачык айтсаңар да — Ал көкүрөктөгү нерселерди Билүүчү», — делет. Мулк сүрөсү, он үчүнчү аят.",
+     "from": 481,
+     "frames": 342,
+     "timing": "audio",
+     "audio": "j01-s03_3_49411df5d4b4ce51.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j02-s01",
+   "chapter": "j02",
+   "chapterTitle": "Аллахты алдай албайбыз",
+   "title": "Элдин аманаты",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "элдин акчасы = АМАНАТ",
+    "уурдалган акча → «жакшылык» ✗",
+    "Аллах ТАЗАНЫ гана кабыл алат (Муслим)"
+   ],
+   "animation": [
+    "Доскада сейф жана «аманат» деген сөз тартылат"
+   ],
+   "from": 5139,
+   "frames": 1254,
+   "beats": [
+    {
+     "key": "j02-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Аллахты алдай албайбыз",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 2
+    },
+    {
+     "key": "j02-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бүгүнкү күндө кээ бир адамдарга бүтүндөй элдин аманаты берилет.",
+     "from": 90,
+     "frames": 155,
+     "timing": "audio",
+     "audio": "j02-s01_0_7ae84c5ee9493961.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j02-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мамлекеттин акчасы — бул элдин акчасы. Кээ бирөөлөр ошол акчага кол салып, аны жеп алат.",
+     "from": 245,
+     "frames": 248,
+     "timing": "audio",
+     "audio": "j02-s01_1_dd9f3f56ec398f4a.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j02-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анан ошол акчанын бир бөлүгүнө мечит салып, ажыга барып: «Күнөөмдү жууп алдым», — деп ойлойт.",
+     "from": 493,
+     "frames": 225,
+     "timing": "audio",
+     "audio": "j02-s01_2_bdccb6c9f8438f69.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j02-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз айтат: бул — Аллахты адамдан да төмөн көрүү. Аллахты алдай алам деп ойлоо.",
+     "from": 718,
+     "frames": 225,
+     "timing": "audio",
+     "audio": "j02-s01_3_9fcea4aafe81141a.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j02-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам: «Аллах таза, Ал тазаны гана кабыл алат», — деген. Бул хадисти имам Муслим жеткирген.",
+     "from": 943,
+     "frames": 311,
+     "timing": "audio",
+     "audio": "j02-s01_4_fd6d049000735ad4.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j02-s02",
+   "chapter": "j02",
+   "chapterTitle": "Аллахты алдай албайбыз",
+   "title": "Уурдалган акчага белек",
+   "setting": "короо: тосмо",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "100 000 уурдап → 10 000 «белек» ✗",
+    "адегенде → ЭЭСИНЕ КАЙТАР · КЕЧИРИМ СУРА ✓"
+   ],
+   "animation": [
+    "Кошуна үйдүн жанына жаңы тосмо салып жатат",
+    "камерадан анын түнкүсүн акча алып чыкканы көрүнөт"
+   ],
+   "from": 6393,
+   "frames": 1240,
+   "beats": [
+    {
+     "key": "j02-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Элестеткиле: кошунаң үйүңдөн жүз миң доллар акчаңды уурдап чыкты.",
+     "from": 0,
+     "frames": 169,
+     "timing": "audio",
+     "audio": "j02-s02_0_23dd7a3b00630648.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j02-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анан ошонун он миңине сага тосмо салып берди: «Мына, сага белегим», — деди.",
+     "from": 169,
+     "frames": 191,
+     "timing": "audio",
+     "audio": "j02-s02_1_4cc82764263996e9.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j02-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "А сен камерадан көрүп калдың: ал акча сеники экен! Эмне кыласың?",
+     "from": 360,
+     "frames": 176,
+     "timing": "audio",
+     "audio": "j02-s02_2_cbc3094c441d7598.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j02-s02#3",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Кубанбайм! «Адегенде акчамды кайтар!» дейм!",
+     "from": 536,
+     "frames": 126,
+     "timing": "audio",
+     "audio": "j02-s02_3_17568e31524ab883.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j02-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Туура. Арам жол менен акча таап, анан: «Аллахым, Сага мечит салып бердим», — деген да ушуга окшош.",
+     "from": 662,
+     "frames": 248,
+     "timing": "audio",
+     "audio": "j02-s02_4_96560a9f66e95ad7.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j02-s02#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз мындай дейт: адегенде ал акчаны элге кайтарып бер. Элден кечирим сура.",
+     "from": 910,
+     "frames": 210,
+     "timing": "audio",
+     "audio": "j02-s02_5_dc61e998e3e9897b.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j02-s02#6",
+     "type": "visual",
+     "speaker": null,
+     "text": "Тосмо салып жаткан кошуна токтоп, ылдый карайт; анан акчаны ээсине кайтарып берип, кечирим сурайт",
+     "from": 1120,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "j02-s03",
+   "chapter": "j02",
+   "chapterTitle": "Аллахты алдай албайбыз",
+   "title": "Өзүбүздү алдайбыз",
+   "setting": "класс, доска",
+   "camera": "устаз ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "Аллахты эч ким алдай албайт",
+    "алдаган → ӨЗҮН алдайт",
+    "арам акча → зыян ✗"
+   ],
+   "animation": [
+    "Устаз башын чайкап, колун көтөрөт"
+   ],
+   "from": 7633,
+   "frames": 1288,
+   "beats": [
+    {
+     "key": "j02-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Арам акча менен Кудайды кантип алдайсың?",
+     "from": 0,
+     "frames": 119,
+     "timing": "audio",
+     "audio": "j02-s03_0_f5df720644de894e.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j02-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллахты эч ким алдай албайт. Андай адам өзүн-өзү алдайт.",
+     "from": 119,
+     "frames": 169,
+     "timing": "audio",
+     "audio": "j02-s03_1_10f652115723c2a9.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j02-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда: «Алар Аллахты алдайбыз деп ойлошот, бирок өздөрүн гана алдашат», — дейт. Бакара сүрөсү, тогузунчу аят.",
+     "from": 288,
+     "frames": 332,
+     "timing": "audio",
+     "audio": "j02-s03_2_c51b6528f9909740.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j02-s03#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Тоноп, уурдап тапкан акча зыяндан башка эч пайда алып келбейт. Убактылуу пайдалуу көрүнсө да, аягы пайда бербейт.",
+     "from": 620,
+     "frames": 291,
+     "timing": "audio",
+     "audio": "j02-s03_3_00753fe7277e5fd1.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j02-s03#4",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Устаз, мен досумдун калемин унутуп алып кетип калгам. Эртең кайтарып берем!",
+     "from": 911,
+     "frames": 203,
+     "timing": "audio",
+     "audio": "j02-s03_4_6352da1a67a6b7ae.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j02-s03#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азамат, Айзада! Бирөөнүн нерсесин кайтаруу — ыймандын белгиси.",
+     "from": 1114,
+     "frames": 174,
+     "timing": "audio",
+     "audio": "j02-s03_5_0cfd71e0e00c574a.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j03-s01",
+   "chapter": "j03",
+   "chapterTitle": "Белек окуясы жана дуба",
+   "title": "Зекет чогултуучу",
+   "setting": "талаа: койлор",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "«Бул — зекет, бул — мага белек»",
+    "Пайгамбар (с.а.в.): «Атаңдын үйүндө отурсаң, белек келмек беле?» (Бухари, Муслим)"
+   ],
+   "animation": [
+    "Талаада бир топ кой айдалып келет",
+    "алыста шаардын дубалдары көрүнөт"
+   ],
+   "from": 8921,
+   "frames": 1778,
+   "beats": [
+    {
+     "key": "j03-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Белек окуясы жана дуба",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 3
+    },
+    {
+     "key": "j03-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва салламдын убагында бир киши зекет чогултууга алыс жакка барат.",
+     "from": 90,
+     "frames": 200,
+     "timing": "audio",
+     "audio": "j03-s01_0_6c938d07d26a3814.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j03-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кайтып келип, бир топ койду айдап келет.",
+     "from": 290,
+     "frames": 112,
+     "timing": "audio",
+     "audio": "j03-s01_1_8c83e63c05e29c94.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j03-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыздын алдына келип: «Мына бул койлор — зекеттин казынасы. Ал эми мына бул койлор — меники, мага белек кылып беришти», — дейт.",
+     "from": 402,
+     "frames": 325,
+     "timing": "audio",
+     "audio": "j03-s01_2_ca30c0de19bc23f4.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j03-s01#3",
+     "type": "visual",
+     "speaker": null,
+     "text": "Койлор эки топко бөлүнөт; бир тобунун үстүндө «зекет», экинчисинин үстүндө «белек?» деген белги пайда болот",
+     "from": 727,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "j03-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анда Пайгамбарыбыз саллаллаху алейхи ва саллам мындай дейт: «Атаңдын, апаңдын үйүндө эле отура берсең, бул белек сага келмек беле?»",
+     "from": 847,
+     "frames": 306,
+     "timing": "audio",
+     "audio": "j03-s01_4_5969caae175b0da6.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j03-s01#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ал киши түшүндү: бул белек анын кызматы үчүн гана берилген. Ал адал эмес.",
+     "from": 1153,
+     "frames": 200,
+     "timing": "audio",
+     "audio": "j03-s01_5_d73a0338ed629f96.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j03-s01#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул окуяны имам Бухари жана имам Муслим жеткирген.",
+     "from": 1353,
+     "frames": 153,
+     "timing": "audio",
+     "audio": "j03-s01_6_1e3d97d959bc7af4.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j03-s01#7",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Демек, элдин аманатына отуруп алсаң, кызматың үчүн белек алууга болбойт. Коррупция менен тапкан акча адал болбойт.",
+     "from": 1506,
+     "frames": 272,
+     "timing": "audio",
+     "audio": "j03-s01_7_67fbcdf44b43804b.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j03-s02",
+   "chapter": "j03",
+   "chapterTitle": "Белек окуясы жана дуба",
+   "title": "Шыптан өтпөгөн дуба",
+   "setting": "бөлмө: шып",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "арам тамак → дуба ✗ көтөрүлбөйт",
+    "таза жүрөк + адал тамак → дуба ↑ көтөрүлөт ✓"
+   ],
+   "animation": [
+    "Бөлмөдө дубадан чыккан жарык шарлар шыпка тийип токтойт",
+    "экинчи учурда шып тунук болуп, шарлар асманга көтөрүлөт"
+   ],
+   "from": 10699,
+   "frames": 1875,
+   "beats": [
+    {
+     "key": "j03-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Арам акча менен табылган арам тамакты өзү да, балдары да жеп туруп, анан Кудайга дуба кылат.",
+     "from": 0,
+     "frames": 210,
+     "timing": "audio",
+     "audio": "j03-s02_0_1b12bde9866f76e5.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j03-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз айтат: андай дуба шыптан ары өтпөйт, жогору көтөрүлбөйт.",
+     "from": 210,
+     "frames": 191,
+     "timing": "audio",
+     "audio": "j03-s02_1_26aa4b2d83b6dfc2.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j03-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам алыс жолдон келип, колун асманга көтөрүп: «Раббим, Раббим!» — деп дуба кылган кишини айткан. Бирок анын тамагы да, кийими да арам болгон. «Анын дубасы кантип кабыл болсун?» — деген. Бул хадисти имам Муслим жеткирген.",
+     "from": 401,
+     "frames": 613,
+     "timing": "audio",
+     "audio": "j03-s02_2_00e5a1f9b95e8455.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j03-s02#3",
+     "type": "visual",
+     "speaker": null,
+     "text": "Жарык шарлар шыпка тийип токтойт; анан шып тунук болуп, шарлар жылдыздуу асманга көтөрүлөт",
+     "from": 1014,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "j03-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Дуба көтөрүлүшү үчүн эмне керек? Тазалык. Жүрөктүн тазалыгы.",
+     "from": 1134,
+     "frames": 193,
+     "timing": "audio",
+     "audio": "j03-s02_4_224d358ae39cacd5.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j03-s02#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жүрөгүңдү, тамагыңды, кылган ишиңди — баарын тазаласаң, анан Аллахка кылган дубаң кабыл болот.",
+     "from": 1327,
+     "frames": 261,
+     "timing": "audio",
+     "audio": "j03-s02_5_49b2a1309e9773ed.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j03-s02#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Куранда: «Жакшы сөз Ага көтөрүлөт, жакшы амал аны көтөрөт», — делет. Фатир сүрөсү, онунчу аят.",
+     "from": 1588,
+     "frames": 287,
+     "timing": "audio",
+     "audio": "j03-s02_6_2c9dff6e9b565aab.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j04-s01",
+   "chapter": "j04",
+   "chapterTitle": "Тообо — жүрөктү жуу",
+   "title": "Кара тактар",
+   "setting": "класс, доска",
+   "camera": "доска ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "күнөө → жүрөктө кара так ●",
+    "ТООБО → так өчөт ○ (Тирмизи)"
+   ],
+   "animation": [
+    "Доскадагы ак жүрөккө кара тактар түшөт",
+    "анан «тообо» деген сөз пайда болуп, тактар өчөт"
+   ],
+   "from": 12574,
+   "frames": 1405,
+   "beats": [
+    {
+     "key": "j04-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Тообо — жүрөктү жуу",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 4
+    },
+    {
+     "key": "j04-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Дуба тообо кылганда кабыл болот.",
+     "from": 90,
+     "frames": 99,
+     "timing": "audio",
+     "audio": "j04-s01_0_10b1db55db1c0bc9.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j04-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Күнөөңдү чын эле мойнуңа алып, ыйлап, Аллахтан кечирим сурадыңбы?",
+     "from": 189,
+     "frames": 190,
+     "timing": "audio",
+     "audio": "j04-s01_1_c7635799c08ecc19.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j04-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Аллахым, эй Жаратуучум, мени кечир. Мен ошол күнөөмдү кайталабайм», — деп тообо кылсаң — жүрөк тазаланат.",
+     "from": 379,
+     "frames": 287,
+     "timing": "audio",
+     "audio": "j04-s01_2_a0e1cdf75f1e9fe0.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j04-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жүрөктүн үстүндөгү кара тактардын баары түшөт. Анан Аллахка карай эшик ачылат.",
+     "from": 666,
+     "frames": 220,
+     "timing": "audio",
+     "audio": "j04-s01_3_8557f3b1334aa775.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j04-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам: «Пенде күнөө кылса, жүрөгүнө кара так түшөт. Тообо кылса, жүрөгү тазаланат», — деген. Бул хадисти имам Тирмизи жеткирген.",
+     "from": 886,
+     "frames": 399,
+     "timing": "audio",
+     "audio": "j04-s01_4_4ee2c87e706f64f0.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j04-s01#5",
+     "type": "visual",
+     "speaker": null,
+     "text": "Жүрөктөгү кара тактар бирден өчүп, жүрөк кайра аппак жаркырайт",
+     "from": 1285,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "j04-s02",
+   "chapter": "j04",
+   "chapterTitle": "Тообо — жүрөктү жуу",
+   "title": "Аллах кантип жооп берет",
+   "setting": "класс, доска",
+   "camera": "устаз ири план → балдарга",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "«БОЛ!» → болот (Ясин, 82)",
+    "Аллах дубага → эң ЖАКШЫ түрдө жооп берет"
+   ],
+   "animation": [
+    "Устаз колун көтөрүп, жылмаят"
+   ],
+   "from": 13979,
+   "frames": 1197,
+   "beats": [
+    {
+     "key": "j04-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анан сураганыңды Аллах «бол» десе — болот. Кун фа йакун.",
+     "from": 0,
+     "frames": 189,
+     "timing": "audio",
+     "audio": "j04-s02_0_adecf8688ddf4a60.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j04-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам үйрөткөн: дуба кылган адамга Аллах сөзсүз жооп берет. Же сураганын берет, же андан бир кырсыкты алыстатат, же сообун акыретке сактап коёт. Бул хадисти имам Ахмад жеткирген.",
+     "from": 189,
+     "frames": 503,
+     "timing": "audio",
+     "audio": "j04-s02_1_4b5704b6906cfd9a.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j04-s02#2",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Анда эч бир дуба бекер кетпейт экен да!",
+     "from": 692,
+     "frames": 114,
+     "timing": "audio",
+     "audio": "j04-s02_2_f00ce45c4bbb73e3.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j04-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Туура, Бектур! Эч бир чын жүрөктөн кылган дуба бекер кетпейт.",
+     "from": 806,
+     "frames": 169,
+     "timing": "audio",
+     "audio": "j04-s02_3_07cf269c2e9f54f7.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j04-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошон үчүн Аллах менен байланыш үчүн тамагыбызды, тапкан акчабызды — бардыгын тазалайбыз.",
+     "from": 975,
+     "frames": 222,
+     "timing": "audio",
+     "audio": "j04-s02_4_efc2129c91b8e540.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j05-s01",
+   "chapter": "j05",
+   "chapterTitle": "Халалан тайибан",
+   "title": "Адалбы? Тазабы?",
+   "setting": "класс, доска",
+   "camera": "доска ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "«ХАЛАЛАН ТАЙИБАН» — Бакара, 168",
+    "1) АДАЛБЫ? 2) ТАЗАБЫ?"
+   ],
+   "animation": [
+    "Доскада эки чоң суроо белгиси жана эки кутуча тартылат"
+   ],
+   "from": 15176,
+   "frames": 1512,
+   "beats": [
+    {
+     "key": "j05-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Халалан тайибан",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 5
+    },
+    {
+     "key": "j05-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда мындай дейт: «Йа аййухан-насу кулу мимма фил-арды халалан тайибан».",
+     "from": 90,
+     "frames": 246,
+     "timing": "audio",
+     "audio": "j05-s01_0_d955202e4d171e66.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j05-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мааниси: «О, адамдар! Жер бетиндеги адал жана таза нерселерден жегиле».",
+     "from": 336,
+     "frames": 227,
+     "timing": "audio",
+     "audio": "j05-s01_1_9cce67e24be8485f.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j05-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул — Бакара сүрөсүнүн жүз алтымыш сегизинчи аяты.",
+     "from": 563,
+     "frames": 143,
+     "timing": "audio",
+     "audio": "j05-s01_2_cfc08203d7426573.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j05-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Тамак жээрдин алдында эмнеге көңүл бурабыз? Биринчи — адалбы?",
+     "from": 706,
+     "frames": 198,
+     "timing": "audio",
+     "audio": "j05-s01_3_0a974252cc4c5344.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j05-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Адал койдун этиби? Уурдалган эмеспи? Доңуздун, иттин эти эмеспи?",
+     "from": 904,
+     "frames": 205,
+     "timing": "audio",
+     "audio": "j05-s01_4_964df5c4290009db.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j05-s01#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Экинчиси — тайибан, тазабы? Жерде жатып, кир болгон тамак эмеспи?",
+     "from": 1109,
+     "frames": 212,
+     "timing": "audio",
+     "audio": "j05-s01_5_add6f1effe5035a9.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j05-s01#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жеген-ичкен нерсебиздин адегенде адал-арамдыгына, анан тазалыгына көңүл бурабыз.",
+     "from": 1321,
+     "frames": 191,
+     "timing": "audio",
+     "audio": "j05-s01_6_d8ceb492a54c0e11.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j05-s02",
+   "chapter": "j05",
+   "chapterTitle": "Халалан тайибан",
+   "title": "Алма",
+   "setting": "ашкана: алма",
+   "camera": "ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "алма 🍎: ✓ сатып алдык (адал) → ✓ жууйбуз (таза) → «Бисмиллах»"
+   ],
+   "animation": [
+    "Бала дүкөндөн алма сатып алат",
+    "үйгө келип, суу менен жууйт",
+    "«Бисмиллах» деп тиштейт"
+   ],
+   "from": 16688,
+   "frames": 874,
+   "beats": [
+    {
+     "key": "j05-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мисалы, бир алма таптым. Аны адал жол менен — дүкөндөн өз акчама сатып алдым.",
+     "from": 0,
+     "frames": 200,
+     "timing": "audio",
+     "audio": "j05-s02_0_476115d6cd582811.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j05-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Эми аны жууп, кирин калтырбай тазалап — анан жейм.",
+     "from": 200,
+     "frames": 148,
+     "timing": "audio",
+     "audio": "j05-s02_1_5d098ef999b47ec8.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j05-s02#2",
+     "type": "visual",
+     "speaker": null,
+     "text": "Бала алманы суу менен жууйт; тамчылар жаркырайт; ал «Бисмиллах» деп тиштейт",
+     "from": 348,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "j05-s02#3",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Мен да тамак жээрден мурун колумду жууп, «Бисмиллах» дейм!",
+     "from": 468,
+     "frames": 153,
+     "timing": "audio",
+     "audio": "j05-s02_3_ffe8e4cb9fdcfbac.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j05-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кандай сонун, Айзада! Мына ушул — адал жана таза тамактануунун адеби.",
+     "from": 621,
+     "frames": 193,
+     "timing": "audio",
+     "audio": "j05-s02_4_cf55178403685311.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j05-s02#5",
+     "type": "pause",
+     "speaker": null,
+     "text": "балдар ойлонот",
+     "from": 814,
+     "frames": 60,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "j06-s01",
+   "chapter": "j06",
+   "chapterTitle": "Жүз жол — бир Туура жол",
+   "title": "Шайтандын изи",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "«ва ла таттабиу хутуватиш-шайтан» = шайтандын изине түшпөгүлө",
+    "ХУТУВАТ = изи, жолдору (көп)"
+   ],
+   "animation": [
+    "Доскада буттун издери тартылып, ар тарапка чачырайт"
+   ],
+   "from": 17562,
+   "frames": 526,
+   "beats": [
+    {
+     "key": "j06-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Жүз жол — бир Туура жол",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 6
+    },
+    {
+     "key": "j06-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошол аяттын уландысында Аллах: «Ва ла таттабиу хутуватиш-шайтан», — дейт.",
+     "from": 90,
+     "frames": 200,
+     "timing": "audio",
+     "audio": "j06-s01_0_72df7f814f38f079.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j06-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Шайтандын изине түшпөгүлө». Карагыла, «хутуват» — көптүк сан: шайтандын жолдору көп.",
+     "from": 290,
+     "frames": 236,
+     "timing": "audio",
+     "audio": "j06-s01_1_b01f928d8ce4f3eb.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j06-s02",
+   "chapter": "j06",
+   "chapterTitle": "Жүз жол — бир Туура жол",
+   "title": "Түз сызык",
+   "setting": "класс, доска",
+   "camera": "доска ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "━━━━ ТУУРА ЖОЛ (Сыратул-мустаким) ━━━━",
+    "капталдагы ┃┃┃ → шайтандын жолдору ✗",
+    "Анъам, 153"
+   ],
+   "animation": [
+    "Доскада ортосунда түз сызык, эки капталында көп кыйшык сызыктар тартылат"
+   ],
+   "from": 18088,
+   "frames": 2308,
+   "beats": [
+    {
+     "key": "j06-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Элестеткиле: жашооңдо жүз жол бар.",
+     "from": 0,
+     "frames": 126,
+     "timing": "audio",
+     "audio": "j06-s02_0_105e3d849024d987.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j06-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бирөө гана — Сыратул-мустаким, Туура жол. Ал өзгөрбөйт, ийри-буйру болбойт.",
+     "from": 126,
+     "frames": 234,
+     "timing": "audio",
+     "audio": "j06-s02_1_78a23e0fcae17bd2.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j06-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аны Аллах Пайгамбарына көрсөткөн, Пайгамбар бизге үйрөткөн. Куран жана хадис аркылуу ошол жол көрсөтүлгөн.",
+     "from": 360,
+     "frames": 270,
+     "timing": "audio",
+     "audio": "j06-s02_2_c2750293c8395f5c.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j06-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Калгандары — шайтандын жолдору. Шайтандын жолу ушунчалык көп. Батып калышың мүмкүн.",
+     "from": 630,
+     "frames": 225,
+     "timing": "audio",
+     "audio": "j06-s02_3_a56134827931c8fe.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j06-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сахаба Ибн Масъуд радиаллаху анху айтат: Пайгамбарыбыз саллаллаху алейхи ва саллам жерге бир түз сызык тартып: «Бул — Аллахтын жолу», — деген. Анан анын оң жагына, сол жагына көп сызыктарды тартып: «Булар — жолдор, ар биринде шайтан чакырып турат», — деген.",
+     "from": 855,
+     "frames": 591,
+     "timing": "audio",
+     "audio": "j06-s02_4_f302f30e00dae1b0.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j06-s02#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анан Анъам сүрөсүнүн жүз элүү үчүнчү аятын окуган: «Бул — Менин түз жолум. Ошону ээрчигиле, башка жолдорду ээрчибегиле».",
+     "from": 1446,
+     "frames": 327,
+     "timing": "audio",
+     "audio": "j06-s02_5_c95b7a7f800b7623.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j06-s02#6",
+     "type": "visual",
+     "speaker": null,
+     "text": "Түз сызык жашыл жаркырайт; капталдагы сызыктар бозоруп өчөт",
+     "from": 1773,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "j06-s02#7",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Туура жолду издегендер гана табат. Ким изденсе — ошол жолду табат.",
+     "from": 1893,
+     "frames": 182,
+     "timing": "audio",
+     "audio": "j06-s02_7_413bf86584bfde1e.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j06-s02#8",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Мен Туура жолдо болгум келет!",
+     "from": 2075,
+     "frames": 90,
+     "timing": "audio",
+     "audio": "j06-s02_8_d9265a495191ecf8.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j06-s02#9",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Иншаллах, Бектур! Издей бер — Аллах жардам берет.",
+     "from": 2165,
+     "frames": 143,
+     "timing": "audio",
+     "audio": "j06-s02_9_5be76183b89fe681.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j07-s01",
+   "chapter": "j07",
+   "chapterTitle": "Кул — сыймыктуу наам",
+   "title": "Абдуллах",
+   "setting": "класс, доска",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "АБДУЛЛАХ = Аллахтын кулу",
+    "баарыбыз — Аллахтын кулдарыбыз"
+   ],
+   "animation": [
+    "Доскага «Абдуллах» деп кооз жазылат"
+   ],
+   "from": 20396,
+   "frames": 713,
+   "beats": [
+    {
+     "key": "j07-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Кул — сыймыктуу наам",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 7
+    },
+    {
+     "key": "j07-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Адам бул дүйнөгө «кул» деген ат менен келген.",
+     "from": 90,
+     "frames": 114,
+     "timing": "audio",
+     "audio": "j07-s01_0_f5d84b2691645fa3.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j07-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Абдуллах деген эмне? «Аллахтын кулу». Биз баарыбыз Аллахтын кулдарыбыз.",
+     "from": 204,
+     "frames": 203,
+     "timing": "audio",
+     "audio": "j07-s01_1_9553b0bbf1b5716e.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j07-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Куранда: «Асмандардагы жана жердеги бардык жандар Рахманга кул болуп келет», — делет. Марьям сүрөсү, токсон үчүнчү аят.",
+     "from": 407,
+     "frames": 306,
+     "timing": "audio",
+     "audio": "j07-s01_2_3cea934f49904705.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j07-s02",
+   "chapter": "j07",
+   "chapterTitle": "Кул — сыймыктуу наам",
+   "title": "Камчы эмес — урмат",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "«кул» ✗ ≠ кино/тарыхтагы кул",
+    "АЛЛАХТЫН КУЛУ = эң бийик НААМ ✓"
+   ],
+   "animation": [
+    "Доскада эки сүрөт: бир жагы сызылып салынган, экинчи жагында жаркыраган медаль"
+   ],
+   "from": 21109,
+   "frames": 1567,
+   "beats": [
+    {
+     "key": "j07-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Эми силерге бир нерсени тазалап кетейин.",
+     "from": 0,
+     "frames": 124,
+     "timing": "audio",
+     "audio": "j07-s02_0_69906f699c295bf0.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j07-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Кул» деген сөздү укканда, көбүбүздүн оюбузга тарыхтагы, кинодогу кыйналган кулдар келет. Эркиндиги жок, кордолгон адамдар.",
+     "from": 124,
+     "frames": 311,
+     "timing": "audio",
+     "audio": "j07-s02_1_3777ec4b3894be55.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j07-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бирок Аллахтын кулу деген — өтө сыймыктуу, өтө урматтуу орун. Өтө чоң статус.",
+     "from": 435,
+     "frames": 236,
+     "timing": "audio",
+     "audio": "j07-s02_2_45147bce18a30525.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j07-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Куранда, хадисте келген «Аллахтын кулу» деген сөз — эң бийик наам.",
+     "from": 671,
+     "frames": 184,
+     "timing": "audio",
+     "audio": "j07-s02_3_1081763f6194f1a6.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j07-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Куранда Пайгамбарыбыз саллаллаху алейхи ва саллам эң бийик учурларда «Анын кулу» деп аталат. Исра сүрөсүнүн биринчи аятында: «Кулун түн ичинде сапар кылдырган Аллах Улук», — делет.",
+     "from": 855,
+     "frames": 426,
+     "timing": "audio",
+     "audio": "j07-s02_4_3e951d8a673e6b4d.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j07-s02#5",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Анда «Аллахтын кулумун» деп сыймыктанып айтсам болот экен да!",
+     "from": 1281,
+     "frames": 162,
+     "timing": "audio",
+     "audio": "j07-s02_5_2cdba837cd88b949.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j07-s02#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Албетте, Айзада! Бул — эң сонун сыймык.",
+     "from": 1443,
+     "frames": 124,
+     "timing": "audio",
+     "audio": "j07-s02_6_b177ae2dc46e7cc9.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j07-s03",
+   "chapter": "j07",
+   "chapterTitle": "Кул — сыймыктуу наам",
+   "title": "Шайтан урматынан түштү",
+   "setting": "класс, доска",
+   "camera": "устаз ири план → балдарга",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "шайтан: Аллахтын буйругуна баш ийбеди ✗ → урматынан түштү ↓ → адамга ДУШМАН"
+   ],
+   "animation": [
+    "Доскада жогорку тепкичтен ылдый түшкөн жебе тартылат"
+   ],
+   "from": 22676,
+   "frames": 691,
+   "beats": [
+    {
+     "key": "j07-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Шайтан ошол урматтуу орундан түшүп калган. Аллахтын айтканын кылбай койгон.",
+     "from": 0,
+     "frames": 182,
+     "timing": "audio",
+     "audio": "j07-s03_0_2c636552cc8dd345.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j07-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошол үчүн ал бизге душмандык кылат.",
+     "from": 182,
+     "frames": 112,
+     "timing": "audio",
+     "audio": "j07-s03_1_466c75ce06974cc4.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j07-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах периштелерге Адам атабызга сажда кылгыла дегенде, баары сажда кылышкан. Иблис гана текеберленип, баш ийген эмес. Бул окуя Бакара сүрөсүнүн отуз төртүнчү аятында айтылат.",
+     "from": 294,
+     "frames": 397,
+     "timing": "audio",
+     "audio": "j07-s03_2_c66cbd7c096ddc01.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j08-s01",
+   "chapter": "j08",
+   "chapterTitle": "Эки гана жол",
+   "title": "Үчүнчү вариант жок",
+   "setting": "класс, доска",
+   "camera": "доска ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "1) АЛЛАХКА кулчулук ✓",
+    "2) шайтанга баш ийүү ✗",
+    "3) ??? → жок"
+   ],
+   "animation": [
+    "Доскада эки жол тартылып, ортодо суроо белгиси өчүрүлөт"
+   ],
+   "from": 23367,
+   "frames": 1125,
+   "beats": [
+    {
+     "key": "j08-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Эки гана жол",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 8
+    },
+    {
+     "key": "j08-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сен бул дүйнөгө кул болуп келдиң. Кулчулук кыласың — кайсы бир жол менен.",
+     "from": 90,
+     "frames": 174,
+     "timing": "audio",
+     "audio": "j08-s01_0_83e09703a492d620.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j08-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Же Аллахка кулчулук кыласың, же шайтанга баш ийесиң. Башка вариант жок.",
+     "from": 264,
+     "frames": 191,
+     "timing": "audio",
+     "audio": "j08-s01_1_56a5ec7ab71f083a.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j08-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Мен Аллахка да, шайтанга да баш ийбейм», — деп айтып көргүлө. Жер бетинде эч ким андай кыла албайт.",
+     "from": 455,
+     "frames": 246,
+     "timing": "audio",
+     "audio": "j08-s01_2_d5a47ec218d92115.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j08-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда: «Шайтанга кулчулук кылбагыла, ал силердин ачык душманыңар. Мага гана ибадат кылгыла, бул — Туура жол», — дейт. Ясин сүрөсү, алтымыш биринчи аят.",
+     "from": 701,
+     "frames": 424,
+     "timing": "audio",
+     "audio": "j08-s01_3_e9f5b9737cd4051c.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j08-s02",
+   "chapter": "j08",
+   "chapterTitle": "Эки гана жол",
+   "title": "Нафс деген эмне?",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "НАФС = жүрөктөгү каалоолор, сезимдер",
+    "шайтан → алсыз жерибизди колдонот ✗"
+   ],
+   "animation": [
+    "Доскада жүрөктүн ичинде ар түрдүү түстөгү тегеректер тартылат"
+   ],
+   "from": 24492,
+   "frames": 823,
+   "beats": [
+    {
+     "key": "j08-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кээ бирөөлөр: «Ал нафсына кул болуп калды», — дешет.",
+     "from": 0,
+     "frames": 135,
+     "timing": "audio",
+     "audio": "j08-s02_0_ade7d0bf7de0628c.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j08-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Нафс деген — жүрөгүңдөгү бардык сезимдердин, каалоолордун топтому.",
+     "from": 135,
+     "frames": 182,
+     "timing": "audio",
+     "audio": "j08-s02_1_a5f2d67c97198c7e.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j08-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошолордун бирөөсүндө алсыздык кылсаң, шайтан ошол жерден илип алып, өзүнүн жолуна түшүрөт.",
+     "from": 317,
+     "frames": 212,
+     "timing": "audio",
+     "audio": "j08-s02_2_4631cb23e956ea26.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j08-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошон үчүн Аллах Куранда: «Ва ла таттабиу хутуватиш-шайтан — шайтандын изин ээрчибегиле», — деп бизге үйрөтөт.",
+     "from": 529,
+     "frames": 294,
+     "timing": "audio",
+     "audio": "j08-s02_3_693480620b230a3a.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j08-s03",
+   "chapter": "j08",
+   "chapterTitle": "Эки гана жол",
+   "title": "Шайтан уктабайт",
+   "setting": "шаар: түнкү дүкөн",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "шайтан → «24/7» азгырат",
+    "биз → дайыма СЕРГЕК ✓"
+   ],
+   "animation": [
+    "Түнкү көчөдө дүкөндүн «24/7» деген жазуусу жанып-өчүп турат"
+   ],
+   "from": 25315,
+   "frames": 1353,
+   "beats": [
+    {
+     "key": "j08-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кээ бирөө: «Мен үчүнчү жолду табам, өзүм-өзүмчө жашайм», — дейт.",
+     "from": 0,
+     "frames": 157,
+     "timing": "audio",
+     "audio": "j08-s03_0_bcbabc645f1688b6.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j08-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз айтат: «өзүмчө жашайм» деген ой да шайтандан келет.",
+     "from": 157,
+     "frames": 162,
+     "timing": "audio",
+     "audio": "j08-s03_1_6312037dbdf2a1e5.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j08-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Дүкөндөрдүн үстүнө «24/7» деп жазып коюшат го. Шайтан да ошондой — күнү-түнү тынбай азгырат, бош койбойт.",
+     "from": 319,
+     "frames": 294,
+     "timing": "audio",
+     "audio": "j08-s03_2_f7fe25cf1638573a.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j08-s03#3",
+     "type": "visual",
+     "speaker": null,
+     "text": "«24/7» жазуусу жанып-өчүп турат; көчө тынч, асманда ай",
+     "from": 613,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "j08-s03#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Куранда шайтандын: «Мен аларга алдынан да, артынан да, оңунан да, солунан да келем», — деген сөзү айтылат. Аъраф сүрөсү, он жетинчи аят.",
+     "from": 703,
+     "frames": 352,
+     "timing": "audio",
+     "audio": "j08-s03_4_e61f23d662191a46.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j08-s03#5",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Анда биз кантип сактанабыз?",
+     "from": 1055,
+     "frames": 102,
+     "timing": "audio",
+     "audio": "j08-s03_5_6fee794548d2fcb4.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j08-s03#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Абдан маанилүү суроо, Айзада! Ага жоопту бүгүн сабактын аягында сөзсүз беребиз.",
+     "from": 1157,
+     "frames": 196,
+     "timing": "audio",
+     "audio": "j08-s03_6_51e4052eddc87afd.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j09-s01",
+   "chapter": "j09",
+   "chapterTitle": "Фатихадагы Туура жол",
+   "title": "Ихдинас-сыратал-мустаким",
+   "setting": "класс, доска",
+   "camera": "доска ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "«ИХДИНАС-СЫРАТАЛ-МУСТАКИМ» = бизди Туура жолго башта!",
+    "нээмат берилгендер: пайгамбарлар · сыддыктар · шейиттер · салихтер (Ниса, 69)"
+   ],
+   "animation": [
+    "Доскада Фатиха сүрөсүнүн аяттары кооз жазылат"
+   ],
+   "from": 26668,
+   "frames": 1987,
+   "beats": [
+    {
+     "key": "j09-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Фатихадагы Туура жол",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 9
+    },
+    {
+     "key": "j09-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Хутуват — жолдор көп. Ал эми Аллахтын жолу — бирөө гана: Сыратул-мустаким.",
+     "from": 90,
+     "frames": 227,
+     "timing": "audio",
+     "audio": "j09-s01_0_c0b5802bec3d9364.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j09-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аны биз ар бир намазда Фатиха сүрөсүндө окуйбуз: «Ихдинас-сыратал-мустаким, сыратал-лазийна анъамта алайхим».",
+     "from": 317,
+     "frames": 318,
+     "timing": "audio",
+     "audio": "j09-s01_1_523ed14c3b33a671.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j09-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Бизди Туура жолго башта. Сен нээмат берген кишилердин жолуна».",
+     "from": 635,
+     "frames": 169,
+     "timing": "audio",
+     "audio": "j09-s01_2_a4c25949e8e94ce9.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j09-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Нээмат берилгендер кимдер? Аллахтын эң чоң жакшылыгы жеткен кишилер — пайгамбарлар.",
+     "from": 804,
+     "frames": 222,
+     "timing": "audio",
+     "audio": "j09-s01_3_4486ded228d923f5.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j09-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ниса сүрөсүнүн алтымыш тогузунчу аятында алар толук айтылат: пайгамбарлар, сыддыктар — чынчылдар, шейиттер жана салих — жакшы адамдар.",
+     "from": 1026,
+     "frames": 366,
+     "timing": "audio",
+     "audio": "j09-s01_4_d2a677a658f19a30.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j09-s01#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анан: «Гайрил-магдуби алайхим ва лад-даллийн» — «адашкандардын жолуна эмес», — деп сурайбыз.",
+     "from": 1392,
+     "frames": 253,
+     "timing": "audio",
+     "audio": "j09-s01_5_ae760781911d0be6.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j09-s01#6",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Мен Фатиханы күндө окуйм, бирок мааниси ушундай экенин билген эмесмин!",
+     "from": 1645,
+     "frames": 178,
+     "timing": "audio",
+     "audio": "j09-s01_6_7a5090a915e77068.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j09-s01#7",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Эми ар бир намазда Туура жолду чын жүрөктөн сурайсың, Бектур.",
+     "from": 1823,
+     "frames": 164,
+     "timing": "audio",
+     "audio": "j09-s01_7_29c036b717278b45.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j09-s02",
+   "chapter": "j09",
+   "chapterTitle": "Фатихадагы Туура жол",
+   "title": "Сүйүнчү менен тосушат",
+   "setting": "асман: таң",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "Туура жолдо жүргөндөр → периштелер СҮЙҮНЧҮ менен тосот (Фуссилат, 30)"
+   ],
+   "animation": [
+    "Таң атып, жарык жол алыскы бакка карай созулат"
+   ],
+   "from": 28655,
+   "frames": 849,
+   "beats": [
+    {
+     "key": "j09-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз айтат: Туура жолдо жүргөн адамды Аллахтан сүйүнчү алып келген периштелер тосуп алат.",
+     "from": 0,
+     "frames": 210,
+     "timing": "audio",
+     "audio": "j09-s02_0_eb401f6d24f097e9.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j09-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда: «\"Раббибиз — Аллах\", — деп, анан туура жолдо бекем тургандарга периштелер түшүп: \"Коркпогула, кайгырбагыла, силерге убада кылынган бейиш менен сүйүнгүлө\", — дешет», — дейт. Фуссилат сүрөсү, отузунчу аят.",
+     "from": 210,
+     "frames": 519,
+     "timing": "audio",
+     "audio": "j09-s02_1_3aec134b8fcdf188.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j09-s02#2",
+     "type": "visual",
+     "speaker": null,
+     "text": "Жарык жол алыскы жашыл бакка карай созулат; асманда жылдыздар акырын өчүп, таң атат",
+     "from": 729,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "j10-s01",
+   "chapter": "j10",
+   "chapterTitle": "Издеген табат",
+   "title": "Бир кадам",
+   "setting": "тоо жолу: таң",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "Аллахка 1 карыш → Аллах 1 кулач",
+    "бассаң → Аллахтын мээрими ЧУРКАП (Бухари, Муслим)"
+   ],
+   "animation": [
+    "Бала жарык жол менен басат",
+    "алдынан жылуу нур тез жакындап келет"
+   ],
+   "from": 29504,
+   "frames": 1571,
+   "beats": [
+    {
+     "key": "j10-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Издеген табат",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 10
+    },
+    {
+     "key": "j10-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ким изденсе — ошол табат. Изденбей жөн эле жүрө берсең, Туура жолду таппайсың.",
+     "from": 90,
+     "frames": 198,
+     "timing": "audio",
+     "audio": "j10-s01_0_f3fd078dfe9714d2.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j10-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ким Аллахтын жолуна Аллахты издеп бир кадам койсо, Аллах ага андан да жакындайт.",
+     "from": 288,
+     "frames": 222,
+     "timing": "audio",
+     "audio": "j10-s01_1_a9af8ca1a1d26902.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j10-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Хадис кудсиде Аллах мындай дейт: «Пендем Мага бир карыш жакындаса — Мен ага бир кулач жакындайм. Ал Мага басып келсе — Мен ага чуркап барам». Бул хадисти Бухари жана Муслим жеткирген.",
+     "from": 510,
+     "frames": 455,
+     "timing": "audio",
+     "audio": "j10-s01_2_b3e756a256bcd0cb.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j10-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пенде жакшылыкка карай кадам шилтегенде эле, Аллах ал кулун адаштыргысы келбейт.",
+     "from": 965,
+     "frames": 193,
+     "timing": "audio",
+     "audio": "j10-s01_3_784481839b63b6ed.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j10-s01#4",
+     "type": "visual",
+     "speaker": null,
+     "text": "Бала жарык жол менен бир кадам басат; алдынан жылуу нур тез жакындап, жолду жарык кылат",
+     "from": 1158,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "j10-s01#5",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Аллахтын мээрими ушунчалык чоң экен!",
+     "from": 1278,
+     "frames": 119,
+     "timing": "audio",
+     "audio": "j10-s01_5_0eace2967425ffe1.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j10-s01#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ооба, Айзада. Биз бир кадам — Аллахтын мээрими андан да жакын.",
+     "from": 1397,
+     "frames": 174,
+     "timing": "audio",
+     "audio": "j10-s01_6_226bd063dbfc7dda.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j10-s02",
+   "chapter": "j10",
+   "chapterTitle": "Издеген табат",
+   "title": "Түп-түз бейишке",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "Аллахтын жолу ━━━→ БЕЙИШ 🌳",
+    "✗ көз ачык · ✗ бирөөнүн акысы"
+   ],
+   "animation": [
+    "Доскада түз жол бакка алып барат"
+   ],
+   "from": 31075,
+   "frames": 1073,
+   "beats": [
+    {
+     "key": "j10-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллахтын жолу — түп-түз бир жол. Ал түз эле бейишке алып барат. Башка жакка бурулбайт.",
+     "from": 0,
+     "frames": 210,
+     "timing": "audio",
+     "audio": "j10-s02_0_124043f30919f864.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j10-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ал эми башка жолдор ийри-буйру, акырында адаштырат.",
+     "from": 210,
+     "frames": 153,
+     "timing": "audio",
+     "audio": "j10-s02_1_c260bebcc25e0b3d.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j10-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жүрөгүңдү тазалап, көз ачыкка, бал ачкычка барбай, бирөөнүн акысына кирбей, Аллахтын жолунда аракет кылсаң — бул бейишке алып барчу жол.",
+     "from": 363,
+     "frames": 332,
+     "timing": "audio",
+     "audio": "j10-s02_2_fd82e778a80092d5.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j10-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам: «Ким көз ачыкка барып, бир нерсе сураса, анын кырк түн намазы кабыл болбойт», — деген. Бул хадисти имам Муслим жеткирген.",
+     "from": 695,
+     "frames": 378,
+     "timing": "audio",
+     "audio": "j10-s02_3_16ec16f95d67c7c2.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j11-s01",
+   "chapter": "j11",
+   "chapterTitle": "Текеберлик — жүрөктүн оорусу",
+   "title": "Кыпындай текеберлик",
+   "setting": "класс, доска",
+   "camera": "доска ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "«Жүрөгүндө кыпындай текеберлик бар адам бейишке кирбейт» (Муслим)",
+    "текеберлик = жүрөктүн ООРУСУ"
+   ],
+   "animation": [
+    "Доскада жүрөк тартылып, анын ичинде кичинекей кара чекит пайда болот"
+   ],
+   "from": 32148,
+   "frames": 1243,
+   "beats": [
+    {
+     "key": "j11-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Текеберлик — жүрөктүн оорусу",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 11
+    },
+    {
+     "key": "j11-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Хадис бар: «Жүрөгүндө кыпындай текеберлиги бар адам бейишке кирбейт».",
+     "from": 90,
+     "frames": 176,
+     "timing": "audio",
+     "audio": "j11-s01_0_c2af42614ed939cb.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j11-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул хадисти имам Муслим жеткирген. Ошол эле хадисте Пайгамбарыбыз: «Аллах сулуу, сулуулукту жакшы көрөт. Текеберлик — чындыкты четке кагуу жана адамдарды кемсинтүү», — деп түшүндүргөн.",
+     "from": 266,
+     "frames": 457,
+     "timing": "audio",
+     "audio": "j11-s01_1_11e156cdbbbc098d.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j11-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз түшүндүрөт: текеберлиги бар адам бейишке түз кире албайт. Адегенде жүрөгү андан тазаланышы керек.",
+     "from": 723,
+     "frames": 255,
+     "timing": "audio",
+     "audio": "j11-s01_2_5b0fc79c90735bef.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j11-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Текеберлик намаз окуган, Кудайга ишенген адамдарда да болушу мүмкүн. Ошон үчүн аны жууп, жок кылыш керек.",
+     "from": 978,
+     "frames": 265,
+     "timing": "audio",
+     "audio": "j11-s01_3_5f0dbb9bb56f3d06.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j11-s02",
+   "chapter": "j11",
+   "chapterTitle": "Текеберлик — жүрөктүн оорусу",
+   "title": "Дарысы эмне?",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "текеберликтин ДАРЫСЫ: 1) адал тамак · 2) таза жүрөк · 3) кулчулук · 4) Аллахты көп эстөө"
+   ],
+   "animation": [
+    "Доскада дары кутусу тартылып, ичинен төрт кагаз чыгат"
+   ],
+   "from": 33391,
+   "frames": 1134,
+   "beats": [
+    {
+     "key": "j11-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аны жок кылуунун жолу кандай? Биринчи — жеген тамакты тазалаш керек.",
+     "from": 0,
+     "frames": 189,
+     "timing": "audio",
+     "audio": "j11-s02_0_3602c9c30b657b0a.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j11-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анан — жүрөктү тазалаш керек. Аллахка кулчулук кылыш керек. Аллахты көп эстеп, Ага жакындаш керек.",
+     "from": 189,
+     "frames": 265,
+     "timing": "audio",
+     "audio": "j11-s02_1_5cadef7b93910818.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j11-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Текеберчилик — жүрөк тазаланбаганын билдирет. Бул — жүрөктүн оорусу. Адамдагы жаман сезимдердин баары — жүрөктүн оорулары.",
+     "from": 454,
+     "frames": 308,
+     "timing": "audio",
+     "audio": "j11-s02_2_6de4ec6ebe6b8a52.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j11-s02#3",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Анда жүрөктүн да дарысы бар экен да!",
+     "from": 762,
+     "frames": 112,
+     "timing": "audio",
+     "audio": "j11-s02_3_f3018e5b96ce6358.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j11-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ооба, Бектур! Анын дарысы — Куран, намаз, зикир жана адал тамак.",
+     "from": 874,
+     "frames": 200,
+     "timing": "audio",
+     "audio": "j11-s02_4_6615b014393ba8e3.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j11-s02#5",
+     "type": "pause",
+     "speaker": null,
+     "text": "балдар ойлонот",
+     "from": 1074,
+     "frames": 60,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "j12-s01",
+   "chapter": "j12",
+   "chapterTitle": "Мухаммад аль-Амин",
+   "title": "Эч качан жалган айтпаган",
+   "setting": "Мекке: тоолор",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "АЛЬ-АМИН = ишенимдүү",
+    "40 жашка чейин жалган айтпаган, тамашалап да ✗"
+   ],
+   "animation": [
+    "Мекке өрөөнүнүн тоолору, алыста кичинекей үйлөр",
+    "күн нуру"
+   ],
+   "from": 34525,
+   "frames": 1247,
+   "beats": [
+    {
+     "key": "j12-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Мухаммад аль-Амин",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 12
+    },
+    {
+     "key": "j12-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам пайгамбар болгонго чейин эле Меккедеги бардык адамдар аны жакшы билишкен.",
+     "from": 90,
+     "frames": 236,
+     "timing": "audio",
+     "audio": "j12-s01_0_4d2db3eda51a3040.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j12-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кырк жашка чейин аны «Мухаммад аль-Амин» деп аташкан — «ишенимдүү Мухаммад».",
+     "from": 326,
+     "frames": 198,
+     "timing": "audio",
+     "audio": "j12-s01_1_f1e93489cadd9c33.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j12-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ал өмүрү жалган айткан эмес, тамашалап да жалган айтпаган. Аманатка бек болгон.",
+     "from": 524,
+     "frames": 207,
+     "timing": "audio",
+     "audio": "j12-s01_2_954b6f4e96f76bc4.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j12-s01#3",
+     "type": "visual",
+     "speaker": null,
+     "text": "Мекке өрөөнүнүн үстүндө күн нуру таралат",
+     "from": 731,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "j12-s01#4",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Тамашалап да жалган айтпаганбы? Мен кээде тамашалап «апам келди!» деп калам…",
+     "from": 821,
+     "frames": 212,
+     "timing": "audio",
+     "audio": "j12-s01_4_868d80a89da37c87.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j12-s01#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз тамашалачу, бирок чындыкты гана айтчу. Биз да ошондой тамаша кылабыз, Айзада.",
+     "from": 1033,
+     "frames": 214,
+     "timing": "audio",
+     "audio": "j12-s01_5_e816c8cf619819e3.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j12-s02",
+   "chapter": "j12",
+   "chapterTitle": "Мухаммад аль-Амин",
+   "title": "Сафа тоосундагы чакырык",
+   "setting": "Мекке: Сафа тоосу",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "«Өрөөндүн артында атчандар бар десем — ишенесиңерби?» → «Ооба!»",
+    "«Ла илаха иллаллах!» → «Жок» ✗ ← ТЕКЕБЕРЛИК (Бухари, Муслим)"
+   ],
+   "animation": [
+    "Тоонун этегине эл чогулат (жүзсүз фигуралар)",
+    "алыста өрөөн"
+   ],
+   "from": 35772,
+   "frames": 1865,
+   "beats": [
+    {
+     "key": "j12-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бир күнү Пайгамбарыбыз Сафа тоосуна чыгып, меккеликтерди чакырат.",
+     "from": 0,
+     "frames": 157,
+     "timing": "audio",
+     "audio": "j12-s02_0_4b8d64b07925f7fa.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j12-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Эгер мен силерге \"бул өрөөндүн артында силерге кол салганы турган атчандар бар\" десем — ишенесиңерби?»",
+     "from": 157,
+     "frames": 232,
+     "timing": "audio",
+     "audio": "j12-s02_1_617ff5ca72ef14f5.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j12-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Баары: «Ооба! Сен эч качан жалган айтпайсың, ишенебиз», — дешет.",
+     "from": 389,
+     "frames": 196,
+     "timing": "audio",
+     "audio": "j12-s02_2_2bd449b091e7a668.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j12-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Анда айткыла: Ла илаха иллаллах — Аллахтан башка кудай жок», — дейт.",
+     "from": 585,
+     "frames": 212,
+     "timing": "audio",
+     "audio": "j12-s02_3_9b40b197b1bf6d18.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j12-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул окуяны имам Бухари жана имам Муслим жеткирген.",
+     "from": 797,
+     "frames": 157,
+     "timing": "audio",
+     "audio": "j12-s02_4_1e3d97d959bc7af4.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j12-s02#5",
+     "type": "visual",
+     "speaker": null,
+     "text": "Тоонун этегинде чогулган эл; алардын бир бөлүгү бурулуп кетет",
+     "from": 954,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "j12-s02#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошондо кээ бирөөлөр «жок» деп баш тартышты.",
+     "from": 1074,
+     "frames": 133,
+     "timing": "audio",
+     "audio": "j12-s02_6_610015d9ce417a0e.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j12-s02#7",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз түшүндүрөт: Аллахка келгенде текеберлик жүрөктөн чындыкты өткөрбөйт. Аны жакшы билсе да кабыл албайт.",
+     "from": 1207,
+     "frames": 272,
+     "timing": "audio",
+     "audio": "j12-s02_7_303d086b2ebec250.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j12-s02#8",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Ишенебиз дешти, анан кабыл алышпадыбы?! Мына, текеберлик кандай коркунучтуу!",
+     "from": 1479,
+     "frames": 222,
+     "timing": "audio",
+     "audio": "j12-s02_8_dddb9694e16d6713.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j12-s02#9",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Туура, Бектур. Ошон үчүн жүрөктү текеберликтен тазалайбыз.",
+     "from": 1701,
+     "frames": 164,
+     "timing": "audio",
+     "audio": "j12-s02_9_44e880318b6492aa.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j13-s01",
+   "chapter": "j13",
+   "chapterTitle": "Эмне үчүн кээ бир тамак арам?",
+   "title": "Азуу жана тырмак",
+   "setting": "талаа: жаныбарлар",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "азуу тиштүү, тырмактуу жырткычтар ✗ (Муслим)",
+    "кой · уй · эчки · жылкы · тоок ✓"
+   ],
+   "animation": [
+    "Бир жакта карышкыр менен арстан, экинчи жакта кой, уй, тоок жайылып жүрөт"
+   ],
+   "from": 37637,
+   "frames": 987,
+   "beats": [
+    {
+     "key": "j13-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Эмне үчүн кээ бир тамак арам?",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 13
+    },
+    {
+     "key": "j13-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азуу тиши, тырмагы бар, эт жеген жырткыч жаныбарлардын эти арам.",
+     "from": 90,
+     "frames": 176,
+     "timing": "audio",
+     "audio": "j13-s01_0_0b0b4d1fef94b028.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j13-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам азуу тиштүү жырткычтарды жана тырмактуу жырткыч куштарды жегенге тыюу салган. Бул хадисти имам Муслим жеткирген.",
+     "from": 266,
+     "frames": 356,
+     "timing": "audio",
+     "audio": "j13-s01_1_e48a4bebc9272f83.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j13-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ал эми Аллах бизге жегенге кой, эчки, уй, жылкы, тоок сыяктуу көп жаныбарларды адал кылган.",
+     "from": 622,
+     "frames": 275,
+     "timing": "audio",
+     "audio": "j13-s01_2_7bc82dbb98de648f.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j13-s01#3",
+     "type": "visual",
+     "speaker": null,
+     "text": "Кой, уй, эчки жайыкта тынч оттоп жүрөт",
+     "from": 897,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "j13-s02",
+   "chapter": "j13",
+   "chapterTitle": "Эмне үчүн кээ бир тамак арам?",
+   "title": "Эки тараптан зыян",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "АРАМ → 1) ДЕНЕГЕ зыян · 2) РУХКА зыян",
+    "кайнатса да → арам бойдон ✗"
+   ],
+   "animation": [
+    "Доскада адамдын силуэти жана жүрөк тартылат, экөөнө тең кызыл белги"
+   ],
+   "from": 38624,
+   "frames": 1208,
+   "beats": [
+    {
+     "key": "j13-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах арам кылган нерсенин эки тарабы бар. Эки тараптан зыян.",
+     "from": 0,
+     "frames": 160,
+     "timing": "audio",
+     "audio": "j13-s02_0_5b4bf8aa9f1d1b37.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j13-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Биринчиден, арам нерселер денебизге зыян. Экинчиден, руханиятыбызга — жүрөгүбүзгө зыян.",
+     "from": 160,
+     "frames": 248,
+     "timing": "audio",
+     "audio": "j13-s02_1_953bded10b20c9f2.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j13-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кээ бирөөлөр: «Үч саат кайнатсак микроб өлөт, зыяны жок», — дешет.",
+     "from": 408,
+     "frames": 174,
+     "timing": "audio",
+     "audio": "j13-s02_2_b587680ee56b6f42.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j13-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз айтат: денеге зыяны азайса да, рухуна зыяны калат. Аллах арам кылган нерсе — арам бойдон калат.",
+     "from": 582,
+     "frames": 279,
+     "timing": "audio",
+     "audio": "j13-s02_3_5e093aadb703ab4c.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j13-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Куранда Пайгамбарыбыз жөнүндө: «Ал аларга таза нерселерди адал, жаман нерселерди арам кылат», — делет. Аъраф сүрөсү, жүз элүү жетинчи аят.",
+     "from": 861,
+     "frames": 347,
+     "timing": "audio",
+     "audio": "j13-s02_4_ab6f42273f567054.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j13-s03",
+   "chapter": "j13",
+   "chapterTitle": "Эмне үчүн кээ бир тамак арам?",
+   "title": "Аллах — Хаким",
+   "setting": "класс, доска",
+   "camera": "устаз ири план → балдарга",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "АЛЛАХ — ХАКИМ (Даана): ар бир буйрукта ХИКМАТ бар",
+    "✗ өлүп калган жаныбар · ✗ агып чыккан кан (Анъам, 145)"
+   ],
+   "animation": [
+    "Устаз балдарга жылмайып, колун көтөрөт"
+   ],
+   "from": 39832,
+   "frames": 1263,
+   "beats": [
+    {
+     "key": "j13-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах — Хаким, Даана Зат. Жер бетинде эмнени эмне үчүн жаратканын Өзү эң жакшы билет.",
+     "from": 0,
+     "frames": 255,
+     "timing": "audio",
+     "audio": "j13-s03_0_5669047536012ca8.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j13-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ар бир нерсенин жаралуу себеби бар. Жер бетинде бекер жүргөн бир да жаныбар жок.",
+     "from": 255,
+     "frames": 203,
+     "timing": "audio",
+     "audio": "j13-s03_1_6131aed806f2524f.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j13-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошол эле Аллах айтат: союлбай өлүп калган жаныбарды жана агып чыккан канды жебегиле.",
+     "from": 458,
+     "frames": 234,
+     "timing": "audio",
+     "audio": "j13-s03_2_cd965af3b6b82afe.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j13-s03#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул — Анъам сүрөсүнүн жүз кырк бешинчи аятында жана Маида сүрөсүнүн үчүнчү аятында айтылат.",
+     "from": 692,
+     "frames": 225,
+     "timing": "audio",
+     "audio": "j13-s03_3_afa9f9c6353f8fcd.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j13-s03#4",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Анда Аллах тыйган нерседе сөзсүз бир себеп бар экен да. Биз баарын билбесек да.",
+     "from": 917,
+     "frames": 220,
+     "timing": "audio",
+     "audio": "j13-s03_4_e5134914279c9216.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j13-s03#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Абдан туура айттың, Айзада! Ушул — ыйман.",
+     "from": 1137,
+     "frames": 126,
+     "timing": "audio",
+     "audio": "j13-s03_5_24104e169ce84a51.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j14-s01",
+   "chapter": "j14",
+   "chapterTitle": "Намаз качан парз болот?",
+   "title": "Үч шарт",
+   "setting": "класс, доска",
+   "camera": "доска ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "намаз ПАРЗ: 1) мусулман · 2) акыл-эси жайында · 3) балагатка жеткен",
+    "балдар → азыртан ҮЙРӨНӨБҮЗ ✓"
+   ],
+   "animation": [
+    "Доскада үч белги: ай-жылдыз, мээ, бой өлчөгүч"
+   ],
+   "from": 41095,
+   "frames": 1497,
+   "beats": [
+    {
+     "key": "j14-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Намаз качан парз болот?",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 14
+    },
+    {
+     "key": "j14-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Дагы бир суроо: «Намаз кимге парз?»",
+     "from": 90,
+     "frames": 112,
+     "timing": "audio",
+     "audio": "j14-s01_0_97de6649709e8dc2.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j14-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Намаз парз болушу үчүн адам мусулман болушу керек, акыл-эси жайында болушу керек жана балагат жашына жетиши керек.",
+     "from": 202,
+     "frames": 268,
+     "timing": "audio",
+     "audio": "j14-s01_1_909e9c4a04405a68.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j14-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам: «Калем үч кишиден көтөрүлгөн: уктап жаткандан ойгонгуча, баладан балагатка жеткенче, акылы жоктон акылы киргенче», — деген. Бул хадисти Абу Дауд жеткирген.",
+     "from": 470,
+     "frames": 486,
+     "timing": "audio",
+     "audio": "j14-s01_2_e4e27a0878734177.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j14-s01#3",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Анда биз азыр окубасак да болобу?",
+     "from": 956,
+     "frames": 102,
+     "timing": "audio",
+     "audio": "j14-s01_3_70c5920bb99ee944.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j14-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жок, Бектур! Пайгамбарыбыз балдарга жети жаштан намазды үйрөткүлө деген. Азыртан үйрөнсөк, чоңойгондо оңой болот.",
+     "from": 1058,
+     "frames": 270,
+     "timing": "audio",
+     "audio": "j14-s01_4_a2c45c03b2540078.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j14-s01#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мусулман болгондон кийин парз намазды окубай калса, ал карыз болуп калат.",
+     "from": 1328,
+     "frames": 169,
+     "timing": "audio",
+     "audio": "j14-s01_5_8679b18094e899f6.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j14-s02",
+   "chapter": "j14",
+   "chapterTitle": "Намаз качан парз болот?",
+   "title": "Университет мисалы",
+   "setting": "шаар: университет",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "окуу → жакшы жашоо (дүйнө)",
+    "ЫЙМАН + ЖАКШЫ АМАЛ → жакшы жашоо (акырет)",
+    "Аср, 3"
+   ],
+   "animation": [
+    "Студенттер университетке кирип баратышат"
+   ],
+   "from": 42592,
+   "frames": 918,
+   "beats": [
+    {
+     "key": "j14-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Университетте эмне үчүн окуйсуңар? Эртең жакшы иштеп, жакшы жашайын деп да.",
+     "from": 0,
+     "frames": 200,
+     "timing": "audio",
+     "audio": "j14-s02_0_e49fef315d50d9d6.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j14-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошондой эле акыретте да жакшы жашаш үчүн адам аракет кылышы керек.",
+     "from": 200,
+     "frames": 171,
+     "timing": "audio",
+     "audio": "j14-s02_1_9525e2c343b8ce5c.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j14-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ал аракет — ыйман келтирүү жана жакшы амалдарды кылуу. «Аману ва амилус-салихат».",
+     "from": 371,
+     "frames": 236,
+     "timing": "audio",
+     "audio": "j14-s02_2_d2ed7edbe17f7e49.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j14-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Тогузунчу сабакта Аср сүрөсүн үйрөнгөнбүз. Ал жерде так ушул сөз бар: «Ыйман келтирип, жакшы амал кылгандар гана зыянда эмес».",
+     "from": 607,
+     "frames": 311,
+     "timing": "audio",
+     "audio": "j14-s02_3_a669eaf92b69e425.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j14-s03",
+   "chapter": "j14",
+   "chapterTitle": "Намаз качан парз болот?",
+   "title": "Сүннөт — Пайгамбардын жолу",
+   "setting": "класс, доска",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "ПАРЗ — милдет",
+    "СҮННӨТ — Пайгамбарыбыздын (с.а.в.) жолу → кошумча СООП ⭐"
+   ],
+   "animation": [
+    "Доскада жылдыздар бирден жанат"
+   ],
+   "from": 43510,
+   "frames": 685,
+   "beats": [
+    {
+     "key": "j14-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сүннөт намаз — ыктыярдуу намаз.",
+     "from": 0,
+     "frames": 102,
+     "timing": "audio",
+     "audio": "j14-s03_0_4e0de532af25b4cf.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j14-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз — адамдар үчүн үлгү. Кантип ибадат кылып, кантип Аллахка жакындап, бейишке кантип баруу керек экенин көрсөткөн.",
+     "from": 102,
+     "frames": 306,
+     "timing": "audio",
+     "audio": "j14-s03_1_73b4e67aea256276.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j14-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сүннөт окусаңар, анын сообун сөзсүз аласыңар. Акыретте «Аттиң, сүннөттү окубаптырмын» деп өкүнбөйсүңөр.",
+     "from": 408,
+     "frames": 277,
+     "timing": "audio",
+     "audio": "j14-s03_2_9d4790d4f162fc98.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j15-s01",
+   "chapter": "j15",
+   "chapterTitle": "Арак — жамандыктын энеси",
+   "title": "Биринчи кадамды баспайбыз",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "«Арак — жамандыктардын энеси» (Насаи)",
+    "биринчи кадам → ✗",
+    "«бир аз эле» ✗"
+   ],
+   "animation": [
+    "Доскада тепкичтен ылдый түшкөн жол тартылып, биринчи тепкичте кызыл «токто» белгиси турат"
+   ],
+   "from": 44195,
+   "frames": 1249,
+   "beats": [
+    {
+     "key": "j15-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Арак — жамандыктын энеси",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 15
+    },
+    {
+     "key": "j15-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам айткан: арак — бардык жамандыктардын энеси. Бардык күнөөлөр ушундан туулат.",
+     "from": 90,
+     "frames": 275,
+     "timing": "audio",
+     "audio": "j15-s01_0_4c33c478a81ef49e.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j15-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул хадисти имам Насаи жеткирген.",
+     "from": 365,
+     "frames": 107,
+     "timing": "audio",
+     "audio": "j15-s01_1_d31b29001b5fdbea.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j15-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Арак ичкен адам машина айдап кырсык кылат, урушат, бирөөнү жамандайт. Толгон-токой күнөөгө кирип кетет.",
+     "from": 472,
+     "frames": 253,
+     "timing": "audio",
+     "audio": "j15-s01_2_35d4b49d139d6539.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j15-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Шайтан: «Бир аз эле ичип көр, эч нерсе болбойт», — деп баштайт. Анан ошого кул кылып алат.",
+     "from": 725,
+     "frames": 239,
+     "timing": "audio",
+     "audio": "j15-s01_3_ae565cf433847e35.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j15-s01#4",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Мен эч качан ал биринчи кадамды баспайм!",
+     "from": 964,
+     "frames": 121,
+     "timing": "audio",
+     "audio": "j15-s01_4_a66681405dc2b10e.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j15-s01#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азамат, Бектур! Биринчи кадамды баспаган — эң акылдуу адам.",
+     "from": 1085,
+     "frames": 164,
+     "timing": "audio",
+     "audio": "j15-s01_5_7d0b4aaf9ad85a18.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j16-s01",
+   "chapter": "j16",
+   "chapterTitle": "Шайтан — адамдын душманы",
+   "title": "Шайтан Аллахты тааныйт",
+   "setting": "класс, доска",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "шайтан: «Аллахтан коркомун» дейт (Хашр, 16) — бирок баш ийбейт ✗",
+    "← билүү жетишсиз, БАШ ИЙҮҮ керек"
+   ],
+   "animation": [
+    "Устаз доскага «билет ≠ баш ийет» деп жазат"
+   ],
+   "from": 45444,
+   "frames": 1238,
+   "beats": [
+    {
+     "key": "j16-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Шайтан — адамдын душманы",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 16
+    },
+    {
+     "key": "j16-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Иблис көп илим алган, көп нерсени көргөн махлук.",
+     "from": 90,
+     "frames": 131,
+     "timing": "audio",
+     "audio": "j16-s01_0_76d7a85831d9dbd6.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j16-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ал Аллахты тааныйт. Куранда анын: «Инни ахафуллаха Раббал-аламин — мен ааламдардын Раббиси Аллахтан коркомун», — деген сөзү келет.",
+     "from": 221,
+     "frames": 349,
+     "timing": "audio",
+     "audio": "j16-s01_1_12c4dab64a7c24c4.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j16-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул — Хашр сүрөсүнүн он алтынчы аяты. Демек, Аллахты таанып билүү эле жетишсиз — Ага баш ийүү керек.",
+     "from": 570,
+     "frames": 272,
+     "timing": "audio",
+     "audio": "j16-s01_2_3bb39edacbb84dc5.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j16-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бирок Иблис — биздин душманыбыз.",
+     "from": 842,
+     "frames": 112,
+     "timing": "audio",
+     "audio": "j16-s01_3_871842130b2716b3.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j16-s01#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда: «Шайтан — силердин душманыңар, аны душман тутунгула», — дейт. Фатир сүрөсү, алтынчы аят.",
+     "from": 954,
+     "frames": 284,
+     "timing": "audio",
+     "audio": "j16-s01_4_cdea85136b17ec98.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j16-s02",
+   "chapter": "j16",
+   "chapterTitle": "Шайтан — адамдын душманы",
+   "title": "Баарыбызга душман",
+   "setting": "дүйнө картасы",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "шайтан → БАРДЫК адамдарга душман: кыргыз · орус · кытай · араб …",
+    "айырмасы жок"
+   ],
+   "animation": [
+    "Дүйнө картасында ар кайсы өлкөлөрдө жарык чекиттер жанат"
+   ],
+   "from": 46682,
+   "frames": 534,
+   "beats": [
+    {
+     "key": "j16-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ал бардык адамдарга душман. Мусулман болсо да, мусулман эмес болсо да айырмасы жок.",
+     "from": 0,
+     "frames": 217,
+     "timing": "audio",
+     "audio": "j16-s02_0_aded08898722f95d.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j16-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кыргызбы, орусбу, өзбекпи — жер бетинде канча миллиард адам болсо, баарына душман.",
+     "from": 217,
+     "frames": 227,
+     "timing": "audio",
+     "audio": "j16-s02_1_d8a45a83bb1fa892.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j16-s02#2",
+     "type": "visual",
+     "speaker": null,
+     "text": "Дүйнө картасындагы жарык чекиттер бирден жанат",
+     "from": 444,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "j16-s03",
+   "chapter": "j16",
+   "chapterTitle": "Шайтан — адамдын душманы",
+   "title": "Сыйкыр жана көз ачык",
+   "setting": "класс, доска",
+   "camera": "устаз ири план → балдарга",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "сыйкыр ✗ — шайтандын иши (Бакара, 102)",
+    "көз ачык, бал ачкыч ✗",
+    "жардам → бир гана АЛЛАХТАН ✓"
+   ],
+   "animation": [
+    "Доскада кара мышык эмес — кызыл ✗ белгиси менен «сыйкыр» деген сөз жазылат"
+   ],
+   "from": 47216,
+   "frames": 1133,
+   "beats": [
+    {
+     "key": "j16-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сыйкыр шайтандар аркылуу жасалат.",
+     "from": 0,
+     "frames": 90,
+     "timing": "audio",
+     "audio": "j16-s03_0_33303601abd13d35.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j16-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бир керемет көрсөң — же ал Аллах менен байланыш аркылуу, же шайтан аркылуу болот. Үчүнчү жол жок.",
+     "from": 90,
+     "frames": 258,
+     "timing": "audio",
+     "audio": "j16-s03_1_4a9abd9ac596faef.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j16-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда сыйкырды шайтандар үйрөткөнүн айтат. Бакара сүрөсү, жүз экинчи аят.",
+     "from": 348,
+     "frames": 225,
+     "timing": "audio",
+     "audio": "j16-s03_2_06a608a7ec7b5f6b.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j16-s03#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошон үчүн көз ачыкка, бал ачкычка барган адам кимге барып атат? Шайтандын жолуна.",
+     "from": 573,
+     "frames": 225,
+     "timing": "audio",
+     "audio": "j16-s03_3_c7a80974cc870a6d.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j16-s03#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жардам керек болсо — Аллахка дуба кылабыз, дарыгерге барабыз, чоңдорго айтабыз. Көз ачыкка эч качан барбайбыз.",
+     "from": 798,
+     "frames": 277,
+     "timing": "audio",
+     "audio": "j16-s03_4_9302a17d48938abd.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j16-s03#5",
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Эч качан!",
+     "from": 1075,
+     "frames": 58,
+     "timing": "audio",
+     "audio": "j16-s03_5_e89a928fe394f17e.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j17-s01",
+   "chapter": "j17",
+   "chapterTitle": "Бизди эмне коргойт?",
+   "title": "Намаз — калкан",
+   "setting": "бөлмө: намаз",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "НАМАЗ ×5 → айланаңда КАЛКАН 🛡 күчөйт",
+    "дуба + зикир → Аллахтын коргоосунда ✓"
+   ],
+   "animation": [
+    "Бала намаз окуп жатат",
+    "анын айланасында жылуу жарык тегерек калкан пайда болуп, ар бир рекет сайын жаркырайт"
+   ],
+   "from": 48349,
+   "frames": 1451,
+   "beats": [
+    {
+     "key": "j17-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Бизди эмне коргойт?",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 17
+    },
+    {
+     "key": "j17-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сабактын ортосунда Айзада сураган эле: шайтандан кантип сактанабыз?",
+     "from": 90,
+     "frames": 186,
+     "timing": "audio",
+     "audio": "j17-s01_0_faf4d72f700c622e.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j17-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Намазың жайында болсо, Аллах менен байланышың жайында болсо, дуба окуп жүрсөң — шайтандар сага жол таба албайт.",
+     "from": 276,
+     "frames": 263,
+     "timing": "audio",
+     "audio": "j17-s01_1_aaae6f23f450f824.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j17-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Устаз бир окуяны айтат. Бир кишини досу сыйкырчыга чакырыптыр. Ал барбай, намазын окуптур.",
+     "from": 539,
+     "frames": 250,
+     "timing": "audio",
+     "audio": "j17-s01_2_65e8aebf176cce47.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j17-s01#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Намаз окуган сайын айланаңда коргоочу калкан күчөйт. Шайтан андан өтө албайт.",
+     "from": 789,
+     "frames": 207,
+     "timing": "audio",
+     "audio": "j17-s01_3_34c087b7d8d9a84d.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j17-s01#4",
+     "type": "visual",
+     "speaker": null,
+     "text": "Бала намаз окуйт; анын айланасындагы жарык калкан ар бир сажда сайын жаркырай берет",
+     "from": 996,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "j17-s01#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам: «Ким багымдат намазын окуса, ал Аллахтын коргоосунда болот», — деген. Бул хадисти имам Муслим жеткирген.",
+     "from": 1116,
+     "frames": 335,
+     "timing": "audio",
+     "audio": "j17-s01_5_aec7186b43bdcd44.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j17-s02",
+   "chapter": "j17",
+   "chapterTitle": "Бизди эмне коргойт?",
+   "title": "Коргоочу периштелер",
+   "setting": "бөлмө: түн, төшөк",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "Аллах койгон КОРГООЧУ периштелер (Раад, 11)",
+    "жатаар алдында: Аятул-Курси · Ыклас · Фалак · Нас"
+   ],
+   "animation": [
+    "Айзада төшөгүндө Аятул-Курсини окуйт",
+    "терезеден жылдыздар",
+    "бөлмөгө тынч жарык толот"
+   ],
+   "from": 49800,
+   "frames": 2016,
+   "beats": [
+    {
+     "key": "j17-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сени күнү-түнү коргоп жүргөн периштелер алейхиссалам бар. Бул Куранда келет.",
+     "from": 0,
+     "frames": 184,
+     "timing": "audio",
+     "audio": "j17-s02_0_0b3918d94644e7b9.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j17-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Куранда: «Анын алдынан да, артынан да Аллахтын буйругу менен аны коргоп турган периштелер бар», — делет. Раад сүрөсү, он биринчи аят.",
+     "from": 184,
+     "frames": 345,
+     "timing": "audio",
+     "audio": "j17-s02_1_acf83a1ddfc98fc7.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j17-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жатаар алдында дуба окусак — Аллахтын коргоосуна киребиз. Аллахтын атын эстесең эле болду.",
+     "from": 529,
+     "frames": 239,
+     "timing": "audio",
+     "audio": "j17-s02_2_985f2ed00d4f60b6.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j17-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аятул-Курсини окуп, келиме айтып, дуба окуп жүргүлө.",
+     "from": 768,
+     "frames": 157,
+     "timing": "audio",
+     "audio": "j17-s02_3_cc3377889f1f0583.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j17-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам: «Төшөгүңө жатканда Аятул-Курсини оку — таң атканча Аллахтан коргоочу болот, шайтан сага жакындабайт», — деген. Бул хадисти имам Бухари жеткирген.",
+     "from": 925,
+     "frames": 438,
+     "timing": "audio",
+     "audio": "j17-s02_4_dde9cf005f777624.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j17-s02#5",
+     "type": "visual",
+     "speaker": null,
+     "text": "Айзада Аятул-Курсини окуп, тынч уктайт; терезеден жылдыздар жымыңдайт",
+     "from": 1363,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "j17-s02#6",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Мен Аятул-Курсини жаттап алам! Апам үйрөтүп жатат.",
+     "from": 1483,
+     "frames": 164,
+     "timing": "audio",
+     "audio": "j17-s02_6_a2ea8cfdf0e9692c.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j17-s02#7",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Барекелде, Айзада! Ыклас, Фалак, Нас сүрөлөрүн да окуп жаткыла — Пайгамбарыбыз ушинтчү. Бул хадисти имам Бухари жеткирген.",
+     "from": 1647,
+     "frames": 308,
+     "timing": "audio",
+     "audio": "j17-s02_7_58055ec6438b0c97.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j17-s02#8",
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Иншаллах!",
+     "from": 1955,
+     "frames": 61,
+     "timing": "audio",
+     "audio": "j17-s02_8_e7980f7a3f4ac1e8.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j18-s01",
+   "chapter": "j18",
+   "chapterTitle": "Аллахтын кечиримдүүлүгү",
+   "title": "Бир сажда",
+   "setting": "класс, доска",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "Аллах — КЕЧИРИМДҮҮ",
+    "ар бир сажда → 1 даража ↑ · 1 күнөө ✗ (Муслим)"
+   ],
+   "animation": [
+    "Доскада тепкичтер тартылып, ар бир саждада бир тепкич жаркырайт"
+   ],
+   "from": 51816,
+   "frames": 854,
+   "beats": [
+    {
+     "key": "j18-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Аллахтын кечиримдүүлүгү",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 18
+    },
+    {
+     "key": "j18-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Туура жолдо жүргөн адамдын кичине каталарын Аллах кечирет. Аллах — Кечиримдүү.",
+     "from": 90,
+     "frames": 203,
+     "timing": "audio",
+     "audio": "j18-s01_0_87047554ab6a31fd.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j18-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Адам саждага барганда анын күнөөлөрү кечирилет.",
+     "from": 293,
+     "frames": 140,
+     "timing": "audio",
+     "audio": "j18-s01_1_f5860da7f02a09ac.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j18-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыз саллаллаху алейхи ва саллам: «Аллах үчүн кылган ар бир саждаң менен Аллах сенин даражаңды бир көтөрөт, бир күнөөңдү өчүрөт», — деген. Бул хадисти имам Муслим жеткирген.",
+     "from": 433,
+     "frames": 421,
+     "timing": "audio",
+     "audio": "j18-s01_2_6cda44041994d37f.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j18-s02",
+   "chapter": "j18",
+   "chapterTitle": "Аллахтын кечиримдүүлүгү",
+   "title": "Жакшы адамдардын шаарына",
+   "setting": "эки шаардын ортосундагы жол",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "тообо кылган киши → жакшы адамдардын шаарына ━━→",
+    "жолдо каза болду → МЭЭРИМ периштелери алды (Бухари, Муслим)"
+   ],
+   "animation": [
+    "Эки шаардын ортосунда узун жол",
+    "бир жакта бозомтук шаар, экинчи жакта жашыл бактуу жарык шаар",
+    "жолдо жүзсүз жолоочу басып баратат"
+   ],
+   "from": 52670,
+   "frames": 2516,
+   "beats": [
+    {
+     "key": "j18-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарыбыздын хадисинде бир окуя айтылат.",
+     "from": 0,
+     "frames": 114,
+     "timing": "audio",
+     "audio": "j18-s02_0_31b5327ec4ddc276.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j18-s02#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Илгери өтө оор күнөөлөрдү кылган бир киши болуптур. Бир күнү ал өкүнүп: «Аллах мени кечиреби?» — деп сурай баштайт.",
+     "from": 114,
+     "frames": 304,
+     "timing": "audio",
+     "audio": "j18-s02_1_da4a8bd249523305.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j18-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бир ибадатчы киши: «Сени кечирбейт», — дейт. Бирок ал киши кечирим издегенин токтотпойт.",
+     "from": 418,
+     "frames": 236,
+     "timing": "audio",
+     "audio": "j18-s02_2_5afc19f4611b049f.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j18-s02#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Акыры бир аалымды табат. Аалым: «Аллах кечирет. Тообо кылып, жакшы адамдар жашаган шаарга бар, ошолор менен бирге Аллахка ибадат кыл», — дейт.",
+     "from": 654,
+     "frames": 370,
+     "timing": "audio",
+     "audio": "j18-s02_3_723d3c91561775a4.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j18-s02#4",
+     "type": "visual",
+     "speaker": null,
+     "text": "Жолоочу бозомтук шаардан чыгып, жарык шаарды көздөй басат; күн чыга баштайт",
+     "from": 1024,
+     "frames": 120,
+     "timing": "fixed",
+     "audio": null
+    },
+    {
+     "key": "j18-s02#5",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ал киши жолго чыгат. Бирок жолдо каза болуп калат.",
+     "from": 1144,
+     "frames": 143,
+     "timing": "audio",
+     "audio": "j18-s02_5_2aa5a0fae50ce61d.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j18-s02#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анда мээрим периштелери менен азап периштелери талашат. Жолду ченешсе, ал жакшы адамдардын шаарына бир аз жакын экен.",
+     "from": 1287,
+     "frames": 279,
+     "timing": "audio",
+     "audio": "j18-s02_6_e042ed82eba1756a.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j18-s02#7",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошентип аны мээрим периштелери алып кетет. Ал чын жүрөктөн Аллахтын кечиримин издеген эле да.",
+     "from": 1566,
+     "frames": 248,
+     "timing": "audio",
+     "audio": "j18-s02_7_a65281941887c70e.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j18-s02#8",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул хадисти имам Бухари жана имам Муслим жеткирген.",
+     "from": 1814,
+     "frames": 150,
+     "timing": "audio",
+     "audio": "h03-s02_2_33a52025c198c00a.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j18-s02#9",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Демек, ким чын жүрөктөн тообо кылса, Аллах кечирет экен!",
+     "from": 1964,
+     "frames": 169,
+     "timing": "audio",
+     "audio": "j18-s02_9_9e24ff8f07b17bb3.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j18-s02#10",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Дал ушундай, Айзада! Аллах Куранда: «Аллахтын мээриминен үмүт үзбөгүлө, Аллах бардык күнөөлөрдү кечирет», — дейт. Зумар сүрөсү, элүү үчүнчү аят.",
+     "from": 2133,
+     "frames": 383,
+     "timing": "audio",
+     "audio": "j18-s02_10_9f93ebaed7b8fa28.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j18-s03",
+   "chapter": "j18",
+   "chapterTitle": "Аллахтын кечиримдүүлүгү",
+   "title": "Дайыма тообо",
+   "setting": "класс, доска",
+   "camera": "устаз ири план → балдарга",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "ката кылдык → дароо ТООБО ✓",
+    "Аллах эч кимге ЗУЛУМ кылбайт (Ниса, 40)"
+   ],
+   "animation": [
+    "Устаз балдарга кайрылып, колун жүрөгүнө коёт"
+   ],
+   "from": 55186,
+   "frames": 1103,
+   "beats": [
+    {
+     "key": "j18-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Дайыма тообо кылып, тообого умтулган адам — күнөө кылып алса да — Аллахтын кечиримине илешет.",
+     "from": 0,
+     "frames": 212,
+     "timing": "audio",
+     "audio": "j18-s03_0_4cfa8c20f389dfa1.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j18-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда: «Аллах тообо кылгандарды жана тазалангандарды жакшы көрөт», — дейт. Бакара сүрөсү, эки жүз жыйырма экинчи аят.",
+     "from": 212,
+     "frames": 320,
+     "timing": "audio",
+     "audio": "j18-s03_1_9aa69ad578752efe.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j18-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах — Кечиримдүү. Аллах эч кимге зулумдук кылбайт.",
+     "from": 532,
+     "frames": 171,
+     "timing": "audio",
+     "audio": "j18-s03_2_754a747cc336adee.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j18-s03#3",
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Мен кечээ иниме ачууланып, анын оюнчугун тартып алгам… Бүгүн ага кечирим сурайм, Аллахка тообо кылам.",
+     "from": 703,
+     "frames": 255,
+     "timing": "audio",
+     "audio": "j18-s03_3_c1925f1ab3772602.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j18-s03#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азамат, Бектур! Мына ушул — чыныгы тообо.",
+     "from": 958,
+     "frames": 145,
+     "timing": "audio",
+     "audio": "j18-s03_4_68d6c10711e575da.mp3",
+     "ped": true,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j19-s01",
+   "chapter": "j19",
+   "chapterTitle": "Корутунду",
+   "title": "Ар бир элге эскертүүчү",
+   "setting": "дүйнө картасы",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "Аллах ар бир элге ЭСКЕРТҮҮЧҮ жиберген (Фатир, 24)",
+    "адашкандар → нафсын ээрчишкен"
+   ],
+   "animation": [
+    "Дүйнө картасында ар кайсы жерлерде жарык жылдыздар жанат"
+   ],
+   "from": 56289,
+   "frames": 725,
+   "beats": [
+    {
+     "key": "j19-s01#title",
+     "type": "title",
+     "speaker": null,
+     "text": "Корутунду",
+     "from": 0,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null,
+     "n": 19
+    },
+    {
+     "key": "j19-s01#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Жер бетинде эскертилбеген бир да коом калган эмес. Бардык элге эскертүү келген.",
+     "from": 90,
+     "frames": 196,
+     "timing": "audio",
+     "audio": "j19-s01_0_db04d73c655896cf.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s01#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах Куранда: «Эскертүүчү келбеген бир да үммөт жок», — дейт. Фатир сүрөсү, жыйырма төртүнчү аят.",
+     "from": 286,
+     "frames": 270,
+     "timing": "audio",
+     "audio": "j19-s01_1_2b5d8ec67b73f252.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s01#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Адашкандар өздөрүнүн нафсын ээрчип, туура эмес жолго түшүп кетишкен.",
+     "from": 556,
+     "frames": 169,
+     "timing": "audio",
+     "audio": "j19-s01_2_220a4ab828b3b781.mp3",
+     "ped": false,
+     "replaced_from": null
+    }
+   ]
+  },
+  {
+   "id": "j19-s02",
+   "chapter": "j19",
+   "chapterTitle": "Корутунду",
+   "title": "Эмнени үйрөндүк?",
+   "setting": "класс, доска",
+   "camera": "жалпы план → доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "1. АДАЛ + ТАЗА тамак",
+    "2. Аллахты алдай албайбыз",
+    "3. Тообо → жүрөк тазаланат",
+    "4. Бир гана ТУУРА ЖОЛ",
+    "5. АЛЛАХТЫН КУЛУ — сыймык",
+    "6. Коргоо: намаз · дуба · Аятул-Курси"
+   ],
+   "animation": [
+    "Доскада сабактын негизги ойлору бирден пайда болот"
+   ],
+   "from": 57014,
+   "frames": 1067,
+   "beats": [
+    {
+     "key": "j19-s02#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кана, балдар, бүгүнкү сабакты эстейли. Тамак жээрден мурун эки суроо беребиз. Кайсылар?",
+     "from": 0,
+     "frames": 234,
+     "timing": "audio",
+     "audio": "j19-s02_0_3f047b909325ebed.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s02#1",
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Адалбы? Тазабы?",
+     "from": 234,
+     "frames": 80,
+     "timing": "audio",
+     "audio": "j19-s02_1_f2e0f1c7d30454ff.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s02#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азаматсыңар! Туура жол канча?",
+     "from": 314,
+     "frames": 111,
+     "timing": "audio",
+     "audio": "j19-s02_2_e48c77f0b24fb9f4.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s02#3",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Бирөө гана — Сыратул-мустаким!",
+     "from": 425,
+     "frames": 114,
+     "timing": "audio",
+     "audio": "j19-s02_3_bb2374410a9c999f.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s02#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Шайтандан бизди эмне коргойт?",
+     "from": 539,
+     "frames": 107,
+     "timing": "audio",
+     "audio": "j19-s02_4_0fad6f40a5455fec.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s02#5",
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Намаз, дуба, Аятул-Курси жана коргоочу периштелер!",
+     "from": 646,
+     "frames": 182,
+     "timing": "audio",
+     "audio": "j19-s02_5_18f39d6b6beff93c.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s02#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ката кылсак эмне кылабыз?",
+     "from": 828,
+     "frames": 102,
+     "timing": "audio",
+     "audio": "j19-s02_6_49526581ea325984.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s02#7",
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Дароо тообо кылабыз!",
+     "from": 930,
+     "frames": 77,
+     "timing": "audio",
+     "audio": "j19-s02_7_1d69b066166e82eb.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s02#8",
+     "type": "pause",
+     "speaker": null,
+     "text": "балдар ойлонот",
+     "from": 1007,
+     "frames": 60,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  },
+  {
+   "id": "j19-s03",
+   "chapter": "j19",
+   "chapterTitle": "Корутунду",
+   "title": "Жыйынтык дуба",
+   "setting": "класс, доска",
+   "camera": "устаз ири план → жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "тапшырма: ✓ тамактан мурун «Бисмиллах» · ✓ жатаар алдында Аятул-Курси · ✓ ката кылсак — тообо",
+    "«Раббана атина…» — Бакара, 201"
+   ],
+   "animation": [
+    "Устаз жана балдар колдорун жайып дуба кылышат"
+   ],
+   "from": 58081,
+   "frames": 2097,
+   "beats": [
+    {
+     "key": "j19-s03#0",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Үй тапшырмасы: тамак жээрден мурун «адалбы, тазабы?» деп ойлонуп, «Бисмиллах» дегиле. Жатаар алдында Аятул-Курсини окугула.",
+     "from": 0,
+     "frames": 323,
+     "timing": "audio",
+     "audio": "j19-s03_0_ac976019e45f4a71.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s03#1",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сабакты устаздын дубасы менен жыйынтыктайлы: «Субханака ла ильма лана илла ма алламтана, иннака антал-Алимул-Хаким».",
+     "from": 323,
+     "frames": 327,
+     "timing": "audio",
+     "audio": "j19-s03_1_78f9e38c71744c36.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s03#2",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Раббана такаббал минна, иннака антас-Самиъул-Алим. Ва туб алайна, иннака антат-Таввабур-Рахим».",
+     "from": 650,
+     "frames": 306,
+     "timing": "audio",
+     "audio": "j19-s03_2_6b609178c7d34190.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s03#3",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мааниси: «Раббибиз, бизден кабыл ал. Сен — Угуучу, Билүүчүсүң. Тообобузду кабыл ал, Сен — тообону кабыл алуучу, Мээримдүүсүң». Бакара сүрөсү, жүз жыйырма жетинчи жана жүз жыйырма сегизинчи аяттар.",
+     "from": 956,
+     "frames": 519,
+     "timing": "audio",
+     "audio": "j19-s03_3_5ab552a20e47f4ef.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s03#4",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Раббана атина фид-дунья хасана, ва фил-ахирати хасана, ва кина азабан-нар».",
+     "from": 1475,
+     "frames": 268,
+     "timing": "audio",
+     "audio": "j19-s03_4_349be23b9ddc8dee.mp3",
+     "ped": false,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s03#5",
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Амин!",
+     "from": 1743,
+     "frames": 56,
+     "timing": "audio",
+     "audio": "d09-s03_5_9ee9fb2be6291640.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s03#6",
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ассалому алейкум, балдар! Кийинки сабакта жолуккуча!",
+     "from": 1799,
+     "frames": 135,
+     "timing": "audio",
+     "audio": "j19-s03_6_2797230153beeec6.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s03#7",
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Ваалейкум ассалам!",
+     "from": 1934,
+     "frames": 73,
+     "timing": "audio",
+     "audio": "j19-s03_7_42203656336c39f3.mp3",
+     "ped": true,
+     "replaced_from": null
+    },
+    {
+     "key": "j19-s03#8",
+     "type": "visual",
+     "speaker": null,
+     "text": "Балдар кол булгалашат; доскада «Туура жол — бирөө ━━━→» деген жазуу калат",
+     "from": 2007,
+     "frames": 90,
+     "timing": "fixed",
+     "audio": null
+    }
+   ]
+  }
+ ]
+}

@@ -2,6 +2,12 @@
 
 Курс из 80 анимационных уроков для детей 4–12 лет.
 
+## Уроки 012 и 013 — Studio VID-006 (Issue #16)
+
+Седьмой урок устаза (запись 2:15:14) → два самостоятельных урока: **012 «Ыйман — Аллах менен байланыш: таза жүрөк жана чыныгы бакыт»** (33:04) и
+**013 «Адал тамак жана Туура жол: Аллахтын кулу болуу»** (33:26). Статус — [lessons/VID-006/STATUS.md](lessons/VID-006/STATUS.md),
+производство — [production/lesson-012-013/HANDOFF.md](production/lesson-012-013/HANDOFF.md), отчёт — [production/lesson-012-013/REPORT.md](production/lesson-012-013/REPORT.md).
+
 ## Уроки 010 и 011 — Studio VID-005 (Issue #14)
 
 Шестой урок устаза (запись 1:30:51) → два самостоятельных урока: **010 «Аллахка эч нерсе окшобойт: Аллахтын алты заты сыпаты»** (29:13) и
@@ -14,9 +20,9 @@
 **009 «Убакыт жана ийгиликтин төрт ачкычы: Аср сүрөсү»** (28:24). Статус — [lessons/VID-004/STATUS.md](lessons/VID-004/STATUS.md),
 производство — [production/lesson-008-009/HANDOFF.md](production/lesson-008-009/HANDOFF.md), отчёт — [production/lesson-008-009/REPORT.md](production/lesson-008-009/REPORT.md).
 
-## Реестр уроков курса (2026-11-28)
+## Реестр уроков курса (2026-12-08)
 
-Все PR #2, #4, #5, #6, #7, #9, #11, #12 слиты в main; ветки других чатов сохранены. Готовые файлы — в релизах GitHub.
+Все PR #2, #4, #5, #6, #7, #9, #11, #12, #15 слиты в main (012–013 — PR этой ветки); ветки других чатов сохранены. Готовые файлы — в релизах GitHub.
 
 | Урок | Тема | Studio / исходник | Длит. | Релиз | Производство |
 |---|---|---|---|---|---|
@@ -31,11 +37,13 @@
 | 009 | Убакыт жана ийгиликтин төрт ачкычы: Аср сүрөсү | VID-004 | 28:24 | [lesson-009-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-009-final) | `lessons/R09` |
 | 010 | Аллахка эч нерсе окшобойт: Аллахтын алты заты сыпаты | VID-005 (Issue #14) | 29:13 | [lesson-010-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-010-final) | `lessons/R10`, `production/lesson-010-011` |
 | 011 | Аллах угат, көрөт, билет: сегиз субути сыпат жана сооп | VID-005 | 28:55 | [lesson-011-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-011-final) | `lessons/R11` |
+| 012 | Ыйман — Аллах менен байланыш: таза жүрөк жана чыныгы бакыт | VID-006 (Issue #16) | 33:04 | [lesson-012-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-012-final) | `lessons/R12`, `production/lesson-012-013` |
+| 013 | Адал тамак жана Туура жол: Аллахтын кулу болуу | VID-006 | 33:26 | [lesson-013-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-013-final) | `lessons/R13` |
 
-Темы обложек — `shared/lesson-cover/lessons/001–011.json` (один шаблон для всех 80 уроков).
+Темы обложек — `shared/lesson-cover/lessons/001–013.json` (один шаблон для всех 80 уроков).
 **О «003»:** опубликованный урок 003 — «Таза жүрөк» из VID-002 (`lessons/R03`). Папка `lessons/003` — внутренний
 производственный проект старого часового урока VID-001, разделённого на 004–005; его озвучка переиспользуется R04/R05 по
-хешу, поэтому папка сохраняется. Следующий исходник Studio → уроки **012+**.
+хешу, поэтому папка сохраняется. Следующий исходник Studio → уроки **014+**.
 
 ## Уроки 006 и 007 — Studio VID-003 (Issue #8)
 

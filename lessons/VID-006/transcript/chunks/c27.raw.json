@@ -1,0 +1,16 @@
+{
+ "language_code": "kir",
+ "language_probability": 1.0,
+ "text": "[молитва на арабском]",
+ "words": [
+  {
+   "text": "[молитва на арабском]",
+   "start": 0.0,
+   "end": 20.8,
+   "type": "audio_event",
+   "logprob": -0.11
+  }
+ ],
+ "transcription_id": "pfQZzTWuq4dx0lWQ5JL7",
+ "audio_duration_secs": 20.841625
+}
