@@ -18,7 +18,11 @@ export type CutawayId =
   | "comet" | "iceberg" | "kidDua" | "newPhone" | "carLadder" | "emptyHouse" | "phoneCall" | "socketCharge" | "heartRoom" | "flowerDew"
   | "dastorkon" | "waterfall" | "tasbih" | "brokenVase" | "thanksGift" | "radioTune" | "shoelace" | "heartKing" | "chickenFence" | "chickenBuy"
   | "fenceReturn" | "sheepGift" | "ceilingDua" | "heartSpots" | "appleWash" | "straightPath" | "nightShop" | "dawnGarden" | "lightStep"
-  | "meccaValley" | "safaCrowd" | "pasture" | "university" | "prayerShield" | "sleepStars" | "twoTowns" | "worldEnemy";
+  | "meccaValley" | "safaCrowd" | "pasture" | "university" | "prayerShield" | "sleepStars" | "twoTowns" | "worldEnemy"
+  // lessons 014 / 015 (Studio VID-007 + VID-008)
+  | "ninetyNine" | "windowsLight" | "cleanSlate" | "rainAll" | "nineSigns" | "hourglass" | "hourglassPath" | "lampRoad" | "rainRainbow"
+  | "mareFoal" | "heartLamp" | "springWater" | "sevenEars" | "plantCycle" | "emptyHands" | "pureSpring" | "gardenTree" | "peaceValley"
+  | "azanDawn" | "safeBridge" | "mountainStorm" | "sunEyesClosed" | "beltFade" | "cosmicZoom" | "fruitBow" | "microscope" | "antStar" | "tasbih100";
 
 export const visualCutaways: Record<string, CutawayId> = {
   "ch01-s01#1": "nature",
@@ -89,13 +93,16 @@ import dataR10 from "../timeline-R10.json";
 import dataR11 from "../timeline-R11.json";
 import dataR12 from "../timeline-R12.json";
 import dataR13 from "../timeline-R13.json";
+import dataR14 from "../timeline-R14.json";
+import dataR15 from "../timeline-R15.json";
 import { visual67, scene67, line67 } from "./scenePlan67";
 import { visual89, scene89, line89 } from "./scenePlan89";
 import { visual1011, scene1011, line1011 } from "./scenePlan1011";
 import { visual1213, scene1213, line1213 } from "./scenePlan1213";
+import { visual1415, scene1415, line1415 } from "./scenePlan1415";
 type B = { key: string; type: string; text: string };
 export const starBeats = new Set(
-  [data, dataR04, dataR05, dataR06, dataR07, dataR08, dataR09, dataR10, dataR11, dataR12, dataR13].flatMap((d) => (d as unknown as { scenes: { beats: B[] }[] }).scenes).flatMap((s) => s.beats)
+  [data, dataR04, dataR05, dataR06, dataR07, dataR08, dataR09, dataR10, dataR11, dataR12, dataR13, dataR14, dataR15].flatMap((d) => (d as unknown as { scenes: { beats: B[] }[] }).scenes).flatMap((s) => s.beats)
     .filter((b) => b.type === "visual" && /жылдыз/i.test(b.text) && /жан|жаркыра|жылт/i.test(b.text)).map((b) => b.key),
 );
 
@@ -115,3 +122,7 @@ Object.assign(lineCutaways, line1011);
 Object.assign(visualCutaways, visual1213);
 Object.assign(sceneCutaways, scene1213);
 Object.assign(lineCutaways, line1213);
+// lessons 014 / 015: production/lesson-014-015/cutaways.py
+Object.assign(visualCutaways, visual1415);
+Object.assign(sceneCutaways, scene1415);
+Object.assign(lineCutaways, line1415);

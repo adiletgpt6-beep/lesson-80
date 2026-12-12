@@ -1,0 +1,100 @@
+{
+ "id": "m00",
+ "title_ky": "Ачылыш",
+ "planned_seconds": 110,
+ "source_ideas": [
+  "M32"
+ ],
+ "scenes": [
+  {
+   "id": "m00-s01",
+   "title_ky": "Кайра жолуктук!",
+   "setting": "класс, доска",
+   "camera": "жалпы план → орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "өткөн сабак: АЛЛАХ · ГАФФАР · АР-РАХМАН · АР-РАХИМ ✦",
+    "бүгүн: 7 көркөм ысым"
+   ],
+   "animation": [
+    "Устаз кол булгалап учурашат",
+    "балдар жылмайып кол булгалашат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ассалому алейкум, балдар!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Ваалейкум ассалам, устаз!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Бисмиллахир-Рахманир-Рахим». Кана, эстейличи: өткөн сабакта Аллахтын кайсы ысымдарын үйрөндүк?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Аллах, Гафур, Гаффар, Ар-Рахман жана Ар-Рахим!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азамат, Айзада! Ар-Рахман деген эмне?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Аллах бул дүйнөдө баарына мээрим кылат — ишенгенге да, ишенбегенге да!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Туура, Бектур! Бүгүн Аллахтын дагы жети көркөм ысымын үйрөнөбүз.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Экрандын алдындагы балдар, силер да даярсыңарбы? Суроо берсем, үйдөн жооп бергиле!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "visual",
+     "seconds": 3.0,
+     "description": "Доскада жети жылдыз бирден жанат"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "studio_id": "VID-007",
+  "role": "основной урок устаза (лекция)",
+  "github_issue": "https://github.com/adiletgpt6-beep/lesson-80/issues/18",
+  "r2_object_key": "live/raw/99a92a4c-5d17-4c0f-9438-60eab3a8c47c/source.mp4",
+  "studio_upload_id": "99a92a4c-5d17-4c0f-9438-60eab3a8c47c",
+  "filename": "source.mp4",
+  "size_bytes": 102284764,
+  "sha256": "84b4e81684b19ecf5d3f757e4841df0f37cfe0b9f2a560ee24384e2e8573a36d",
+  "retrieval": "python3 scripts/studio_fetch.py adiletgpt6-beep/lesson-80 VID-007 <dest>/source.mp4 --expect-size 102284764 --expect-sha256 84b4e81684b19ecf5d3f757e4841df0f37cfe0b9f2a560ee24384e2e8573a36d",
+  "verified": "2026-12-12: downloaded via Studio broker (R2 signed URL) in Claude Code; size and SHA-256 match Issue #18 and broker metadata; full decode (ffmpeg -f null) without errors",
+  "media": {
+    "duration_seconds": 3231.939048,
+    "video_codec": "H.264",
+    "width": 640,
+    "height": 360,
+    "video_fps": 29.863,
+    "audio_codec": "AAC",
+    "audio_sample_rate_hz": 44100,
+    "audio_channels": 2,
+    "mean_volume_db": -15.7,
+    "max_volume_db": 0.0
+  }
+}

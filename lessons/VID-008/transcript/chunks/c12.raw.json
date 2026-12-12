@@ -1,0 +1,1388 @@
+{
+ "language_code": "kir",
+ "language_probability": 1.0,
+ "text": "Сырат ал-мустаким. Бұл Алла Тағалаға құлшылық қылатын жол. Алған жолдардың барлығы хутувати шайтан, шайтанның жолдары. Алла разы болсын. Алла Тағала қабыл қылсын барлығымыздан. Субханака ля илмә ленә иллә мә алләмтэнә иннәкә әнтәл әлиййүль-һәким. Амин. Аллаһуммә тақаббәл миннә иннәкәәнтәс-сәмиүль-алим. Уә туб әләйнә йә мәуләна иннәкәәнтәт-таввәабур-раһим. Уәһдина иләл-һаққи уә илә тәриқиль-мустаким. Аллаһуммә йә муқаллибәль-қулүб cәбить қулүбән әлә диник. Аллаһуммә йә мусәррифәль-қулүб сәрриф қулүбән әлә диник. Раббәнә лә тузиғ қулүбәнә бәъдә из һәдәйтәнә уә һәб ләнә мин ләдункә рәһмәһ иннәкәәнтәл-уәһһаб. Раббәнә әтина фид-дунья хасанә уә фил-әхирәти хасанә уә қина әзәбән-нар. Амин, амин. Уәлхамду лиллаһи раббиль-әләмин. Ъарширухә ъалал-мәин уә зулкулү бид-дәкка йаумя дин.",
+ "words": [
+  {
+   "text": "Сырат",
+   "start": 0.0,
+   "end": 0.22,
+   "type": "word",
+   "logprob": -0.42
+  },
+  {
+   "text": " ",
+   "start": 0.22,
+   "end": 0.26,
+   "type": "spacing",
+   "logprob": -0.05
+  },
+  {
+   "text": "ал-мустаким.",
+   "start": 0.26,
+   "end": 0.84,
+   "type": "word",
+   "logprob": -0.27
+  },
+  {
+   "text": " ",
+   "start": 0.84,
+   "end": 1.38,
+   "type": "spacing",
+   "logprob": -0.03
+  },
+  {
+   "text": "Бұл",
+   "start": 1.38,
+   "end": 1.46,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 1.46,
+   "end": 1.5,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Алла",
+   "start": 1.5,
+   "end": 1.68,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 1.68,
+   "end": 1.72,
+   "type": "spacing",
+   "logprob": -0.59
+  },
+  {
+   "text": "Тағалаға",
+   "start": 1.72,
+   "end": 2.02,
+   "type": "word",
+   "logprob": -0.15
+  },
+  {
+   "text": " ",
+   "start": 2.02,
+   "end": 2.16,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "құлшылық",
+   "start": 2.18,
+   "end": 2.54,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 2.54,
+   "end": 2.56,
+   "type": "spacing",
+   "logprob": -0.17
+  },
+  {
+   "text": "қылатын",
+   "start": 2.56,
+   "end": 3.0,
+   "type": "word",
+   "logprob": -0.22
+  },
+  {
+   "text": " ",
+   "start": 3.0,
+   "end": 3.04,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "жол.",
+   "start": 3.04,
+   "end": 3.2,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 3.2,
+   "end": 3.78,
+   "type": "spacing",
+   "logprob": -0.13
+  },
+  {
+   "text": "Алған",
+   "start": 3.78,
+   "end": 4.04,
+   "type": "word",
+   "logprob": -0.06
+  },
+  {
+   "text": " ",
+   "start": 4.04,
+   "end": 4.08,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "жолдардың",
+   "start": 4.1,
+   "end": 4.5,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 4.5,
+   "end": 4.56,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "барлығы",
+   "start": 4.56,
+   "end": 5.0,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 5.0,
+   "end": 5.88,
+   "type": "spacing",
+   "logprob": -0.07
+  },
+  {
+   "text": "хутувати",
+   "start": 5.88,
+   "end": 6.38,
+   "type": "word",
+   "logprob": -0.05
+  },
+  {
+   "text": " ",
+   "start": 6.38,
+   "end": 6.48,
+   "type": "spacing",
+   "logprob": -0.25
+  },
+  {
+   "text": "шайтан,",
+   "start": 6.48,
+   "end": 6.92,
+   "type": "word",
+   "logprob": -0.37
+  },
+  {
+   "text": " ",
+   "start": 6.92,
+   "end": 7.2,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "шайтанның",
+   "start": 7.2,
+   "end": 7.62,
+   "type": "word",
+   "logprob": -0.07
+  },
+  {
+   "text": " ",
+   "start": 7.62,
+   "end": 7.68,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "жолдары.",
+   "start": 7.68,
+   "end": 8.119,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 8.119,
+   "end": 8.119,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Алла",
+   "start": 13.52,
+   "end": 13.68,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 13.68,
+   "end": 13.72,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "разы",
+   "start": 13.72,
+   "end": 13.9,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 13.9,
+   "end": 13.92,
+   "type": "spacing",
+   "logprob": -0.03
+  },
+  {
+   "text": "болсын.",
+   "start": 13.92,
+   "end": 14.22,
+   "type": "word",
+   "logprob": -0.02
+  },
+  {
+   "text": " ",
+   "start": 14.22,
+   "end": 14.68,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Алла",
+   "start": 14.68,
+   "end": 14.84,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 14.84,
+   "end": 14.88,
+   "type": "spacing",
+   "logprob": -0.04
+  },
+  {
+   "text": "Тағала",
+   "start": 14.88,
+   "end": 15.1,
+   "type": "word",
+   "logprob": -0.08
+  },
+  {
+   "text": " ",
+   "start": 15.1,
+   "end": 15.14,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "қабыл",
+   "start": 15.14,
+   "end": 15.38,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 15.38,
+   "end": 15.42,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "қылсын",
+   "start": 15.42,
+   "end": 15.66,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 15.66,
+   "end": 15.72,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "барлығымыздан.",
+   "start": 15.72,
+   "end": 16.18,
+   "type": "word",
+   "logprob": -0.31
+  },
+  {
+   "text": " ",
+   "start": 16.18,
+   "end": 16.26,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Субханака",
+   "start": 16.26,
+   "end": 16.8,
+   "type": "word",
+   "logprob": -0.1
+  },
+  {
+   "text": " ",
+   "start": 16.8,
+   "end": 16.84,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "ля",
+   "start": 16.84,
+   "end": 17.04,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 17.04,
+   "end": 17.16,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "илмә",
+   "start": 17.16,
+   "end": 17.4,
+   "type": "word",
+   "logprob": -0.08
+  },
+  {
+   "text": " ",
+   "start": 17.4,
+   "end": 17.44,
+   "type": "spacing",
+   "logprob": -0.56
+  },
+  {
+   "text": "ленә",
+   "start": 17.44,
+   "end": 17.78,
+   "type": "word",
+   "logprob": -0.57
+  },
+  {
+   "text": " ",
+   "start": 17.78,
+   "end": 17.84,
+   "type": "spacing",
+   "logprob": -0.91
+  },
+  {
+   "text": "иллә",
+   "start": 17.86,
+   "end": 18.12,
+   "type": "word",
+   "logprob": -0.55
+  },
+  {
+   "text": " ",
+   "start": 18.12,
+   "end": 18.18,
+   "type": "spacing",
+   "logprob": -0.05
+  },
+  {
+   "text": "мә",
+   "start": 18.18,
+   "end": 18.28,
+   "type": "word",
+   "logprob": -0.05
+  },
+  {
+   "text": " ",
+   "start": 18.28,
+   "end": 18.36,
+   "type": "spacing",
+   "logprob": -0.02
+  },
+  {
+   "text": "алләмтэнә",
+   "start": 18.36,
+   "end": 19.02,
+   "type": "word",
+   "logprob": -0.17
+  },
+  {
+   "text": " ",
+   "start": 19.02,
+   "end": 19.12,
+   "type": "spacing",
+   "logprob": -0.55
+  },
+  {
+   "text": "иннәкә",
+   "start": 19.12,
+   "end": 19.44,
+   "type": "word",
+   "logprob": -0.26
+  },
+  {
+   "text": " ",
+   "start": 19.44,
+   "end": 19.46,
+   "type": "spacing",
+   "logprob": -0.04
+  },
+  {
+   "text": "әнтәл",
+   "start": 19.46,
+   "end": 19.7,
+   "type": "word",
+   "logprob": -0.23
+  },
+  {
+   "text": " ",
+   "start": 19.7,
+   "end": 19.78,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "әлиййүль-һәким.",
+   "start": 19.78,
+   "end": 20.44,
+   "type": "word",
+   "logprob": -0.35
+  },
+  {
+   "text": " ",
+   "start": 20.44,
+   "end": 20.5,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "Амин.",
+   "start": 21.84,
+   "end": 22.04,
+   "type": "word",
+   "logprob": -0.14
+  },
+  {
+   "text": " ",
+   "start": 22.04,
+   "end": 22.1,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "Аллаһуммә",
+   "start": 22.1,
+   "end": 22.4,
+   "type": "word",
+   "logprob": -0.04
+  },
+  {
+   "text": " ",
+   "start": 22.4,
+   "end": 22.44,
+   "type": "spacing",
+   "logprob": -0.07
+  },
+  {
+   "text": "тақаббәл",
+   "start": 22.44,
+   "end": 22.82,
+   "type": "word",
+   "logprob": -0.24
+  },
+  {
+   "text": " ",
+   "start": 22.82,
+   "end": 22.88,
+   "type": "spacing",
+   "logprob": -0.13
+  },
+  {
+   "text": "миннә",
+   "start": 22.88,
+   "end": 23.16,
+   "type": "word",
+   "logprob": -0.19
+  },
+  {
+   "text": " ",
+   "start": 23.16,
+   "end": 23.2,
+   "type": "spacing",
+   "logprob": -0.28
+  },
+  {
+   "text": "иннәкәәнтәс-сәмиүль-алим.",
+   "start": 23.2,
+   "end": 24.52,
+   "type": "word",
+   "logprob": -0.2
+  },
+  {
+   "text": " ",
+   "start": 24.52,
+   "end": 24.68,
+   "type": "spacing",
+   "logprob": -0.76
+  },
+  {
+   "text": "Уә",
+   "start": 24.68,
+   "end": 24.78,
+   "type": "word",
+   "logprob": -0.56
+  },
+  {
+   "text": " ",
+   "start": 24.78,
+   "end": 24.82,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "туб",
+   "start": 24.84,
+   "end": 24.96,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 24.96,
+   "end": 25.02,
+   "type": "spacing",
+   "logprob": -0.02
+  },
+  {
+   "text": "әләйнә",
+   "start": 25.04,
+   "end": 25.42,
+   "type": "word",
+   "logprob": -0.25
+  },
+  {
+   "text": " ",
+   "start": 25.42,
+   "end": 25.44,
+   "type": "spacing",
+   "logprob": -0.22
+  },
+  {
+   "text": "йә",
+   "start": 25.44,
+   "end": 25.58,
+   "type": "word",
+   "logprob": -0.27
+  },
+  {
+   "text": " ",
+   "start": 25.58,
+   "end": 25.64,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "мәуләна",
+   "start": 25.66,
+   "end": 26.12,
+   "type": "word",
+   "logprob": -0.18
+  },
+  {
+   "text": " ",
+   "start": 26.12,
+   "end": 26.18,
+   "type": "spacing",
+   "logprob": -0.05
+  },
+  {
+   "text": "иннәкәәнтәт-таввәабур-раһим.",
+   "start": 26.18,
+   "end": 27.88,
+   "type": "word",
+   "logprob": -0.28
+  },
+  {
+   "text": " ",
+   "start": 27.88,
+   "end": 27.94,
+   "type": "spacing",
+   "logprob": -0.44
+  },
+  {
+   "text": "Уәһдина",
+   "start": 27.94,
+   "end": 28.48,
+   "type": "word",
+   "logprob": -0.12
+  },
+  {
+   "text": " ",
+   "start": 28.48,
+   "end": 28.82,
+   "type": "spacing",
+   "logprob": -0.02
+  },
+  {
+   "text": "иләл-һаққи",
+   "start": 28.82,
+   "end": 29.7,
+   "type": "word",
+   "logprob": -0.14
+  },
+  {
+   "text": " ",
+   "start": 29.7,
+   "end": 29.78,
+   "type": "spacing",
+   "logprob": -0.05
+  },
+  {
+   "text": "уә",
+   "start": 29.78,
+   "end": 29.88,
+   "type": "word",
+   "logprob": -0.22
+  },
+  {
+   "text": " ",
+   "start": 29.88,
+   "end": 29.94,
+   "type": "spacing",
+   "logprob": -0.1
+  },
+  {
+   "text": "илә",
+   "start": 29.96,
+   "end": 30.14,
+   "type": "word",
+   "logprob": -0.12
+  },
+  {
+   "text": " ",
+   "start": 30.14,
+   "end": 30.18,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "тәриқиль-мустаким.",
+   "start": 30.2,
+   "end": 31.22,
+   "type": "word",
+   "logprob": -0.14
+  },
+  {
+   "text": " ",
+   "start": 31.22,
+   "end": 31.92,
+   "type": "spacing",
+   "logprob": -0.21
+  },
+  {
+   "text": "Аллаһуммә",
+   "start": 31.92,
+   "end": 32.299,
+   "type": "word",
+   "logprob": -0.15
+  },
+  {
+   "text": " ",
+   "start": 32.299,
+   "end": 32.34,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "йә",
+   "start": 32.34,
+   "end": 32.439,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 32.439,
+   "end": 32.479,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "муқаллибәль-қулүб",
+   "start": 32.479,
+   "end": 33.32,
+   "type": "word",
+   "logprob": -0.14
+  },
+  {
+   "text": " ",
+   "start": 33.32,
+   "end": 33.38,
+   "type": "spacing",
+   "logprob": -0.82
+  },
+  {
+   "text": "cәбить",
+   "start": 33.38,
+   "end": 33.66,
+   "type": "word",
+   "logprob": -0.43
+  },
+  {
+   "text": " ",
+   "start": 33.66,
+   "end": 33.72,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "қулүбән",
+   "start": 33.72,
+   "end": 33.94,
+   "type": "word",
+   "logprob": -0.82
+  },
+  {
+   "text": " ",
+   "start": 33.94,
+   "end": 34.0,
+   "type": "spacing",
+   "logprob": -0.33
+  },
+  {
+   "text": "әлә",
+   "start": 34.0,
+   "end": 34.18,
+   "type": "word",
+   "logprob": -0.18
+  },
+  {
+   "text": " ",
+   "start": 34.18,
+   "end": 34.24,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "диник.",
+   "start": 34.24,
+   "end": 34.56,
+   "type": "word",
+   "logprob": -0.08
+  },
+  {
+   "text": " ",
+   "start": 34.56,
+   "end": 34.64,
+   "type": "spacing",
+   "logprob": -0.12
+  },
+  {
+   "text": "Аллаһуммә",
+   "start": 34.64,
+   "end": 34.96,
+   "type": "word",
+   "logprob": -0.07
+  },
+  {
+   "text": " ",
+   "start": 34.96,
+   "end": 35.02,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "йә",
+   "start": 35.02,
+   "end": 35.12,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 35.12,
+   "end": 35.16,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "мусәррифәль-қулүб",
+   "start": 35.16,
+   "end": 36.04,
+   "type": "word",
+   "logprob": -0.13
+  },
+  {
+   "text": " ",
+   "start": 36.04,
+   "end": 36.1,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "сәрриф",
+   "start": 36.1,
+   "end": 36.36,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 36.36,
+   "end": 36.38,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "қулүбән",
+   "start": 36.38,
+   "end": 36.56,
+   "type": "word",
+   "logprob": -0.15
+  },
+  {
+   "text": " ",
+   "start": 36.56,
+   "end": 36.6,
+   "type": "spacing",
+   "logprob": -0.13
+  },
+  {
+   "text": "әлә",
+   "start": 36.6,
+   "end": 36.78,
+   "type": "word",
+   "logprob": -0.15
+  },
+  {
+   "text": " ",
+   "start": 36.78,
+   "end": 36.84,
+   "type": "spacing",
+   "logprob": -0.23
+  },
+  {
+   "text": "диник.",
+   "start": 36.84,
+   "end": 37.24,
+   "type": "word",
+   "logprob": -0.09
+  },
+  {
+   "text": " ",
+   "start": 37.24,
+   "end": 37.38,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Раббәнә",
+   "start": 38.18,
+   "end": 38.6,
+   "type": "word",
+   "logprob": -0.04
+  },
+  {
+   "text": " ",
+   "start": 38.6,
+   "end": 38.74,
+   "type": "spacing",
+   "logprob": -0.67
+  },
+  {
+   "text": "лә",
+   "start": 38.74,
+   "end": 38.9,
+   "type": "word",
+   "logprob": -0.03
+  },
+  {
+   "text": " ",
+   "start": 38.9,
+   "end": 38.96,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "тузиғ",
+   "start": 38.98,
+   "end": 39.38,
+   "type": "word",
+   "logprob": -0.26
+  },
+  {
+   "text": " ",
+   "start": 39.38,
+   "end": 39.44,
+   "type": "spacing",
+   "logprob": -0.48
+  },
+  {
+   "text": "қулүбәнә",
+   "start": 39.44,
+   "end": 40.0,
+   "type": "word",
+   "logprob": -0.24
+  },
+  {
+   "text": " ",
+   "start": 40.0,
+   "end": 40.08,
+   "type": "spacing",
+   "logprob": -0.27
+  },
+  {
+   "text": "бәъдә",
+   "start": 40.08,
+   "end": 40.42,
+   "type": "word",
+   "logprob": -0.07
+  },
+  {
+   "text": " ",
+   "start": 40.42,
+   "end": 40.44,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "из",
+   "start": 40.44,
+   "end": 40.56,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 40.56,
+   "end": 40.6,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "һәдәйтәнә",
+   "start": 40.6,
+   "end": 41.18,
+   "type": "word",
+   "logprob": -0.11
+  },
+  {
+   "text": " ",
+   "start": 41.18,
+   "end": 41.22,
+   "type": "spacing",
+   "logprob": -0.63
+  },
+  {
+   "text": "уә",
+   "start": 41.22,
+   "end": 41.34,
+   "type": "word",
+   "logprob": -0.66
+  },
+  {
+   "text": " ",
+   "start": 41.34,
+   "end": 41.34,
+   "type": "spacing",
+   "logprob": -0.71
+  },
+  {
+   "text": "һәб",
+   "start": 41.34,
+   "end": 41.52,
+   "type": "word",
+   "logprob": -0.52
+  },
+  {
+   "text": " ",
+   "start": 41.52,
+   "end": 41.56,
+   "type": "spacing",
+   "logprob": -0.69
+  },
+  {
+   "text": "ләнә",
+   "start": 41.56,
+   "end": 41.84,
+   "type": "word",
+   "logprob": -0.04
+  },
+  {
+   "text": " ",
+   "start": 41.84,
+   "end": 41.9,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "мин",
+   "start": 41.9,
+   "end": 42.04,
+   "type": "word",
+   "logprob": 0.0
+  },
+  {
+   "text": " ",
+   "start": 42.04,
+   "end": 42.06,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "ләдункә",
+   "start": 42.06,
+   "end": 42.66,
+   "type": "word",
+   "logprob": -0.13
+  },
+  {
+   "text": " ",
+   "start": 42.66,
+   "end": 42.7,
+   "type": "spacing",
+   "logprob": -1.01
+  },
+  {
+   "text": "рәһмәһ",
+   "start": 42.7,
+   "end": 43.12,
+   "type": "word",
+   "logprob": -0.62
+  },
+  {
+   "text": " ",
+   "start": 43.12,
+   "end": 43.64,
+   "type": "spacing",
+   "logprob": -0.06
+  },
+  {
+   "text": "иннәкәәнтәл-уәһһаб.",
+   "start": 43.64,
+   "end": 45.32,
+   "type": "word",
+   "logprob": -0.29
+  },
+  {
+   "text": " ",
+   "start": 45.32,
+   "end": 45.84,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "Раббәнә",
+   "start": 45.84,
+   "end": 46.3,
+   "type": "word",
+   "logprob": -0.14
+  },
+  {
+   "text": " ",
+   "start": 46.3,
+   "end": 46.48,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "әтина",
+   "start": 46.48,
+   "end": 46.88,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 46.88,
+   "end": 46.92,
+   "type": "spacing",
+   "logprob": -0.02
+  },
+  {
+   "text": "фид-дунья",
+   "start": 46.94,
+   "end": 47.42,
+   "type": "word",
+   "logprob": -0.02
+  },
+  {
+   "text": " ",
+   "start": 47.42,
+   "end": 47.48,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "хасанә",
+   "start": 47.48,
+   "end": 47.92,
+   "type": "word",
+   "logprob": -0.09
+  },
+  {
+   "text": " ",
+   "start": 47.92,
+   "end": 48.48,
+   "type": "spacing",
+   "logprob": -0.27
+  },
+  {
+   "text": "уә",
+   "start": 48.48,
+   "end": 48.6,
+   "type": "word",
+   "logprob": -0.32
+  },
+  {
+   "text": " ",
+   "start": 48.6,
+   "end": 48.64,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "фил-әхирәти",
+   "start": 48.64,
+   "end": 49.48,
+   "type": "word",
+   "logprob": -0.36
+  },
+  {
+   "text": " ",
+   "start": 49.48,
+   "end": 49.54,
+   "type": "spacing",
+   "logprob": -0.85
+  },
+  {
+   "text": "хасанә",
+   "start": 49.54,
+   "end": 49.92,
+   "type": "word",
+   "logprob": -0.3
+  },
+  {
+   "text": " ",
+   "start": 49.92,
+   "end": 49.96,
+   "type": "spacing",
+   "logprob": -0.12
+  },
+  {
+   "text": "уә",
+   "start": 49.96,
+   "end": 50.1,
+   "type": "word",
+   "logprob": -0.06
+  },
+  {
+   "text": " ",
+   "start": 50.1,
+   "end": 50.12,
+   "type": "spacing",
+   "logprob": -0.35
+  },
+  {
+   "text": "қина",
+   "start": 50.36,
+   "end": 50.58,
+   "type": "word",
+   "logprob": -0.1
+  },
+  {
+   "text": " ",
+   "start": 50.58,
+   "end": 50.62,
+   "type": "spacing",
+   "logprob": -0.21
+  },
+  {
+   "text": "әзәбән-нар.",
+   "start": 50.66,
+   "end": 51.38,
+   "type": "word",
+   "logprob": -0.09
+  },
+  {
+   "text": " ",
+   "start": 51.38,
+   "end": 51.52,
+   "type": "spacing",
+   "logprob": -1.3
+  },
+  {
+   "text": "Амин,",
+   "start": 51.52,
+   "end": 51.82,
+   "type": "word",
+   "logprob": -0.35
+  },
+  {
+   "text": " ",
+   "start": 51.82,
+   "end": 51.94,
+   "type": "spacing",
+   "logprob": -0.67
+  },
+  {
+   "text": "амин.",
+   "start": 51.94,
+   "end": 52.18,
+   "type": "word",
+   "logprob": -0.17
+  },
+  {
+   "text": " ",
+   "start": 52.18,
+   "end": 52.22,
+   "type": "spacing",
+   "logprob": -0.17
+  },
+  {
+   "text": "Уәлхамду",
+   "start": 52.22,
+   "end": 52.62,
+   "type": "word",
+   "logprob": -0.13
+  },
+  {
+   "text": " ",
+   "start": 52.62,
+   "end": 52.66,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "лиллаһи",
+   "start": 52.66,
+   "end": 53.14,
+   "type": "word",
+   "logprob": -0.01
+  },
+  {
+   "text": " ",
+   "start": 53.14,
+   "end": 53.18,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "раббиль-әләмин.",
+   "start": 53.18,
+   "end": 53.66,
+   "type": "word",
+   "logprob": -0.23
+  },
+  {
+   "text": " ",
+   "start": 53.66,
+   "end": 53.66,
+   "type": "spacing",
+   "logprob": -0.01
+  },
+  {
+   "text": "Ъарширухә",
+   "start": 53.66,
+   "end": 53.66,
+   "type": "word",
+   "logprob": -0.13
+  },
+  {
+   "text": " ",
+   "start": 53.66,
+   "end": 53.66,
+   "type": "spacing",
+   "logprob": -0.33
+  },
+  {
+   "text": "ъалал-мәин",
+   "start": 53.66,
+   "end": 53.94,
+   "type": "word",
+   "logprob": -1.19
+  },
+  {
+   "text": " ",
+   "start": 53.94,
+   "end": 53.94,
+   "type": "spacing",
+   "logprob": -2.3
+  },
+  {
+   "text": "уә",
+   "start": 53.94,
+   "end": 53.94,
+   "type": "word",
+   "logprob": -2.21
+  },
+  {
+   "text": " ",
+   "start": 53.94,
+   "end": 54.0,
+   "type": "spacing",
+   "logprob": -0.35
+  },
+  {
+   "text": "зулкулү",
+   "start": 54.0,
+   "end": 54.26,
+   "type": "word",
+   "logprob": -1.13
+  },
+  {
+   "text": " ",
+   "start": 54.26,
+   "end": 54.26,
+   "type": "spacing",
+   "logprob": -0.57
+  },
+  {
+   "text": "бид-дәкка",
+   "start": 54.26,
+   "end": 54.62,
+   "type": "word",
+   "logprob": -0.55
+  },
+  {
+   "text": " ",
+   "start": 54.62,
+   "end": 54.68,
+   "type": "spacing",
+   "logprob": 0.0
+  },
+  {
+   "text": "йаумя",
+   "start": 54.68,
+   "end": 57.78,
+   "type": "word",
+   "logprob": -0.92
+  },
+  {
+   "text": " ",
+   "start": 57.78,
+   "end": 57.78,
+   "type": "spacing",
+   "logprob": -0.64
+  },
+  {
+   "text": "дин.",
+   "start": 57.78,
+   "end": 57.82,
+   "type": "word",
+   "logprob": -0.81
+  }
+ ],
+ "transcription_id": "iIRh4b4NAVDjTF5QZozu",
+ "audio_duration_secs": 58.6165
+}

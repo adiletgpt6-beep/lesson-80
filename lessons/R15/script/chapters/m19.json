@@ -1,0 +1,324 @@
+{
+ "id": "m19",
+ "title_ky": "Корутунду жана дуба",
+ "planned_seconds": 200,
+ "source_ideas": [
+  "Q23",
+  "Q33",
+  "M83"
+ ],
+ "scenes": [
+  {
+   "id": "m19-s01",
+   "title_ky": "«Уктук жана баш ийдик»",
+   "setting": "класс, доска",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "«Самиъна ва атаъна, гуфранака раббана ва илайкал-масыйр» (Бакара, 285)",
+    "= уктук, баш ийдик",
+    "Раббибиз, кечир",
+    "кайтуу — Сага"
+   ],
+   "animation": [
+    "Устаз аятты доскага жазат",
+    "балдар кошо окушат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллахка мойун сунуунун эң жакшы сөзү Куранда келет: «Самиъна ва атаъна, гуфранака раббана ва илайкал-масыйр».",
+     "source": [
+      "Q23 00:39:35–00:40:28"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мааниси: «Уктук, баш ийдик. Раббибиз, кечиримиңди сурайбыз. Кайтуу — Сага».",
+     "source": [
+      "Q23 00:39:35–00:40:28"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Пайгамбарлар, ыймандуулар Аллахка ушинтип мойун сунган. Жер бетиндеги эң акылдуу адамдар — пайгамбарлар болгон. Алардын баары жалгыз Аллахка чакырган.",
+     "source": [
+      "Q23 00:39:35–00:40:28"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Самиъна ва атаъна!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    }
+   ]
+  },
+  {
+   "id": "m19-s02",
+   "title_ky": "Эмнени үйрөндүк?",
+   "setting": "класс, доска",
+   "camera": "жалпы план → доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "МАЛИК 👑 Падыша · КУДДУС 💧 Кемчиликсиз · САЛАМ 🕊 Тынчтык · МУМИН 🌉 Ишеним",
+    "АЗИЗ ⛰ Жеңилбес · МУТАКАББИР ✦ Улуу · ХАЛИК 🔬 Жаратуучу"
+   ],
+   "animation": [
+    "Доскада жети ысым жана алардын белгилери бирден пайда болот"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кана, балдар, бүгүн үйрөнгөн жети ысымды эстейли. Аль-Малик — ?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Чыныгы Падыша!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аль-Куддус — ?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Бардык кемчиликтен таза!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ас-Салам — ?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Тынчтыктын Ээси!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аль-Мумин — ?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Ага толук ишенсе болот!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аль-Азиз — ?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Эч качан жеңилбейт!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аль-Мутакаббир — ?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Улуулуктун Ээси! Бирок биз кичипейил болобуз!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аль-Халик — ?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Бардык нерсени Жаратуучу!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мына, азаматсыңар! Эсиңерде болсун: ысымдарды жөн эле жаттабайбыз — алар менен жашайбыз.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "pause",
+     "seconds": 2.0,
+     "reason": "балдар ойлонот"
+    }
+   ]
+  },
+  {
+   "id": "m19-s03",
+   "title_ky": "Кийинки сабакка чейин",
+   "setting": "класс, доска",
+   "camera": "устаз ири план → жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "тапшырма: ✓ азан укканда — «Аллах мени чакырат»",
+    "✓ кошунага жакшылык",
+    "✓ коркконуңда «Хасбуналлах»",
+    "дуба: «Йа Мукаллибал-кулуб…»"
+   ],
+   "animation": [
+    "Устаз жылмайып балдарга кол булгалайт",
+    "балдар китептерин жыйнашат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Үй тапшырмасы: азан укканда «Аллах мени ийгиликке чакырып жатат» деп ойлонгула. Бир кошунага жакшылык кылгыла.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ысымдарды кийинки сабакта да улантабыз, иншаллах. Аллах баарыңардан ыраазы болсун.",
+     "source": [
+      "M83 00:53:05–00:53:48"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сабакты устаздын дубасы менен бүтүрөлү: «Аллахумма йа Мукаллибал-кулуб, саббит кулубана ала диник».",
+     "source": [
+      "Q33 01:00:06–01:00:50"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мааниси: «Оо, жүрөктөрдү бурган Аллах! Жүрөгүбүздү Өз диниңде бекем кыл». Бул дубаны имам Тирмизи жеткирген.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Раббана атина фид-дунья хасана, ва фил-ахирати хасана, ва кина азабан-нар».",
+     "source": [
+      "Q33 01:00:06–01:00:50"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Раббибиз, бизге бул дүйнөдө да жакшылык бер, акыретте да жакшылык бер, бизди оттун азабынан сакта». Бакара сүрөсү, эки жүз биринчи аят.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Амин!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ассалому алейкум, балдар! Кийинки сабакта жолуккуча!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Ваалейкум ассалам!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "visual",
+     "seconds": 3.0,
+     "description": "Балдар кол булгалашат; доскада жети жылдыз жана «Аллахтын көркөм ысымдары ✦» деген жазуу калат"
+    }
+   ]
+  }
+ ]
+}

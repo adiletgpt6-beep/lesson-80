@@ -1,0 +1,136 @@
+{
+ "id": "k00",
+ "title_ky": "Ачылыш",
+ "planned_seconds": 110,
+ "source_ideas": [
+  "M01"
+ ],
+ "scenes": [
+  {
+   "id": "k00-s01",
+   "title_ky": "Салам, достор!",
+   "setting": "класс, доска",
+   "camera": "жалпы план → орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "бүгүн: АЛЛАХТЫН КӨРКӨМ ЫСЫМДАРЫ",
+    "99 ✦"
+   ],
+   "animation": [
+    "Устаз кол булгалап учурашат",
+    "балдар жылмайып кол булгалашат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ассалому алейкум, балдар!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Ваалейкум ассалам, устаз!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сабакты «Бисмиллахир-Рахманир-Рахим» деп баштайлы. Ушул сөздүн өзүндө эле бүгүнкү сабактын эки ысымы бар. Байкадыңарбы?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Рахман жана Рахим!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азамат, Айзада! Ошол ысымдар жөнүндө бүгүн көп сүйлөшөбүз.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кана, эстейличи: өткөн сабактарда эмнени үйрөндүк?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Аллахтын сыпаттарын! Аллах угат, көрөт, билет. Аллахка эч нерсе окшобойт.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Туура, Бектур. Өткөн сабакта Аллахтын сыпаттарын өткөнбүз. Бүгүн болсо Аллахтын көркөм ысымдарына өтөбүз.",
+     "source": [
+      "M01 00:00:03–00:00:19"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллахтын токсон тогуз көркөм ысымы бар.",
+     "source": [
+      "M01 00:00:03–00:00:19"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Токсон тогуз?! Ушунча көппү?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ооба, Бектур. Бирок коркпогула: биз аларды бир күндө жаттабайбыз. Бүгүн бир нечесин жакшылап түшүнөбүз.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Экрандын алдындагы балдар, силер да биз менен кошо ойлонгула. Суроо берсем, үйдөн жооп бергиле, макулбу?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "visual",
+     "seconds": 3.0,
+     "description": "Доскада «99» деген сан жазылат, айланасында кичинекей жылдызчалар жанат"
+    }
+   ]
+  }
+ ]
+}
