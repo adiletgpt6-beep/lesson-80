@@ -1,0 +1,57 @@
+<!doctype html><html lang="ky"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{{N}}-сабак · көрүү</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@500;700&family=Noto+Sans:wght@400;600&display=swap">
+<style>
+:root { --bg:#f3efe4; --panel:#fff; --ink:#17231d; --muted:#56645c; --green:#1f4d3b; --gold:#c9921c; --line:#ddd6c4; --chip:#eaf1ec;
+  --display:"Rubik","Noto Sans",system-ui,sans-serif; --body:"Noto Sans",system-ui,sans-serif; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#0f1c16; --panel:#16271f; --ink:#edf2ee; --muted:#a8b8ae; --green:#7cc5a0; --gold:#e8b443; --line:#2a3e33; --chip:#1d3328; color-scheme:dark } }
+:root[data-theme="dark"] { --bg:#0f1c16; --panel:#16271f; --ink:#edf2ee; --muted:#a8b8ae; --green:#7cc5a0; --gold:#e8b443; --line:#2a3e33; --chip:#1d3328; color-scheme:dark }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--body); font-size:15px; line-height:1.55; }
+.wrap { max-width:1080px; margin:0 auto; padding:20px 16px 40px; display:grid; gap:18px; }
+.ord { font-family:var(--display); font-weight:700; letter-spacing:.08em; font-size:13px; color:var(--gold); text-transform:uppercase; }
+h1 { font-family:var(--display); font-weight:700; font-size:clamp(24px,4vw,36px); line-height:1.15; margin:4px 0 0; text-wrap:balance; color:var(--green); }
+.player { background:#000; border-radius:14px; overflow:hidden; aspect-ratio:16/9; }
+video { width:100%; height:100%; display:block; background:#000; }
+.bar { display:flex; flex-wrap:wrap; gap:10px; color:var(--muted); font-size:14px; font-variant-numeric:tabular-nums; }
+.bar strong { color:var(--ink); }
+.grid { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.2fr); gap:18px; }
+@media (max-width:760px) { .grid { grid-template-columns:minmax(0,1fr); } }
+section { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:16px; min-width:0; }
+h2 { font-family:var(--display); font-size:16px; margin:0 0 10px; }
+ol { list-style:none; margin:0; padding:0; display:grid; gap:4px; }
+ol button { width:100%; text-align:left; background:none; border:0; border-radius:8px; padding:7px 8px; color:var(--ink); font:inherit; cursor:pointer; display:grid; grid-template-columns:52px minmax(0,1fr); gap:8px; }
+ol button:hover, ol button.on { background:var(--chip); }
+ol button:focus-visible, .btn:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }
+ol time { color:var(--muted); font-variant-numeric:tabular-nums; }
+.copy { display:grid; gap:8px; }
+.copy pre { white-space:pre-wrap; word-break:break-word; margin:0; background:var(--chip); border-radius:8px; padding:10px; font:13px/1.5 var(--body); max-height:240px; overflow:auto; }
+.row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between; }
+.btn { font:600 13px var(--body); border:1px solid var(--green); color:var(--green); background:transparent; border-radius:999px; padding:6px 14px; cursor:pointer; text-decoration:none; display:inline-block; }
+.btn.solid { background:var(--green); color:var(--panel); }
+.dl { display:flex; flex-wrap:wrap; gap:8px; }
+.note { color:var(--muted); font-size:13px; }
+</style></head><body><div class="wrap">
+<header><div class="ord">80 сабактын {{N}}-сабагы</div><h1>{{TOPIC}}</h1></header>
+<div class="player"><video id="v" controls playsinline preload="auto" poster=""></video></div>
+<div class="bar"><span>Убакыт: <strong id="now">00:00</strong> / {{DUR}}</span><span id="chap"></span></div>
+<div class="grid"><section><h2>Бөлүмдөр</h2><ol id="ch"></ol></section>
+<section class="copy"><h2>YouTube үчүн</h2>
+<div class="row"><strong>Аталышы</strong><button class="btn" data-copy="t">Көчүрүү</button></div><pre id="t">{{TITLE}}</pre>
+<div class="row"><strong>Сүрөттөмө (бөлүмдөр менен)</strong><button class="btn" data-copy="d">Көчүрүү</button></div><pre id="d">{{DESC}}</pre>
+<div class="dl"><a target="_blank" rel="noopener" class="btn solid" href="{{REL}}/lesson-{{NNN}}-final.mp4">MP4 жүктөө (1080p)</a>
+<a target="_blank" rel="noopener" class="btn" href="{{REL}}/lesson-{{NNN}}-thumbnail.jpg">Мукаба 1280×720</a>
+<a target="_blank" rel="noopener" class="btn" href="{{REL}}/lesson-{{NNN}}.ky.srt">Субтитр SRT</a></div>
+<p class="note">Бул баракта 960×540 көчүрмөсү ойнойт; YouTube үчүн 1080p MP4 файлын жүктөп алыңыз.</p></section></div></div>
+<script>const DATA={{DATA}};
+const v=document.getElementById("v"),nowEl=document.getElementById("now"),chapEl=document.getElementById("chap"),list=document.getElementById("ch");
+let idx=0,pendingSeek=null,wantPlay=false;
+const fmt=s=>String(Math.floor(s/60)).padStart(2,"0")+":"+String(Math.floor(s%60)).padStart(2,"0");
+function load(i,o,p){idx=i;pendingSeek=o||0;wantPlay=p;v.src=DATA.parts[i].file;v.load();}
+v.addEventListener("loadedmetadata",()=>{if(pendingSeek){try{v.currentTime=pendingSeek;}catch(e){}}pendingSeek=null;if(wantPlay)v.play().catch(()=>{});});
+v.addEventListener("ended",()=>{if(idx+1<DATA.parts.length)load(idx+1,0,true);});
+v.addEventListener("timeupdate",()=>{const t=DATA.parts[idx].start+v.currentTime;nowEl.textContent=fmt(t);let c=0;DATA.chapters.forEach((x,k)=>{if(t>=x.t)c=k;});chapEl.textContent=DATA.chapters[c].title;list.querySelectorAll("button").forEach((b,k)=>b.classList.toggle("on",k===c));});
+function seekAbs(t){let i=DATA.parts.findIndex(p=>t<p.start+p.dur);if(i<0)i=DATA.parts.length-1;const off=t-DATA.parts[i].start;if(i===idx&&v.readyState>0){v.currentTime=off;v.play().catch(()=>{});}else load(i,off,true);}
+DATA.chapters.forEach(c=>{const li=document.createElement("li"),b=document.createElement("button");b.innerHTML="<time>"+fmt(c.t)+"</time><span></span>";b.lastChild.textContent=c.title;b.addEventListener("click",()=>seekAbs(c.t+0.05));li.appendChild(b);list.appendChild(li);});
+document.querySelectorAll("[data-copy]").forEach(b=>b.addEventListener("click",()=>{const el=document.getElementById(b.dataset.copy),txt=el.textContent;const done=()=>{b.textContent="Көчүрүлдү";setTimeout(()=>b.textContent="Көчүрүү",1600);};(navigator.clipboard?navigator.clipboard.writeText(txt):Promise.reject()).then(done).catch(()=>{const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);});}));
+load(0,0,false);
+</script></body></html>
