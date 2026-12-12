@@ -1,0 +1,134 @@
+{
+ "clips": {
+  "k00-s01#0": {
+   "file": "ch00-s01_1_43891c4c4ba288b1.mp3",
+   "hash": "43891c4c4ba288b1",
+   "seconds": 1.489,
+   "speaker": "ustaz",
+   "credits": 0,
+   "chars": 25,
+   "ped": true,
+   "replaced_from": null,
+   "text": "Ассалому алейкум, балдар!",
+   "reused_from": "003:ch00-s01#1"
+  },
+  "k00-s01#1": {
+   "file": "ch00-s01_2_f367e1a255bca5da.mp3",
+   "hash": "f367e1a255bca5da",
+   "seconds": 2.351,
+   "speaker": "both_children",
+   "credits": 0,
+   "chars": 25,
+   "ped": true,
+   "replaced_from": null,
+   "text": "Ваалейкум ассалам, устаз!",
+   "reused_from": "003:ch00-s01#2"
+  },
+  "k00-s01#11": {
+   "file": "i00-s01_9_77d253b57248d94f.mp3",
+   "hash": "77d253b57248d94f",
+   "seconds": 7.079,
+   "speaker": "ustaz",
+   "credits": 0,
+   "chars": 104,
+   "ped": true,
+   "replaced_from": null,
+   "text": "Экрандын алдындагы балдар, силер да биз менен кошо ойлонгула. Суроо берсем, үйдөн жооп бергиле, макулбу?",
+   "reused_from": "R12:i00-s01#9"
+  },
+  "k01-s02#2": {
+   "file": "h03-s02_2_33a52025c198c00a.mp3",
+   "hash": "33a52025c198c00a",
+   "seconds": 4.206,
+   "speaker": "ustaz",
+   "credits": 0,
+   "chars": 51,
+   "ped": true,
+   "replaced_from": null,
+   "text": "Бул хадисти имам Бухари жана имам Муслим жеткирген.",
+   "reused_from": "R11:h03-s02#2"
+  },
+  "k03-s01#5": {
+   "file": "b12-s02_8_2a099f76681beadf.mp3",
+   "hash": "2a099f76681beadf",
+   "seconds": 1.724,
+   "speaker": "ustaz",
+   "credits": 0,
+   "chars": 20,
+   "ped": true,
+   "replaced_from": null,
+   "text": "Дал ошондой, Бектур!",
+   "reused_from": "R07:b12-s02#8"
+  },
+  "k16-s03#3": {
+   "file": "i06-s03_1_604baeca95ffc4b4.mp3",
+   "hash": "604baeca95ffc4b4",
+   "seconds": 2.769,
+   "speaker": "ustaz",
+   "credits": 0,
+   "chars": 34,
+   "ped": true,
+   "replaced_from": null,
+   "text": "Бул хадисти имам Муслим жеткирген.",
+   "reused_from": "R12:i06-s03#1"
+  },
+  "k17-s03#2": {
+   "file": "h03-s02_2_33a52025c198c00a.mp3",
+   "hash": "33a52025c198c00a",
+   "seconds": 4.206,
+   "speaker": "ustaz",
+   "credits": 0,
+   "chars": 51,
+   "ped": true,
+   "replaced_from": null,
+   "text": "Бул хадисти имам Бухари жана имам Муслим жеткирген.",
+   "reused_from": "R11:h03-s02#2"
+  },
+  "k18-s02#4": {
+   "file": "d09-s03_5_9ee9fb2be6291640.mp3",
+   "hash": "9ee9fb2be6291640",
+   "seconds": 1.071,
+   "speaker": "both_children",
+   "credits": 0,
+   "chars": 5,
+   "ped": true,
+   "replaced_from": null,
+   "text": "Амин!",
+   "reused_from": "R09:d09-s03#5"
+  },
+  "k18-s02#5": {
+   "file": "j19-s03_6_2797230153beeec6.mp3",
+   "hash": "2797230153beeec6",
+   "seconds": 3.709,
+   "speaker": "ustaz",
+   "credits": 0,
+   "chars": 52,
+   "ped": true,
+   "replaced_from": null,
+   "text": "Ассалому алейкум, балдар! Кийинки сабакта жолуккуча!",
+   "reused_from": "R13:j19-s03#6"
+  },
+  "k18-s02#6": {
+   "file": "j19-s03_7_42203656336c39f3.mp3",
+   "hash": "42203656336c39f3",
+   "seconds": 1.62,
+   "speaker": "both_children",
+   "credits": 0,
+   "chars": 18,
+   "ped": true,
+   "replaced_from": null,
+   "text": "Ваалейкум ассалам!",
+   "reused_from": "R13:j19-s03#7"
+  }
+ },
+ "settings": {
+  "model_id": "eleven_v4",
+  "language_code": "ky",
+  "output_format": "mp3_44100_128",
+  "voice_settings": {
+   "stability": 0.5,
+   "similarity_boost": 0.75,
+   "speed": 0.9
+  }
+ }
+}

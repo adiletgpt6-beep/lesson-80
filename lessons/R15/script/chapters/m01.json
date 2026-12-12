@@ -1,0 +1,87 @@
+{
+ "id": "m01",
+ "title_ky": "Аль-Малик — чыныгы Падыша",
+ "planned_seconds": 110,
+ "source_ideas": [
+  "M32"
+ ],
+ "scenes": [
+  {
+   "id": "m01-s01",
+   "title_ky": "«Малики йавмид-дин»",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "АЛЬ-МАЛИК = чыныгы ПАДЫША 👑",
+    "«Малики йавмид-дин» — Дин күнүнүн Ээси (Фатиха, 4)"
+   ],
+   "animation": [
+    "Устаз доскага таажы белгисин тартып, анын астына «Аллах» деп жазат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллахтын кийинки ысымы кайсы? Ойлонгула…",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аль-Малик. Аллах — Падыша. Чыныгы Падыша.",
+     "source": [
+      "M32 00:19:37–00:20:03"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Куранда Аллах «Малики йавмид-дин» деп айтат. Аллах — Дин күнүнүн Падышасы.",
+     "source": [
+      "M32 00:19:37–00:20:03"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бул сөздөр — Фатиха сүрөсүндө. Биз ар бир намазда окуйбуз!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Малики йавмид-дин!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азаматсыңар. Эми «Дин күнү» деген эмне экенин түшүнөлү.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "pause",
+     "seconds": 2.0,
+     "reason": "балдар ойлонот"
+    }
+   ]
+  }
+ ]
+}
