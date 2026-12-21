@@ -18,8 +18,8 @@ from pathlib import Path
 import numpy as np
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from audio_prep import SR, decode, prepare, write_wav  # noqa: E402
-from lesson_paths import LESSON_ID, TIMELINE, clip_path  # noqa: E402
+from audio_prep import SR, decode, fade, prepare, write_wav  # noqa: E402
+from lesson_paths import LESSON, LESSON_ID, TIMELINE, clip_path  # noqa: E402
 
 
 def main():
@@ -28,7 +28,12 @@ def main():
     ap.add_argument("--report")
     ap.add_argument("--timeline", help="timeline JSON (default: this LESSON's, see lesson_paths.py)")
     ap.add_argument("--clips", nargs="*", help="clip directories (default: this LESSON's)")
+    ap.add_argument("--edge-fades", help="optional JSON {line key: {fade_in_ms, fade_out_ms}} — longer raised-cosine fades for "
+                    "single clips whose noise floor rises/falls within the default 5/10 ms edges (default: "
+                    "lessons/<LESSON>/audio/edge_fades.json if present; no file = no change)")
     a = ap.parse_args()
+    ef_path = Path(a.edge_fades) if a.edge_fades else LESSON / "audio/edge_fades.json"
+    edge_fades = json.loads(ef_path.read_text(encoding="utf-8")) if ef_path.exists() else {}
     t = json.loads(Path(a.timeline or TIMELINE).read_text(encoding="utf-8"))
     find = clip_path
     if a.clips:
@@ -46,6 +51,14 @@ def main():
             if b["audio"] not in cache:
                 cache[b["audio"]] = prepare(decode(find(b["audio"])))
             y, info = cache[b["audio"]]
+            ef = edge_fades.get(b["key"])
+            if ef:
+                y, info = y.copy(), {**info, "edge_fade_ms": ef}
+                nin, nout = int(ef.get("fade_in_ms", 0) * SR / 1000), int(ef.get("fade_out_ms", 0) * SR / 1000)
+                if nin:
+                    y[:nin] *= fade(nin)
+                if nout:
+                    y[-nout:] *= fade(nout)[::-1]
             s = (sc["from"] + b["from"]) * spf
             e = s + len(y)
             if e > (sc["from"] + b["from"] + b["frames"]) * spf:
