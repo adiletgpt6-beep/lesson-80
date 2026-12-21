@@ -2,6 +2,14 @@
 
 Курс из 80 анимационных уроков для детей 4–12 лет.
 
+## Уроки 016 и 017 — Studio VID-009 (Issue #21) + VID-010 (Issue #22)
+
+Девятый урок устаза — лекция об ыймане и жүрөке (запись 1:08:09) — основа двух уроков; вопросы и ответы VID-010 (32:06)
+вплетены в них как вопросы Бектура и Айзады: **016 «Ыйман — жүрөктүн нуру: Куран жана муттакийлердин белгилери»** (29:28) и
+**017 «Жүрөктүн үч душманы: рия, кибир, хасад жана ыймандын даамы»** (31:03). Статус — [lessons/VID-009/STATUS.md](lessons/VID-009/STATUS.md),
+производство — [production/lesson-016-017/HANDOFF.md](production/lesson-016-017/HANDOFF.md), отчёт — [production/lesson-016-017/REPORT.md](production/lesson-016-017/REPORT.md).
+Порядок работы с парой «лекция + вопросы-ответы» — [production/PAIRED_SOURCES_RULES.md](production/PAIRED_SOURCES_RULES.md).
+
 ## Уроки 014 и 015 — Studio VID-007 (Issue #18) + VID-008 (Issue #19)
 
 Восьмой урок устаза — лекция «Аллахтын көркөм ысымдары» (запись 53:52) — основа двух уроков; вопросы и ответы VID-008
@@ -27,7 +35,7 @@
 **009 «Убакыт жана ийгиликтин төрт ачкычы: Аср сүрөсү»** (28:24). Статус — [lessons/VID-004/STATUS.md](lessons/VID-004/STATUS.md),
 производство — [production/lesson-008-009/HANDOFF.md](production/lesson-008-009/HANDOFF.md), отчёт — [production/lesson-008-009/REPORT.md](production/lesson-008-009/REPORT.md).
 
-## Реестр уроков курса (2026-12-12)
+## Реестр уроков курса (2026-12-21)
 
 Все PR #2, #4, #5, #6, #7, #9, #11, #12, #15, #17 слиты в main (014–015 — PR ветки `ccr-1f151662-o5xbeh`); ветки других чатов сохранены. Готовые файлы — в релизах GitHub.
 
@@ -48,6 +56,8 @@
 | 013 | Адал тамак жана Туура жол: Аллахтын кулу болуу | VID-006 | 33:26 | [lesson-013-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-013-final) | `lessons/R13` |
 | 014 | Аллахтын көркөм ысымдары: Мээримдүү Рахман жана Рахим | VID-007 (Issue #18) + VID-008 (Issue #19) | 29:19 | [lesson-014-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-014-final) | `lessons/R14`, `production/lesson-014-015` |
 | 015 | Аллахтын көркөм ысымдары: Чыныгы Падыша жана Жаратуучу | VID-007 + VID-008 | 32:46 | [lesson-015-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-015-final) | `lessons/R15` |
+| 016 | Ыйман — жүрөктүн нуру: Куран жана муттакийлердин белгилери | VID-009 (Issue #21) + VID-010 (Issue #22) | 29:28 | [lesson-016-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-016-final) | `lessons/R16`, `production/lesson-016-017` |
+| 017 | Жүрөктүн үч душманы: рия, кибир, хасад жана ыймандын даамы | VID-009 + VID-010 | 31:03 | [lesson-017-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-017-final) | `lessons/R17` |
 
 Темы обложек — `shared/lesson-cover/lessons/001–015.json` (один шаблон для всех 80 уроков).
 **О «003»:** опубликованный урок 003 — «Таза жүрөк» из VID-002 (`lessons/R03`). Папка `lessons/003` — внутренний
