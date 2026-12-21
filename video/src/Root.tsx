@@ -4,6 +4,7 @@ import { Lesson } from "./Lesson";
 import { timeline, timelines } from "./timeline";
 import { BoardSheet, BOARD_SCENES } from "./BoardSheet";
 import { CoverStill } from "./CoverStill";
+import { CutawaySheet, SHEET_IDS } from "./CutawaySheet";
 
 // `Lesson003` is the whole film; `Lesson003-chNN` renders one chapter (same frames, offset to 0) so chapters can be
 // rendered separately and concatenated with ffmpeg without re-encoding.
@@ -33,6 +34,8 @@ export const RemotionRoot: React.FC = () => (
         </React.Fragment>
       );
     })}
+    <Composition id="QA-CutawaySheet1617" component={CutawaySheet} durationInFrames={SHEET_IDS.length * 3} fps={30}
+      width={1920} height={1080} defaultProps={{}} />
     <Composition id="QA-BoardSheet" component={BoardSheet} durationInFrames={BOARD_SCENES.length} fps={timeline.fps}
       width={timeline.width} height={timeline.height} defaultProps={{}} />
   </>

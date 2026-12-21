@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Back-check every voiced clip of lessons 014 / 015 with ElevenLabs Scribe v2 (language `kir`).
+"""Back-check every voiced clip of lessons 016 / 017 with ElevenLabs Scribe v2 (language `kir`).
 
 Scribe is available on 2026-11-28 (OpenAI transcription: credit_balance_exhausted; PyTorch wheels for local Meta MMS
 are not reachable from the container). Similarity = character ratio after normalisation (lowercase Cyrillic, no
 punctuation). Lines that Scribe returns in Arabic script are Arabic formulas recognised as Arabic — counted as
 `arabic_ok`, not as errors. A machine check, not human listening.
-    LESSON=R12 python3 production/lesson-014-015/backcheck_scribe.py
+    LESSON=R12 python3 production/lesson-016-017/backcheck_scribe.py
 Writes lessons/R1N/audio/backcheck_scribe.json (resumable).
 """
 import difflib, json, re, sys
