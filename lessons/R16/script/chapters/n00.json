@@ -1,0 +1,120 @@
+{
+ "id": "n00",
+ "title_ky": "Ачылыш",
+ "planned_seconds": 100,
+ "source_ideas": [
+  "N01"
+ ],
+ "scenes": [
+  {
+   "id": "n00-s01",
+   "title_ky": "Салам, достор!",
+   "setting": "класс, доска",
+   "camera": "жалпы план → орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "бүгүн: ЫЙМАН — ЖҮРӨКТҮН НУРУ ✦",
+    "♥ + ☀"
+   ],
+   "animation": [
+    "Устаз кол булгалап учурашат",
+    "балдар жылмайып кол булгалашат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ассалому алейкум, балдар!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Ваалейкум ассалам, устаз!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сабакты «Аузу биллахи минаш-шайтанир-ражим. Бисмиллахир-Рахманир-Рахим» деп баштайлы.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кана, эстейличи: он экинчи сабакта ыйман жөнүндө эмнени үйрөнгөнбүз?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Ыйман — Аллах менен байланыш! Жүрөк телефон сыяктуу заряд алат.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азамат, Айзада! Бүгүн ошол сабакты улантып, дагы тереңирээк түшүнөбүз.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ыйман — адамга келген өзгөчө бир сезим. Ыйман келгенде адам таптакыр башка абалга өзгөрөт.",
+     "source": [
+      "N01 00:00:09–00:00:27"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Устаз, эмне үчүн өзгөрөт?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Анткени ыйман — Аллахтан келген нур. Нур келгенде адамды өзгөртөт.",
+     "source": [
+      "N01 00:00:09–00:00:27"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Экрандын алдындагы балдар, силер да биз менен кошо ойлонгула. Суроо берсем, үйдөн жооп бергиле, макулбу?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "visual",
+     "seconds": 3.0,
+     "description": "Доскада жүрөк тартылат, анын ичинде кичинекей жарык жанат"
+    }
+   ]
+  }
+ ]
+}

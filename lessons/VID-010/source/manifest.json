@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "studio_id": "VID-010",
+  "role": "вопросы и ответы после основного урока",
+  "github_issue": "https://github.com/adiletgpt6-beep/lesson-80/issues/22",
+  "r2_object_key": "live/raw/7e1ff557-ff18-4730-ad92-e076377f9fa9/source.mp4",
+  "studio_upload_id": "7e1ff557-ff18-4730-ad92-e076377f9fa9",
+  "filename": "source.mp4",
+  "size_bytes": 55489314,
+  "sha256": "88f796ba6476f78d9b347589c2604f978284b0fa35794a0fae75f701070b0fd7",
+  "retrieval": "python3 scripts/studio_fetch.py adiletgpt6-beep/lesson-80 VID-010 <dest>/source.mp4 --expect-size 55489314 --expect-sha256 88f796ba6476f78d9b347589c2604f978284b0fa35794a0fae75f701070b0fd7",
+  "verified": "2026-12-21: downloaded via Studio broker (R2 signed URL) in Claude Code; size and SHA-256 match Issue #22 and broker metadata; full decode (ffmpeg -f null) without errors",
+  "media": {
+    "duration_seconds": 1925.816599,
+    "video_codec": "H.264",
+    "width": 640,
+    "height": 360,
+    "video_fps": 25.0,
+    "audio_codec": "AAC",
+    "audio_sample_rate_hz": 44100,
+    "audio_channels": 2,
+    "mean_volume_db": -16.7,
+    "max_volume_db": 0.0
+  }
+}

@@ -1278,7 +1278,7 @@ const Mosque: React.FC<{ x: number; y: number; s?: number; glow?: number }> = ({
     {[-180, -60, 60, 180].map((wx, i) => <path key={i} d={`M${wx - 34} -40 v-100 q34 -50 68 0 v100 z`} fill="#ffd36b" opacity={0.5 + 0.5 * glow} />)}
   </g>
 );
-const NightMosque: React.FC<P> = ({ frame, t }) => (
+const NightMosque: React.FC<P & { cap?: string }> = ({ frame, t, cap }) => (
   <g>
     <rect width={1920} height={1080} fill="#14234a" />
     <Stars frame={frame} n={130} h={700} />
@@ -1286,7 +1286,7 @@ const NightMosque: React.FC<P> = ({ frame, t }) => (
     <rect y={880} width={1920} height={200} fill="#1f2d4d" />
     <Mosque x={960} y={880} glow={0.6 + 0.4 * Math.sin(frame / 15)} />
     <circle cx={960} cy={720} r={400} fill="#ffe08a" opacity={0.08 + 0.05 * Math.sin(frame / 20)} />
-    <Caption89 y={130} text="Кадр түнү — миң айдан жакшы" color="#ffe08a" o={easeOut(t * 4)} />
+    <Caption89 y={130} text={cap ?? "Кадр түнү — миң айдан жакшы"} color="#ffe08a" o={easeOut(t * 4)} />
   </g>
 );
 // Light rises from a gathering of remembrance up to the sky (people are small faceless figures).
@@ -1490,7 +1490,7 @@ const PhoneStars: React.FC<P> = ({ frame, t }) => {
   );
 };
 // Bektur puts coins from his money box into a charity box; a star lights above it.
-const CoinBox: React.FC<P> = ({ frame, t }) => (
+const CoinBox: React.FC<P & { cap?: string }> = ({ frame, t, cap }) => (
   <g>
     <rect width={1920} height={1080} fill="#f6efe1" />
     <rect y={820} width={1920} height={260} fill="#cfae84" />
@@ -1498,7 +1498,7 @@ const CoinBox: React.FC<P> = ({ frame, t }) => (
     <g transform="translate(1200 820)"><rect x={-160} y={-260} width={320} height={260} rx={16} fill="#2a7f5a" /><rect x={-60} y={-270} width={120} height={16} rx={6} fill="#123" /><text y={-110} textAnchor="middle" fontSize={44} fontWeight={700} fill="#fff">САДАКА</text></g>
     {[0, 1, 2].map((k) => { const p = ((t * 3 + k / 3) % 1); return <circle key={k} cx={Kaz(p, 760, 1200)} cy={560 - Math.sin(p * Math.PI) * 120 + p * 0} r={22} fill="#d9a21b" stroke="#a87a10" strokeWidth={4} opacity={p < 0.95 ? 1 : 0} />; })}
     <path transform={`translate(1200 460) scale(${1.6 + 0.2 * Math.sin(frame / 4)})`} d="M0 -26 L7.6 -8.4 L26 -7 L12 5.6 L16.4 24 L0 14 L-16.4 24 L-12 5.6 L-26 -7 L-7.6 -8.4 Z" fill="#f2b32a" opacity={easeOut(t * 3)} />
-    <Caption89 y={130} text="жакшы ниет — сооп; аткарсак — дагы сооп" />
+    <Caption89 y={130} text={cap ?? "жакшы ниет — сооп; аткарсак — дагы сооп"} />
   </g>
 );
 // A hospital door: the doctor sees a patient off (reward of this world: the surgeon's fee).
@@ -1559,12 +1559,12 @@ const Iceberg: React.FC<P> = ({ frame, t }) => {
   );
 };
 // A child raises hands in prayer at night; warm light spreads from the heart.
-const KidDua: React.FC<P> = ({ frame, t }) => (
+const KidDua: React.FC<P & { cap?: string }> = ({ frame, t, cap }) => (
   <Room frame={frame} night>
     {[0, 1, 2].map((i) => <circle key={i} cx={640} cy={600} r={(80 + ((frame * 1.2 + i * 60) % 180)) * easeOut(t * 3)} fill="#ffe08a" opacity={0.25 * (1 - ((frame * 1.2 + i * 60) % 180) / 180)} />)}
     <rect x={440} y={760} width={400} height={30} rx={10} fill="#2a7f5a" />
     <KidFigure x={640} y={600} frame={frame} arm={-28} s={1.3} />
-    <Caption89 y={130} text="Аллахты көрбөйбүз — бирок Ал угат" color="#ffe08a" />
+    <Caption89 y={130} text={cap ?? "Аллахты көрбөйбүз — бирок Ал угат"} color="#ffe08a" />
   </Room>
 );
 // A new phone makes the child happy for two or three days — then it lies on the table and the joy is gone.
@@ -1672,7 +1672,7 @@ const HeartRoom: React.FC<P> = ({ frame, t }) => {
   );
 };
 // Mountain meadow: a butterfly lands on a flower, a dew drop sparkles in the sun.
-const FlowerDew: React.FC<P> = ({ frame, t }) => {
+const FlowerDew: React.FC<P & { cap?: string }> = ({ frame, t, cap }) => {
   const bx = Kaz(Math.min(1, t * 1.5), 300, 940), by = Kaz(Math.min(1, t * 1.5), 300, 560) + Math.sin(frame / 6) * 14 * (1 - Math.min(1, t * 1.5));
   const w = Math.sin(frame / 3) * 0.5 + 0.6;
   return (
@@ -1682,7 +1682,7 @@ const FlowerDew: React.FC<P> = ({ frame, t }) => {
       <g transform="translate(960 700)"><path d="M0 120 v-120" stroke={GRASS_DARK} strokeWidth={10} />{[0, 72, 144, 216, 288].map((a) => <ellipse key={a} cx={0} cy={-44} rx={28} ry={46} fill="#e46a8a" transform={`rotate(${a})`} />)}<circle r={26} fill="#ffd34d" />
         <circle cx={40} cy={60} r={14} fill="#bfe8ff" stroke="#fff" strokeWidth={3} /><Sparkle x={46} y={52} s={0.5 + 0.3 * Math.abs(Math.sin(frame / 7))} c="#fff" /></g>
       <g transform={`translate(${bx} ${by})`}><ellipse rx={8} ry={30} fill="#333" /><ellipse cx={-34} cy={-12} rx={34 * w} ry={28} fill="#f28c28" /><ellipse cx={34} cy={-12} rx={34 * w} ry={28} fill="#f28c28" /><ellipse cx={-26} cy={20} rx={22 * w} ry={18} fill="#ffd34d" /><ellipse cx={26} cy={20} rx={22 * w} ry={18} fill="#ffd34d" /></g>
-      <Caption89 y={120} text="«Субханаллах!» — Аллах кемчиликсиз" />
+      <Caption89 y={120} text={cap ?? "«Субханаллах!» — Аллах кемчиликсиз"} />
     </g>
   );
 };
@@ -2016,7 +2016,7 @@ const PrayerShield: React.FC<P> = ({ frame, t }) => {
   );
 };
 // Aizada reads Ayat al-Kursi and falls asleep calmly; stars twinkle in the window.
-const SleepStars: React.FC<P> = ({ frame, t }) => (
+const SleepStars: React.FC<P & { cap?: string }> = ({ frame, t, cap }) => (
   <g>
     <rect width={1920} height={1080} fill="#1f2d4d" />
     <rect x={1260} y={160} width={420} height={340} rx={20} fill="#0f1b3d" stroke="#8a6240" strokeWidth={16} />
@@ -2027,7 +2027,7 @@ const SleepStars: React.FC<P> = ({ frame, t }) => (
       {t > 0.5 ? <g><path d="M-30 -4 q10 8 20 0 M10 -4 q10 8 20 0" stroke="#5a3a1a" strokeWidth={4} fill="none" /><path d="M-10 26 q10 6 20 0" stroke="#8a3b3b" strokeWidth={4} fill="none" /></g> : <g><circle cx={-18} cy={-4} r={6} fill="#2b1d14" /><circle cx={18} cy={-4} r={6} fill="#2b1d14" /><ellipse cx={0} cy={28} rx={8} ry={6 + 3 * Math.sin(frame / 3)} fill="#8a3b3b" /></g>}</g>
     <path d="M520 640 q300 -60 700 0 v40 h-700 z" fill="#e46a8a" />
     {t > 0.5 ? <text x={560} y={520} fontSize={50} fill="#cfe0ff" opacity={0.6 + 0.4 * Math.sin(frame / 10)}>z z z</text> : null}
-    <Caption89 y={130} text={t < 0.5 ? "жатаар алдында — Аятул-Курси" : "Аллахтын коргоосунда тынч уйку"} color="#ffe08a" />
+    <Caption89 y={130} text={cap ?? (t < 0.5 ? "жатаар алдында — Аятул-Курси" : "Аллахтын коргоосунда тынч уйку")} color="#ffe08a" />
   </g>
 );
 // A traveller leaves a grey town and walks towards a bright one; the sun begins to rise.
@@ -2152,7 +2152,7 @@ const Hourglass: React.FC<P & { path?: boolean }> = ({ frame, t, path }) => {
   );
 };
 // A long road with lamps lighting one by one — one light for every age.
-const LampRoad: React.FC<P> = ({ frame, t }) => {
+const LampRoad: React.FC<P & { cap?: string }> = ({ frame, t, cap }) => {
   const lit = easeOut(Math.min(1, t * 1.3)) * 9;
   return (
     <g>
@@ -2162,7 +2162,7 @@ const LampRoad: React.FC<P> = ({ frame, t }) => {
         return [-1, 1].map((side) => { const x = 960 + side * (120 + 760 * (1 - p)) * 0.95, y = 560 + 520 * (1 - p);
           return <g key={`${i}${side}`} transform={`translate(${x} ${y}) scale(${s * 0.8})`}><rect x={-6} y={-260} width={12} height={260} fill="#3b3550" />
             <circle cy={-270} r={60} fill="#ffe08a" opacity={0.35 * o} /><circle cy={-270} r={24} fill={o > 0 ? "#ffd34d" : "#555"} /></g>; }); })}
-      <Caption89 y={130} text="ар бир доорго — бир пайгамбар, бир жарык" color="#ffe08a" />
+      <Caption89 y={130} text={cap ?? "ар бир доорго — бир пайгамбар, бир жарык"} color="#ffe08a" />
     </g>
   );
 };
@@ -2203,14 +2203,14 @@ const MareFoal: React.FC<P> = ({ frame, t }) => {
   );
 };
 // The light inside a heart slowly grows ("Ла илаха иллаллах" said from the heart).
-const HeartLamp: React.FC<P> = ({ frame, t }) => {
+const HeartLamp: React.FC<P & { cap?: string }> = ({ frame, t, cap }) => {
   const g = easeOut(Math.min(1, t * 1.2));
   return (
     <g>
       <rect width={1920} height={1080} fill="#1f2a44" />
       {[0, 1, 2].map((i) => <circle key={i} cx={960} cy={560} r={200 + g * 300 + ((frame * 2 + i * 80) % 240)} fill="#ffe08a" opacity={0.08 * g} />)}
       <g transform="translate(960 600) scale(2.6)"><path d={HEART_PATH} fill="#c0392b" /><circle cx={0} cy={-60} r={10 + 40 * g} fill="#ffe08a" opacity={0.85} /></g>
-      <Caption89 y={130} text="«Ла илаха иллаллах» — жүрөктөн" color="#ffe08a" />
+      <Caption89 y={130} text={cap ?? "«Ла илаха иллаллах» — жүрөктөн"} color="#ffe08a" />
     </g>
   );
 };
@@ -2314,7 +2314,7 @@ const PeaceValley: React.FC<P> = ({ frame }) => (
   </g>
 );
 // Dawn: azan waves spread from the minaret; house windows light up one by one.
-const AzanDawn: React.FC<P> = ({ frame, t }) => {
+const AzanDawn: React.FC<P & { cap?: string }> = ({ frame, t, cap }) => {
   const lit = easeOut(Math.min(1, t * 1.3)) * 8;
   return (
     <g>
@@ -2325,7 +2325,7 @@ const AzanDawn: React.FC<P> = ({ frame, t }) => {
       {Array.from({ length: 8 }).map((_, i) => { const x = i < 4 ? 120 + i * 150 : 1260 + (i - 4) * 150, o = Math.max(0, Math.min(1, lit - i));
         return <g key={i}><rect x={x} y={760} width={120} height={140} fill="#5a4a6a" /><path d={`M${x - 10} 760 L${x + 60} 700 L${x + 130} 760 Z`} fill="#7a3a3a" /><rect x={x + 40} y={800} width={40} height={40} fill={o > 0 ? "#ffd34d" : "#2a2f45"} /></g>; })}
       <rect y={900} width={1920} height={180} fill="#4a3a4a" />
-      <Caption89 y={130} text="«Хаййа алас-салах · Хаййа алал-фалах»" color="#fff" />
+      <Caption89 y={130} text={cap ?? "«Хаййа алас-салах · Хаййа алал-фалах»"} color="#fff" />
     </g>
   );
 };
@@ -2390,7 +2390,7 @@ const BeltFade: React.FC<P> = ({ frame, t }) => {
   );
 };
 // Camera zoom: galaxy → Earth → a town → a child reading the Qur'an.
-const CosmicZoom: React.FC<P> = ({ frame, t }) => {
+const CosmicZoom: React.FC<P & { cap?: string }> = ({ frame, t, cap }) => {
   const ph = Math.min(2.999, t * 3), k = ph % 1;
   return (
     <g>
@@ -2399,7 +2399,7 @@ const CosmicZoom: React.FC<P> = ({ frame, t }) => {
       {ph >= 1 && ph < 2 ? <g><rect width={1920} height={1080} fill={NIGHT} /><Stars frame={frame} n={120} />
         <g transform={`translate(960 540) scale(${0.6 + k * 1.6}) rotate(${frame * 0.15})`}><circle r={300} fill="#2f7fc8" /><path d="M-200 -100 q80 -90 200 -40 q60 60 0 140 q-120 60 -200 -10 z M60 -230 q120 20 150 110 q-60 60 -140 20 z" fill="#5bb06a" /></g></g> : null}
       {ph >= 2 ? <Room frame={frame}><rect x={720} y={620} width={480} height={30} rx={8} fill="#7a4f2a" /><path d="M820 620 L960 590 L1100 620 L960 640 Z" fill="#2a7f5a" /><path d="M960 590 v50" stroke="#d9a21b" strokeWidth={4} /><KidFigure x={960} y={480} frame={frame} s={1.1} /></Room> : null}
-      <Caption89 y={130} text="ушунчалык чоң ааламдын Раббиси — бизге Куран түшүрдү" color={ph >= 2 ? "#1f3b57" : "#ffe08a"} size={50} />
+      <Caption89 y={130} text={cap ?? "ушунчалык чоң ааламдын Раббиси — бизге Куран түшүрдү"} color={ph >= 2 ? "#1f3b57" : "#ffe08a"} size={50} />
     </g>
   );
 };
@@ -2440,7 +2440,7 @@ const AntStar: React.FC<P> = ({ frame, t }) => {
   );
 };
 // Microscope view: small round and rod-shaped bacteria moving.
-const Microscope: React.FC<P> = ({ frame }) => (
+const Microscope: React.FC<P & { cap?: string }> = ({ frame, cap }) => (
   <g>
     <rect width={1920} height={1080} fill="#1f2a44" />
     <circle cx={960} cy={580} r={420} fill="#e8f6e0" stroke="#3b4a6a" strokeWidth={40} />
@@ -2449,9 +2449,609 @@ const Microscope: React.FC<P> = ({ frame }) => (
       {Array.from({ length: 30 }).map((_, i) => { const x = 560 + ((noise(i) * 800 + frame * (0.5 + noise(i + 1))) % 800), y = 180 + noise(i + 7) * 800 + Math.sin(frame / 20 + i) * 20;
         return i % 2 ? <circle key={i} cx={x} cy={y} r={18} fill={i % 4 === 1 ? "#6cc46a" : "#e3a04b"} opacity={0.8} /> : <rect key={i} x={x} y={y} width={60} height={20} rx={10} fill="#5aa0d8" opacity={0.8} transform={`rotate(${noise(i + 3) * 180} ${x + 30} ${y + 10})`} />; })}
     </g>
-    <Caption89 y={110} text="көзгө көрүнбөгөн кичинекей жандыктарды да Аллах жараткан" color="#ffe08a" size={46} />
+    <Caption89 y={110} text={cap ?? "көзгө көрүнбөгөн кичинекей жандыктарды да Аллах жараткан"} color="#ffe08a" size={46} />
   </g>
 );
+
+// ---- lessons 016 / 017 (Studio VID-009 + VID-010) ----
+// Ten little lamps inside a heart: how much "light" (nur) the heart holds right now.
+const HEART_LAMPS = [[-70, -110], [0, -100], [70, -110], [-100, -60], [-35, -55], [35, -55], [100, -60], [-50, -5], [50, -5], [0, 30]];
+const HeartLamps: React.FC<{ x: number; y: number; s: number; n: number; frame: number; fill?: string }> = ({ x, y, s, n, frame, fill = "#7a2a33" }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    <path d={HEART_PATH} fill={fill} stroke="#fff" strokeWidth={3} />
+    {HEART_LAMPS.map(([lx, ly], i) => (
+      <g key={i}>
+        {i < n ? <circle cx={lx} cy={ly} r={24} fill="#ffe08a" opacity={0.22 + 0.1 * Math.sin(frame / 8 + i)} /> : null}
+        <circle cx={lx} cy={ly} r={14} fill={i < n ? "#ffe08a" : "#4a3040"} />
+      </g>
+    ))}
+  </g>
+);
+// A greasy pan: water only beads on the grease; a special dish soap makes it shine (iman cleans the heart).
+const GreasePan: React.FC<P> = ({ frame, t }) => {
+  const soap = t > 0.45, k = easeOut(Math.max(0, Math.min(1, (t - 0.45) / 0.4)));
+  return (
+    <g>
+      <rect width={1920} height={1080} fill="#e8f1f5" />
+      <rect y={760} width={1920} height={320} fill="#b9c7cf" />
+      <path d="M760 160 h260 v60 h-60 v80 h-60 v-80 h-140 z" fill="#9aa7b0" />
+      {!soap ? Array.from({ length: 10 }).map((_, i) => <rect key={i} x={926} y={300 + ((frame * 14 + i * 40) % 340)} width={14} height={28} rx={7} fill={WATER} opacity={0.7} />) : null}
+      <ellipse cx={960} cy={700} rx={360} ry={110} fill="#5d6770" />
+      <ellipse cx={960} cy={690} rx={320} ry={90} fill="#c9d2d8" />
+      <rect x={1300} y={670} width={360} height={40} rx={20} fill="#3b3f45" />
+      {[[-140, -10, 60], [60, 20, 80], [170, -20, 44], [-30, -40, 36]].map(([dx, dy, r], i) => <ellipse key={i} cx={960 + dx} cy={690 + dy} rx={r} ry={r * 0.45} fill="#c9a43a" opacity={soap ? 0.85 * (1 - k) : 0.85} />)}
+      {!soap ? [[-150, -14], [50, 14], [80, 26], [160, -24]].map(([dx, dy], i) => <circle key={i} cx={960 + dx} cy={690 + dy} r={9} fill="#e8f6ff" />) : null}
+      {soap ? Array.from({ length: 26 }).map((_, i) => { const a = noise(i) * Math.PI * 2, r = noise(i + 5) * 280;
+        return <circle key={i} cx={960 + Math.cos(a) * r} cy={690 + Math.sin(a) * r * 0.28 - ((frame * 1.5 + i * 20) % 60) * (1 - k)} r={(14 + noise(i + 9) * 18) * (1 - k * 0.8)} fill="#fff" stroke="#bfe3f7" strokeWidth={2} opacity={0.9 * (1 - k * 0.7)} />; }) : null}
+      {k > 0.7 ? [[-200, -30], [120, -10], [30, 30]].map(([dx, dy], i) => <Sparkle key={i} x={960 + dx} y={690 + dy} s={1.1 + 0.3 * Math.sin(frame / 5 + i)} />) : null}
+      {soap ? <g transform="translate(400 760)"><rect x={-60} y={-260} width={120} height={260} rx={30} fill="#4caf7a" /><rect x={-20} y={-310} width={40} height={60} fill="#2a7f5a" /><circle cx={0} cy={-130} r={36} fill="#fff" opacity={0.85} /></g> : null}
+      <Caption89 y={130} text={soap ? "атайын каражат менен — идиш жаркырайт" : "суу менен жууса — май кетпейт"} />
+      {k > 0.8 ? <text x={960} y={1000} textAnchor="middle" fontSize={46} fontWeight={800} fill="#1f3b57">жүрөк үчүн ушундай каражат — ыйман</text> : null}
+    </g>
+  );
+};
+// Invisible waves spread from a tower; the phone receives them and lights up (the heart is a receiver).
+const SignalPhone: React.FC<P> = ({ frame, t }) => {
+  const on = easeOut(Math.min(1, t * 2));
+  return (
+    <g>
+      <rect width={1920} height={1080} fill="#203052" />
+      <Stars frame={frame} n={50} h={500} />
+      <path d="M300 900 L360 420 L420 900 M330 640 h60 M318 760 h84" stroke="#9aa7b0" strokeWidth={10} fill="none" />
+      <circle cx={360} cy={410} r={14} fill="#ff6b6b" opacity={0.5 + 0.5 * Math.sin(frame / 6)} />
+      {[0, 1, 2, 3, 4, 5].map((i) => { const r = 10 + ((frame * 4 + i * 130) % 780);
+        return <path key={i} d={`M${360 + r * 0.7} ${410 - r * 0.7} A ${r} ${r} 0 0 1 ${360 + r * 0.7} ${410 + r * 0.7}`} stroke="#8fd3ff" strokeWidth={6} fill="none" opacity={0.6 * (1 - r / 790)} strokeDasharray="20 18" />; })}
+      <rect y={900} width={1920} height={180} fill="#2c3d5e" />
+      <g transform="translate(1320 560)">
+        <rect x={-130} y={-240} width={260} height={480} rx={36} fill="#1a1a1a" />
+        <rect x={-112} y={-210} width={224} height={420} rx={18} fill={on > 0.5 ? "#6fd0ff" : "#2a3446"} />
+        <g opacity={on}>
+          {[0, 1, 2].map((i) => { const r = 40 + i * 38; return <path key={i} d={`M${-r * 0.7} ${40 - r * 0.7} A ${r} ${r} 0 0 1 ${r * 0.7} ${40 - r * 0.7}`} stroke="#fff" strokeWidth={14} fill="none" strokeLinecap="round" />; })}
+          <circle cx={0} cy={40} r={14} fill="#fff" />
+        </g>
+      </g>
+      <Caption89 y={130} text="толкун көзгө көрүнбөйт — бирок телефон аны кабыл алат" color="#ffe08a" size={48} />
+      <text x={960} y={1010} textAnchor="middle" fontSize={44} fontWeight={700} fill="#fff">жүрөк да — нурду кабыл алгыч</text>
+    </g>
+  );
+};
+// The lamps inside the heart go out one by one: 10% → 9 → 8 … (when the connection is neglected).
+const HeartDrain: React.FC<P> = ({ frame, t }) => {
+  const n = Math.max(3, 10 - Math.floor(Math.min(1, t * 1.1) * 8));
+  return (
+    <g>
+      <rect width={1920} height={1080} fill="#1f2a44" />
+      <HeartLamps x={960} y={650} s={2.6} n={n} frame={frame} />
+      <text x={1600} y={620} textAnchor="middle" fontSize={130} fontWeight={800} fill="#ffe08a">{n}%</text>
+      <Caption89 y={130} text="байланыш үзүлсө — нур бара-бара азаят" color="#ffe08a" />
+    </g>
+  );
+};
+// Clouds drift, the sun shines, and the heart's lamps light up again (tafakkur: thinking about creation).
+const HeartFill: React.FC<P> = ({ frame, t }) => {
+  const n = Math.min(10, 3 + Math.floor(Math.min(1, t * 1.2) * 8));
+  return (
+    <g>
+      <rect width={1920} height={1080} fill={SKY} /><Sun x={1620} y={180} frame={frame} />
+      <Cloud x={100} y={170} frame={frame} speed={1} /><Cloud x={800} y={260} s={0.8} frame={frame} speed={0.8} />
+      <Hills y={880} />
+      {[0, 1, 2, 3].map((i) => <line key={i} x1={1620} y1={180} x2={960 + (i - 1.5) * 70} y2={480} stroke="#ffb400" strokeWidth={6} opacity={0.4 + 0.25 * Math.sin(frame / 6 + i)} strokeDasharray="24 18" />)}
+      <HeartLamps x={960} y={720} s={2.2} n={n} frame={frame} fill="#c0392b" />
+      <Caption89 y={130} text="ойлонуп, Аллахты эстесең — нур кайра келет" />
+    </g>
+  );
+};
+// A quiet night room: a prayer mat on the floor, a lamp glowing, the moon in the window (no person shown).
+const PrayerMatNight: React.FC<P> = ({ frame }) => (
+  <Room frame={frame} night>
+    <circle cx={1560} cy={270} r={46} fill="#f7f1c8" />
+    <path d="M520 1000 L1100 1000 L1000 820 L620 820 Z" fill="#2a7f5a" />
+    <path d="M600 980 L1020 980 L950 850 L670 850 Z" fill="none" stroke="#d9a21b" strokeWidth={8} />
+    <path d="M770 860 q40 -50 80 0" fill="none" stroke="#d9a21b" strokeWidth={8} />
+    <g transform="translate(1180 700)">
+      <circle cx={0} cy={-40} r={90 + 8 * Math.sin(frame / 7)} fill="#ffe08a" opacity={0.22} />
+      <rect x={-30} y={-20} width={60} height={20} fill="#7a4f2a" /><path d="M-24 -20 q24 -70 48 0 z" fill="#ffd34d" />
+    </g>
+    <Caption89 y={130} text="түн жымжырт — Аллахты эстөөгө эң жакшы убакыт" color="#ffe08a" size={50} />
+  </Room>
+);
+// A grey stone heart; drops fall on it and it slowly turns soft and pink again.
+const StoneHeart: React.FC<P> = ({ frame, t }) => {
+  const k = easeInOut(Math.max(0, Math.min(1, (t - 0.15) * 1.4)));
+  const mix = (a: number[], b: number[]) => `rgb(${a.map((v, i) => Math.round(v + (b[i] - v) * k)).join(",")})`;
+  return (
+    <g>
+      <rect width={1920} height={1080} fill="#e9eef3" />
+      <g transform="translate(960 700) scale(2.6)">
+        <path d={HEART_PATH} fill={mix([128, 132, 140], [232, 110, 130])} />
+        {k < 0.9 ? <path d="M-60 -90 l30 30 l-20 30 M40 -110 l-20 40 l30 20 M-20 10 l20 -20" stroke="#5f646b" strokeWidth={4} fill="none" opacity={1 - k} /> : null}
+      </g>
+      {Array.from({ length: 8 }).map((_, i) => { const y = 190 + ((frame * 6 + i * 37) % 70);
+        return <path key={i} d={`M${770 + i * 55} ${y} q-12 22 0 30 q12 -8 0 -30 z`} fill={WATER} opacity={0.8} />; })}
+      {k > 0.8 ? <Sparkle x={1190} y={420} s={1.4} /> : null}
+      <Caption89 y={130} text={k < 0.5 ? "күнөө көбөйсө — жүрөк таштай катат" : "Аллахты эстесең — жүрөк кайра жумшарат"} />
+    </g>
+  );
+};
+// Phone at 5%: plugged in, pulled out at 8%, drops to 3%, plugged again … (we never let the heart charge fully).
+const PhoneUnplug: React.FC<P> = ({ frame, t }) => {
+  const c = (t * 2) % 1;
+  const plugged = c > 0.15 && c < 0.55;
+  const lv = c < 0.15 ? 5 - (c / 0.15) * 2 : c < 0.55 ? 3 + ((c - 0.15) / 0.4) * 5 : 8 - ((c - 0.55) / 0.45) * 5;
+  return (
+    <g>
+      <rect width={1920} height={1080} fill="#f5ead7" />
+      <g transform="translate(860 540)">
+        <rect x={-170} y={-330} width={340} height={640} rx={44} fill="#222" /><rect x={-150} y={-300} width={300} height={580} rx={26} fill="#fdfdfd" />
+        <rect x={-90} y={-120} width={180} height={300} rx={20} fill="none" stroke="#333" strokeWidth={12} /><rect x={-30} y={-148} width={60} height={24} rx={6} fill="#333" />
+        <rect x={-72} y={162 - (264 * lv) / 100} width={144} height={(264 * lv) / 100} rx={8} fill="#e74c3c" opacity={0.6 + 0.4 * Math.sin(frame / 4)} />
+        <text x={0} y={-180} textAnchor="middle" fontSize={64} fontWeight={800} fill="#e74c3c">{Math.round(lv)}%</text>
+        {plugged ? <path d="M-10 0 l-30 50 h30 l-10 50 l40 -70 h-30 l10 -30 z" fill="#2a7f5a" transform="translate(0 -40) scale(1.4)" /> : null}
+      </g>
+      <path d={`M${plugged ? 860 : 1060} ${plugged ? 880 : 980} C 1200 1010 1400 960 1620 880`} stroke="#444" strokeWidth={14} fill="none" />
+      <rect x={plugged ? 830 : 1030} y={plugged ? 860 : 960} width={60} height={40} rx={8} fill="#666" />
+      <rect x={1580} y={760} width={120} height={160} rx={16} fill="#fff" stroke="#bbb" strokeWidth={6} /><circle cx={1620} cy={840} r={10} fill="#333" /><circle cx={1660} cy={840} r={10} fill="#333" />
+      <Caption89 y={130} text={plugged ? "заряддалып жатат…" : c < 0.15 ? "заряд аз калды…" : "толмоюн суурап алдык!"} />
+    </g>
+  );
+};
+// A 40-day calendar: each day gets a tick (or a star) and the heart fills with light.
+const Calendar40: React.FC<P & { stars?: boolean; cap?: string }> = ({ frame, t, stars, cap }) => {
+  const n = Math.min(40, Math.floor(easeInOut(Math.min(1, t * 1.15)) * 40.99));
+  return (
+    <g>
+      <rect width={1920} height={1080} fill="#f5ead7" />
+      <rect x={160} y={220} width={1060} height={760} rx={24} fill="#fff" stroke="#c99c6e" strokeWidth={8} />
+      <rect x={160} y={220} width={1060} height={100} rx={24} fill="#c8443a" />
+      <text x={690} y={292} textAnchor="middle" fontSize={56} fontWeight={800} fill="#fff">40 КҮН</text>
+      {Array.from({ length: 40 }).map((_, i) => { const cx = 220 + (i % 8) * 125, cy = 350 + Math.floor(i / 8) * 122;
+        return (
+          <g key={i}>
+            <rect x={cx} y={cy} width={110} height={106} rx={12} fill={i < n ? "#fff3c0" : "#f4f4f4"} stroke="#ddd" strokeWidth={3} />
+            <text x={cx + 14} y={cy + 32} fontSize={26} fill="#888">{i + 1}</text>
+            {i < n ? (stars ? <Sparkle x={cx + 62} y={cy + 62} s={1.3} /> : <path d={`M${cx + 30} ${cy + 62} l18 20 l36 -40`} stroke="#2a7f5a" strokeWidth={10} fill="none" strokeLinecap="round" />) : null}
+          </g>
+        ); })}
+      <HeartLamps x={1570} y={680} s={1.6} n={Math.round(n / 4)} frame={frame} fill="#c0392b" />
+      <Caption89 y={150} text={cap ?? "кырк күн туруктуу байланыш — жүрөк толот"} />
+    </g>
+  );
+};
+// Letter-like strokes fly in from everywhere and line up into rows on a shining page (no real verse text shown).
+const LettersPage: React.FC<P> = ({ frame, t }) => {
+  const k = easeInOut(Math.min(1, t * 1.3));
+  return (
+    <g>
+      <rect width={1920} height={1080} fill="#1f2a44" />
+      <circle cx={960} cy={600} r={440 + 10 * Math.sin(frame / 9)} fill="#ffe08a" opacity={0.12 * k} />
+      <rect x={620} y={240} width={680} height={740} rx={18} fill="#fdf6e3" stroke="#d9a21b" strokeWidth={10} />
+      <rect x={650} y={270} width={620} height={680} rx={10} fill="none" stroke="#2a7f5a" strokeWidth={4} />
+      {Array.from({ length: 60 }).map((_, i) => { const row = Math.floor(i / 6), col = i % 6, tx = 1230 - col * 100, ty = 330 + row * 62;
+        const sx = noise(i) * 1920, sy = noise(i + 40) * 1080, d = Math.max(0, Math.min(1, k * 1.6 - (i / 60) * 0.6));
+        const x = sx + (tx - sx) * d, y = sy + (ty - sy) * d;
+        return <path key={i} d={`M${x} ${y} q-14 -18 -30 0 q-10 14 -40 6 m50 -30 v-14`} stroke={d < 1 ? "#ffe08a" : "#1f3b57"} strokeWidth={5} fill="none" strokeLinecap="round" />; })}
+      <Caption89 y={130} text="ушул эле тамгалар — бирок окшошун эч ким түзө албайт" color="#ffe08a" size={46} />
+    </g>
+  );
+};
+const LionHead: React.FC<{ x: number; y: number; s?: number }> = ({ x, y, s = 1 }) => (
+  <g transform={`translate(${x} ${y}) scale(${s})`}>
+    {Array.from({ length: 14 }).map((_, i) => { const a = (i / 14) * Math.PI * 2; return <circle key={i} cx={Math.cos(a) * 105} cy={Math.sin(a) * 105} r={46} fill="#b5651d" />; })}
+    <circle r={100} fill="#c07a2a" /><circle r={82} fill="#e3a04b" />
+    <circle cx={-62} cy={-70} r={22} fill="#e3a04b" /><circle cx={62} cy={-70} r={22} fill="#e3a04b" />
+    <circle cx={-30} cy={-20} r={10} fill="#2b1d14" /><circle cx={30} cy={-20} r={10} fill="#2b1d14" />
+    <path d="M-16 12 h32 l-16 16 z" fill="#5a3a1a" /><ellipse cx={0} cy={50} rx={26} ry={16} fill="#8a3b3b" />
+  </g>
+);
+// A lion jumps out of a bush and a child steps back (fear that makes you run) → a calm starry sky (awe, respect).
+const LionBush: React.FC<P> = ({ frame, t }) => {
+  if (t > 0.55) {
+    return (
+      <g>
+        <rect width={1920} height={1080} fill={NIGHT} /><Stars frame={frame} n={170} />
+        <Hills y={880} color="#1d2b4a" />
+        <KidFigure x={960} y={700} frame={frame} s={0.9} />
+        <Caption89 y={130} text="Аллахтан коркуу — Аны абдан урматтоо" color="#ffe08a" />
+      </g>
+    );
+  }
+  const pop = easeOut(Math.min(1, Math.max(0, (t - 0.1) * 5)));
+  return (
+    <g>
+      <rect width={1920} height={1080} fill={SKY} /><Sun x={1650} y={170} frame={frame} /><Ground y={860} />
+      <LionHead x={1240} y={900 - 250 * pop} s={1.1} />
+      {[1020, 1120, 1240, 1360, 1460].map((x, i) => <circle key={i} cx={x} cy={880 - (i % 2) * 30} r={110} fill={i % 2 ? "#3e8a3a" : "#4e9a46"} />)}
+      <KidFigure x={Kaz(pop, 640, 480)} y={740} frame={frame} s={0.9} arm={60 * pop} happy={false} />
+      <Caption89 y={130} text="арстандан коркуу — андан качасың" />
+    </g>
+  );
+};
+// People hurry past a mother with heavy bags; one child stops and helps carry them.
+const HelpBags: React.FC<P> = ({ frame, t }) => {
+  const help = easeOut(Math.max(0, Math.min(1, (t - 0.45) * 3)));
+  return (
+    <g>
+      <rect width={1920} height={1080} fill="#dfe9f2" />
+      {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={i * 400 + 40} y={300 + (i % 2) * 80} width={320} height={600} fill={["#c9b8a6", "#b7c4cf", "#d6c3a0", "#bfb0c9", "#c4cfb7"][i]} />)}
+      <rect y={860} width={1920} height={220} fill="#b8b2a6" />
+      {[0, 1, 2].map((i) => <Figure key={i} x={((frame * 5 + i * 760) % 2300) - 200} y={900} h={250} color={["#7a6aa6", "#5b7fa6", "#a65b5b"][i]} walk={Math.sin(frame / 5 + i)} />)}
+      <Figure x={1150} y={900} h={260} color="#c9516f" headwear="scarf" />
+      <Figure x={1250} y={900} h={140} color="#e3a04b" /><Figure x={1310} y={900} h={120} color="#6ab07a" />
+      <g transform={`translate(1050 900)`}><rect x={-40} y={-70} width={80} height={70} rx={10} fill="#8a5a2b" /></g>
+      <g transform={`translate(${Kaz(help, 960, 1000)} ${900 - 110 * help})`}><rect x={-40} y={-70} width={80} height={70} rx={10} fill="#8a5a2b" /><path d="M-20 -70 q20 -30 40 0" stroke="#5a3a1a" strokeWidth={6} fill="none" /></g>
+      <KidFigure x={Kaz(help, 680, 920)} y={740} frame={frame} s={0.75} arm={-30 * help} />
+      <Caption89 y={130} text={help > 0.5 ? "таза жүрөк — кыйналган адамды байкайт" : "адамдар шашып өтүп кетишет…"} size={52} />
+    </g>
+  );
+};
+// Chasing your shadow: it runs ahead. Turn to the sun and walk: the shadow follows you (the world and the Hereafter).
+const ShadowChase: React.FC<P> = ({ frame, t }) => {
+  const turn = t > 0.5, k = turn ? (t - 0.5) * 2 : t * 2;
+  const x = turn ? Kaz(k, 1300, 760) : Kaz(k, 520, 1200);
+  return (
+    <g>
+      <rect width={1920} height={1080} fill={SKY} /><Sun x={160} y={260} frame={frame} r={80} /><Hills y={760} /><Ground y={880} c={GRASS_DARK} />
+      <ellipse cx={x + 250} cy={895} rx={210} ry={24} fill="#000" opacity={0.25} />
+      <KidFigure x={x} y={760} frame={frame} s={0.85} happy={turn} arm={turn ? 0 : 30 * Math.sin(frame / 3)} />
+      <Caption89 y={130} text={turn ? "күнгө бурулсаң — көлөкө артыңдан ээрчийт" : "көлөкөнү кубаласаң — ал качат"} />
+      {turn ? <text x={960} y={1030} textAnchor="middle" fontSize={44} fontWeight={700} fill="#fff">Аллахка жакындасаң — дүнүйө өзү жеңил келет</text> : null}
+    </g>
+  );
+};
+// Bike, phone and book float outside the heart as tools; inside the heart the light of iman shines.
+const ToolsHeart: React.FC<P> = ({ frame }) => {
+  const bob = (i: number) => Math.sin(frame / 15 + i) * 10;
+  return (
+    <g>
+      <rect width={1920} height={1080} fill="#eef5ea" />
+      <g transform="translate(960 660) scale(2.2)"><path d={HEART_PATH} fill="#e0475b" /><circle cx={0} cy={-55} r={60} fill="#ffe08a" opacity={0.3} /><circle cx={0} cy={-55} r={34 + 4 * Math.sin(frame / 7)} fill="#ffe08a" /></g>
+      <g transform={`translate(360 ${640 + bob(0)})`} stroke="#2a5a8a" strokeWidth={10} fill="none">
+        <circle cx={-90} cy={60} r={70} /><circle cx={110} cy={60} r={70} /><path d="M-90 60 L-10 -40 L80 -40 L110 60 M-10 -40 L20 60 L80 -40 M70 -70 h40" />
+      </g>
+      <g transform={`translate(1580 ${480 + bob(1)})`}><rect x={-70} y={-130} width={140} height={260} rx={22} fill="#222" /><rect x={-58} y={-112} width={116} height={224} rx={10} fill="#6fd0ff" /></g>
+      <g transform={`translate(1560 ${860 + bob(2)})`}><path d="M-120 -60 L0 -40 L120 -60 L120 60 L0 80 L-120 60 Z" fill="#c8443a" /><path d="M0 -40 V80" stroke="#fff" strokeWidth={6} /></g>
+      {[[360, 800], [1580, 660], [1560, 980]].map(([x, y], i) => <text key={i} x={x} y={y} textAnchor="middle" fontSize={40} fontWeight={700} fill="#56645c">курал</text>)}
+      <Caption89 y={130} text="нерселер — колдо; жүрөктө — ыймандын нуру" />
+    </g>
+  );
+};
+// The wind sways a big tree and carries leaves; a child stretches out a hand and feels it (the unseen is real).
+const WindTree: React.FC<P> = ({ frame }) => (
+  <g>
+    <rect width={1920} height={1080} fill={SKY} /><Cloud x={200} y={170} frame={frame} speed={2} /><Cloud x={1100} y={230} s={0.7} frame={frame} speed={2.4} />
+    <Hills y={820} />
+    <g transform={`rotate(${Math.sin(frame / 12) * 3} 700 900)`}><Tree x={700} y={900} s={2.2} frame={frame * 3} /></g>
+    {Array.from({ length: 14 }).map((_, i) => { const x = ((frame * 7 + i * 160) % 2100) - 100, y = 300 + noise(i) * 400 + Math.sin(frame / 10 + i) * 40;
+      return <ellipse key={i} cx={x} cy={y} rx={16} ry={8} fill={i % 3 ? LEAF : "#9acd5a"} transform={`rotate(${frame * 4 + i * 30} ${x} ${y})`} />; })}
+    {Array.from({ length: 6 }).map((_, i) => <path key={i} d={`M${((frame * 10 + i * 380) % 2200) - 200} ${250 + i * 90} q60 -20 120 0 t120 0`} stroke="#fff" strokeWidth={5} fill="none" opacity={0.7} />)}
+    <KidFigure x={1350} y={740} frame={frame} s={0.9} arm={70} />
+    <Caption89 y={130} text="шамал көрүнбөйт — бирок бар экенин билебиз" />
+  </g>
+);
+// The sun crosses the sky; at each of the five prayer times the heart gets another charge.
+const FivePrayers: React.FC<P> = ({ frame, t }) => {
+  const names = ["багымдат", "бешим", "аср", "шам", "куптан"];
+  const p = Math.min(1, t * 1.1), lit = Math.min(5, Math.floor(p * 5.2));
+  const ang = (i: number) => Math.PI * (0.95 - i * 0.225);
+  const a = Math.PI * (0.95 - p * 0.9);
+  return (
+    <g>
+      <rect width={1920} height={1080} fill={SKY} />
+      <rect width={1920} height={1080} fill={NIGHT} opacity={Math.max(0, (p - 0.7) * 2.5)} />
+      <Sun x={960 + Math.cos(a) * 760} y={880 - Math.sin(a) * 600} frame={frame} r={56} />
+      <Ground y={880} c={GRASS_DARK} />
+      {names.map((nm, i) => { const x = 960 + Math.cos(ang(i)) * 760, y = 880 - Math.sin(ang(i)) * 600;
+        return <g key={i}><circle cx={x} cy={y} r={16} fill={i < lit ? "#ffd34d" : "#fff"} stroke="#1f3b57" strokeWidth={4} /><text x={x} y={y + 56} textAnchor="middle" fontSize={36} fontWeight={700} fill={p > 0.75 ? "#fff" : "#1f3b57"}>{nm}</text></g>; })}
+      <HeartLamps x={960} y={800} s={1.3} n={lit * 2} frame={frame} fill="#c0392b" />
+      <Caption89 y={110} text="күнүнө беш жолу — Аллах менен байланыш" color={p > 0.75 ? "#ffe08a" : "#1f3b57"} />
+    </g>
+  );
+};
+// A medal shines (small success) → the gate of a green garden opens (the great success).
+const GardenGate: React.FC<P> = ({ frame, t }) => {
+  if (t < 0.4) {
+    return (
+      <g>
+        <rect width={1920} height={1080} fill="#20242f" />
+        <path d="M900 200 L960 420 L1020 200 Z" fill="#c0392b" /><path d="M860 200 L940 420 M1060 200 L980 420" stroke="#2a6fb0" strokeWidth={22} />
+        <circle cx={960} cy={540} r={150} fill="#e3b04b" stroke="#fff3c0" strokeWidth={10} />
+        <text x={960} y={580} textAnchor="middle" fontSize={120} fontWeight={800} fill="#fff3c0">1</text>
+        <Sparkle x={1110} y={430} s={1.5 + 0.3 * Math.sin(frame / 5)} c="#fff3c0" />
+        <Caption89 y={130} text="дүйнөдөгү биринчи орун — кичинекей ийгилик" color="#ffe08a" size={50} />
+      </g>
+    );
+  }
+  const k = easeInOut(Math.min(1, (t - 0.4) / 0.45));
+  return (
+    <g>
+      <rect width={1920} height={1080} fill={SKY} /><Sun x={1650} y={160} frame={frame} /><Hills y={760} />
+      {[220, 460, 1460, 1700].map((x, i) => <Tree key={i} x={x} y={900} s={1.1} frame={frame} fruit={i % 2 ? "#e74c3c" : "#f1c40f"} />)}
+      <River frame={frame} y={980} />
+      <circle cx={960} cy={600} r={260 * k + 20} fill="#fff8d0" opacity={0.6 * k} />
+      <rect x={700} y={340} width={40} height={560} fill="#7a4f2a" /><rect x={1180} y={340} width={40} height={560} fill="#7a4f2a" />
+      <path d="M700 350 Q960 200 1220 350" stroke="#7a4f2a" strokeWidth={30} fill="none" />
+      <g transform={`translate(740 380) scale(${1 - 0.85 * k} 1)`}><rect width={220} height={520} fill="#2a7f5a" /><rect x={20} y={20} width={180} height={480} fill="none" stroke="#d9a21b" strokeWidth={6} /></g>
+      <g transform={`translate(1180 380) scale(${-(1 - 0.85 * k)} 1)`}><rect width={220} height={520} fill="#2a7f5a" /><rect x={20} y={20} width={180} height={480} fill="none" stroke="#d9a21b" strokeWidth={6} /></g>
+      <Caption89 y={130} text="эң чоң ийгилик — тозоктон кутулуу" />
+    </g>
+  );
+};
+// A heart with three dark clouds drifting toward it: showing off, arrogance, envy.
+const HeartClouds: React.FC<P> = ({ frame, t }) => {
+  const k = easeOut(Math.min(1, t * 1.4));
+  const labels = ["рия", "кибир", "хасад"];
+  return (
+    <g>
+      <rect width={1920} height={1080} fill="#e8eef5" />
+      <g transform="translate(960 700) scale(2.2)"><path d={HEART_PATH} fill="#e0475b" /><circle cx={0} cy={-55} r={30} fill="#ffe08a" opacity={1 - 0.6 * k} /></g>
+      {labels.map((lb, i) => { const x = [380, 960, 1540][i], y = [380, 300, 380][i], dx = (960 - x) * 0.35 * k, dy = 60 * k;
+        return (
+          <g key={i} transform={`translate(${x + dx + Math.sin(frame / 20 + i) * 10} ${y + dy})`}>
+            <g fill="#4a4f5c"><ellipse rx={130} ry={56} /><ellipse cx={-80} cy={14} rx={80} ry={44} /><ellipse cx={80} cy={14} rx={90} ry={46} /><ellipse cx={10} cy={-34} rx={70} ry={46} /></g>
+            <text y={18} textAnchor="middle" fontSize={50} fontWeight={800} fill="#fff">{lb}</text>
+          </g>
+        ); })}
+      <Caption89 y={130} text="жүрөктүн үч душманы" />
+    </g>
+  );
+};
+// Two pots: in one a thorn is watered and grows fast; in the other it dries up and a flower grows in its place.
+const TwoPots: React.FC<P> = ({ frame, t }) => {
+  const g = easeOut(Math.min(1, t * 1.3)), f = easeOut(Math.max(0, Math.min(1, t * 1.6 - 0.4)));
+  return (
+    <g>
+      <rect width={1920} height={1080} fill="#f3ead8" /><rect y={880} width={1920} height={200} fill="#c99c6e" />
+      {[560, 1360].map((x, i) => <path key={i} d={`M${x - 150} 720 L${x + 150} 720 L${x + 110} 900 L${x - 110} 900 Z`} fill="#b5562f" />)}
+      <path d={`M560 720 L560 ${720 - 420 * g}`} stroke="#4a6a2a" strokeWidth={14} />
+      {Array.from({ length: 8 }).map((_, i) => { const y = 700 - i * 50 * g; return <path key={i} d={`M560 ${y} l${i % 2 ? 40 : -40} -18`} stroke="#4a6a2a" strokeWidth={8} />; })}
+      {Array.from({ length: 6 }).map((_, i) => <rect key={i} x={480 + i * 8} y={260 + ((frame * 10 + i * 30) % 200)} width={6} height={20} fill={WATER} opacity={t < 0.8 ? 0.8 : 0} />)}
+      <path d={`M1360 720 L1360 ${720 - 200 * (1 - f)}`} stroke="#9a8a6a" strokeWidth={10} opacity={1 - f} />
+      <g opacity={f}>
+        <path d={`M1360 720 L1360 ${720 - 300 * f}`} stroke={LEAF} strokeWidth={12} />
+        <ellipse cx={1320} cy={620} rx={40 * f} ry={16 * f} fill={LEAF} /><ellipse cx={1400} cy={580} rx={40 * f} ry={16 * f} fill={LEAF} />
+        {Array.from({ length: 6 }).map((_, i) => { const a = (i / 6) * Math.PI * 2; return <ellipse key={i} cx={1360 + Math.cos(a) * 36 * f} cy={720 - 300 * f + Math.sin(a) * 36 * f} rx={28 * f} ry={18 * f} fill="#e46a8a" transform={`rotate(${(a * 180) / Math.PI} ${1360 + Math.cos(a) * 36 * f} ${720 - 300 * f + Math.sin(a) * 36 * f})`} />; })}
+        <circle cx={1360} cy={720 - 300 * f} r={22 * f} fill="#ffd34d" />
+      </g>
+      <text x={560} y={980} textAnchor="middle" fontSize={44} fontWeight={700} fill="#fff">тойгузсаң — өсөт</text>
+      <text x={1360} y={980} textAnchor="middle" fontSize={44} fontWeight={700} fill="#fff">тазаласаң — гүл чыгат</text>
+      <Caption89 y={130} text="«Ким аны тазаласа — ийгиликке жетти» (Шамс, 9)" size={50} />
+    </g>
+  );
+};
+// Left: a child poses before a mirror in new clothes. Right: another child quietly feeds a cat and smiles.
+const SecretGood: React.FC<P> = ({ frame, t }) => (
+  <g>
+    <rect width={960} height={1080} fill="#efe4f3" /><rect x={960} width={960} height={1080} fill="#e6f2e4" />
+    <rect x={956} width={8} height={1080} fill="#fff" />
+    <rect x={120} y={260} width={260} height={560} rx={130} fill="#cfe6f5" stroke="#8a6240" strokeWidth={14} />
+    <KidFigure x={560} y={560} frame={frame} s={1} arm={-40} />
+    {[0, 1, 2].map((i) => <Sparkle key={i} x={500 + i * 70} y={430 + Math.sin(frame / 6 + i) * 10} s={0.9} />)}
+    <text x={480} y={940} textAnchor="middle" fontSize={42} fontWeight={700} fill="#8a4fa3">«баары мени мактасын»</text>
+    <KidFigure x={1300} y={600} frame={frame} s={0.9} girl arm={35} />
+    <g transform="translate(1560 820)"><ellipse cx={0} cy={0} rx={70} ry={44} fill="#e3a04b" /><circle cx={60} cy={-40} r={34} fill="#e3a04b" /><path d="M40 -70 l8 -26 l12 22 M70 -70 l12 -24 l6 26" fill="#e3a04b" /><path d="M-70 0 q-50 -10 -40 -60" stroke="#e3a04b" strokeWidth={14} fill="none" /></g>
+    <ellipse cx={1460} cy={860} rx={50} ry={16} fill="#5b7fa6" />
+    {t > 0.4 ? <g transform={`translate(1380 ${420 - ((frame * 1.2) % 120)})`} opacity={0.8}><path d={HEART_PATH} fill="#e46a8a" transform="scale(0.3)" /></g> : null}
+    <text x={1440} y={960} textAnchor="middle" fontSize={42} fontWeight={700} fill="#2a7f5a">эч ким көрбөсө да — Аллах үчүн</text>
+    <Caption89 y={130} text="мактоо үчүн эмес — Аллахтын ыраазылыгы үчүн" size={52} />
+  </g>
+);
+// A flame and a clay jar side by side; the question mark between them fades into "Аллах билет".
+const FireClay: React.FC<P> = ({ frame, t }) => {
+  const k = easeInOut(Math.max(0, Math.min(1, (t - 0.35) * 2.5)));
+  return (
+    <g>
+      <rect width={1920} height={1080} fill="#f3ead8" /><rect y={860} width={1920} height={220} fill="#c9b79a" />
+      <g transform={`translate(520 860) scale(${1 + 0.04 * Math.sin(frame / 3)})`}>
+        <path d="M0 0 C-140 -60 -100 -240 0 -380 C40 -260 140 -220 120 -100 C110 -30 60 0 0 0 Z" fill="#f07b2a" />
+        <path d="M0 0 C-70 -40 -60 -160 0 -240 C30 -160 80 -120 60 -50 C50 -10 30 0 0 0 Z" fill="#ffd34d" />
+      </g>
+      <g transform="translate(1400 860)"><path d="M-110 0 Q-160 -120 -80 -220 L-60 -300 L60 -300 L80 -220 Q160 -120 110 0 Z" fill="#b5562f" /><rect x={-80} y={-320} width={160} height={30} rx={10} fill="#8a3f22" /></g>
+      <text x={960} y={620} textAnchor="middle" fontSize={260} fontWeight={800} fill="#1f3b57" opacity={1 - k}>?</text>
+      <text x={960} y={590} textAnchor="middle" fontSize={84} fontWeight={800} fill="#2a7f5a" opacity={k}>Аллах билет</text>
+      <Caption89 y={130} text="отту да, топуракты да — Аллах жараткан" />
+    </g>
+  );
+};
+// One child boasts with a medal; another child beats him; then both smile and shake hands.
+const MedalHandshake: React.FC<P> = ({ frame, t }) => {
+  const ph = t < 0.35 ? 0 : t < 0.65 ? 1 : 2;
+  const caps = ["«Мен эң күчтүүмүн!»", "андан күчтүүсү дайыма табылат", "кичипейил бол — дос бол"];
+  return (
+    <g>
+      <rect width={1920} height={1080} fill={SKY} /><Ground y={860} />
+      <rect x={560} y={760} width={260} height={100} fill="#d9d2c0" /><rect x={1100} y={720} width={260} height={140} fill="#e3b04b" />
+      <KidFigure x={ph === 2 ? 820 : 690} y={ph === 1 ? 640 : 600} frame={frame} s={0.9} arm={ph === 0 ? -150 : ph === 2 ? 60 : 0} happy={ph !== 1} />
+      {ph === 0 ? <g transform="translate(600 360)"><circle r={44} fill="#e3b04b" stroke="#fff3c0" strokeWidth={6} /><Sparkle x={0} y={0} s={0.9} c="#fff3c0" /></g> : null}
+      <KidFigure x={ph === 2 ? 1100 : 1230} y={ph === 1 ? 560 : 600} frame={frame} s={0.9} arm={ph === 1 ? -150 : ph === 2 ? 60 : 0} />
+      {ph === 1 ? <g transform="translate(1320 320)"><path d="M-50 -40 h100 v40 q0 50 -50 60 q-50 -10 -50 -60 z" fill="#e3b04b" /><rect x={-10} y={60} width={20} height={30} fill="#e3b04b" /><rect x={-40} y={90} width={80} height={16} fill="#8a6240" /></g> : null}
+      {ph === 2 ? <circle cx={960} cy={655} r={22} fill="#f0c9a8" /> : null}
+      <Caption89 y={130} text={caps[ph]} />
+    </g>
+  );
+};
+// A child in a worn, patched jacket sits alone on a bench; Bektur sits next to him and shares his bread.
+const BenchFriend: React.FC<P> = ({ frame, t }) => {
+  const k = easeOut(Math.max(0, Math.min(1, (t - 0.2) * 2.2)));
+  return (
+    <g>
+      <rect width={1920} height={1080} fill="#e6f0f5" /><Tree x={300} y={860} s={1.4} frame={frame} /><Ground y={860} c="#a8c48a" />
+      <rect x={760} y={720} width={620} height={30} rx={8} fill="#8a6240" /><rect x={760} y={640} width={620} height={24} rx={8} fill="#8a6240" />
+      <rect x={790} y={750} width={20} height={110} fill="#5a3a1a" /><rect x={1330} y={750} width={20} height={110} fill="#5a3a1a" />
+      <g>
+        <KidFigure x={1180} y={600} frame={frame} s={0.85} happy={k > 0.8} />
+        <rect x={1140} y={620} width={34} height={30} fill="#8a7a5a" transform="rotate(12 1157 635)" /><rect x={1200} y={660} width={30} height={26} fill="#6a8a5a" />
+      </g>
+      <KidFigure x={Kaz(k, 1700, 940)} y={600} frame={frame} s={0.85} arm={-40 * k} />
+      {k > 0.8 ? <g transform="translate(1060 640)"><ellipse rx={50} ry={22} fill="#d9a050" /><path d="M-30 -6 q30 -16 60 0" stroke="#b07a32" strokeWidth={5} fill="none" /></g> : null}
+      <Caption89 y={130} text={k > 0.8 ? "«мен андан жакшымын» деп ойлобо" : "эскирген кийимчен бала жалгыз отурат"} size={52} />
+    </g>
+  );
+};
+// A child gets a top mark; a classmate frowns at first, then smiles and claps (wish for others what you wish for yourself).
+const GradeClap: React.FC<P> = ({ frame, t }) => {
+  const k = t > 0.45;
+  return (
+    <Room frame={frame}>
+      <KidFigure x={720} y={540} frame={frame} s={1} arm={-140} />
+      <g transform="translate(620 300) rotate(-8)"><rect x={-90} y={-110} width={180} height={220} fill="#fff" stroke="#ccc" strokeWidth={4} /><text x={0} y={50} textAnchor="middle" fontSize={150} fontWeight={800} fill="#c8443a">5</text></g>
+      <KidFigure x={1150} y={540} frame={frame} s={1} girl happy={k} arm={k ? -60 + 25 * Math.abs(Math.sin(frame / 3)) : 0} />
+      {k ? [0, 1, 2].map((i) => <Sparkle key={i} x={1080 + i * 70} y={320 + Math.sin(frame / 5 + i) * 14} s={0.8} />) : null}
+      <Caption89 y={110} text={k ? "досуңдун ийгилигине сүйүн!" : "хасад — башкага жакшылык каалабоо"} size={52} />
+    </Room>
+  );
+};
+// A heart-shaped door with three padlocks: the light outside cannot get in (open: the locks fall, light floods in).
+const LockedHeart: React.FC<P & { open?: boolean }> = ({ frame, t, open }) => {
+  const labels = ["рия", "кибир", "хасад"];
+  const k = open ? easeInOut(Math.min(1, t * 1.3)) : 0;
+  return (
+    <g>
+      <rect width={1920} height={1080} fill={open ? "#fff8e0" : "#2a2f45"} />
+      {Array.from({ length: 10 }).map((_, i) => { const y = 260 + i * 60, x = open ? 960 : 360 + ((frame * 8 + i * 70) % 300);
+        return <line key={i} x1={0} y1={y} x2={x} y2={y + (open ? (540 - y) * 0.2 : 0)} stroke="#ffd34d" strokeWidth={8} opacity={0.6} />; })}
+      <g transform="translate(1060 700) scale(2.4)">
+        <path d={HEART_PATH} fill="#8a6240" stroke="#5a3a1a" strokeWidth={6} />
+        <g transform={`scale(${1 - 0.9 * Math.max(0, k * 2 - 1)} 1)`}><path d={HEART_PATH} fill="#a67650" /></g>
+        {k > 0.5 ? <path d={HEART_PATH} fill="#ffe08a" opacity={(k - 0.5) * 2} /> : null}
+      </g>
+      {labels.map((lb, i) => { const drop = open ? easeOut(Math.max(0, Math.min(1, k * 3 - i * 0.6))) : 0;
+        return (
+          <g key={i} transform={`translate(${1060} ${430 + i * 130 + drop * 700})`} opacity={1 - drop}>
+            <path d="M-34 -10 v-24 q34 -44 68 0 v24" stroke="#c0c6cc" strokeWidth={12} fill="none" />
+            <rect x={-50} y={-14} width={100} height={84} rx={12} fill="#d9a21b" />
+            <text y={42} textAnchor="middle" fontSize={34} fontWeight={800} fill="#3b2a1a">{lb}</text>
+          </g>
+        ); })}
+      <Caption89 y={130} text={open ? "кичипейил жүрөккө ыймандын нуру кирет" : "үч кулпу — нур кире албайт"} color={open ? "#1f3b57" : "#ffe08a"} />
+    </g>
+  );
+};
+// An open book: on one page letter-like strokes (Arabic, right to left), on the other Kyrgyz lines — read both.
+const TwoPages: React.FC<P> = ({ frame, t }) => (
+  <g>
+    <rect width={1920} height={1080} fill="#e9e2d2" />
+    <path d="M240 300 Q600 240 960 320 Q1320 240 1680 300 L1680 940 Q1320 880 960 960 Q600 880 240 940 Z" fill="#fdf6e3" stroke="#8a6240" strokeWidth={10} />
+    <path d="M960 320 V960" stroke="#c9b79a" strokeWidth={8} />
+    {Array.from({ length: 9 }).map((_, r) => <g key={r} opacity={t < 0.5 ? 0.6 + 0.4 * Math.sin(frame / 8) : 0.6}>{Array.from({ length: 6 }).map((_, c) => { const x = 1600 - c * 100, y = 400 + r * 58;
+      return <path key={c} d={`M${x} ${y} q-14 -18 -30 0 q-10 14 -40 6 m50 -30 v-14`} stroke="#1f3b57" strokeWidth={5} fill="none" strokeLinecap="round" />; })}</g>)}
+    {Array.from({ length: 9 }).map((_, r) => <rect key={r} x={320} y={380 + r * 58} width={540 - (r % 3) * 60} height={12} rx={6} fill="#56645c" opacity={t >= 0.5 ? 0.6 + 0.4 * Math.sin(frame / 8) : 0.5} />)}
+    <text x={1300} y={1020} textAnchor="middle" fontSize={44} fontWeight={700} fill="#1f3b57">арабча</text>
+    <text x={600} y={1020} textAnchor="middle" fontSize={44} fontWeight={700} fill="#1f3b57">кыргызча мааниси</text>
+    <Caption89 y={150} text="окуп — ар бир аяттын маанисин ойлон" />
+  </g>
+);
+// Light enters an eye and a picture appears; sound waves reach an ear (we do not own our eyes and ears).
+const EyeEar: React.FC<P> = ({ frame }) => (
+  <g>
+    <rect width={1920} height={1080} fill="#eef3f8" />
+    <g transform="translate(560 560)">
+      <ellipse rx={260} ry={150} fill="#fff" stroke="#1f3b57" strokeWidth={10} />
+      <circle r={110} fill="#5a8fc8" /><circle r={52} fill="#1a1a1a" /><circle cx={-24} cy={-26} r={16} fill="#fff" />
+      {[0, 1, 2].map((i) => { const x = -560 + ((frame * 8 + i * 120) % 420); return <line key={i} x1={x} y1={-40 + i * 40} x2={x + 90} y2={-30 + i * 30} stroke="#ffd34d" strokeWidth={10} strokeLinecap="round" />; })}
+      <g transform="translate(0 -300)"><rect x={-120} y={-90} width={240} height={160} rx={20} fill="#fff" stroke="#1f3b57" strokeWidth={6} /><circle cx={-40} cy={-30} r={26} fill="#ffd34d" /><path d="M-100 50 L-20 -10 L40 30 L100 -20 L100 50 Z" fill={GRASS} /></g>
+    </g>
+    <g transform="translate(1380 560)">
+      <path d="M-60 -160 C120 -220 200 -40 80 60 C40 100 60 160 0 180 C-60 190 -80 140 -60 110" stroke="#c98a6a" strokeWidth={40} fill="none" strokeLinecap="round" />
+      <path d="M-10 -80 C70 -100 100 -20 40 20" stroke="#a86a4a" strokeWidth={16} fill="none" />
+      {[0, 1, 2].map((i) => { const r = 60 + ((frame * 3 + i * 60) % 180); return <path key={i} d={`M${-200 - r} ${-r * 0.6} q${-r * 0.3} ${r * 0.6} 0 ${r * 1.2}`} stroke="#3a7bd5" strokeWidth={8} fill="none" opacity={1 - r / 240} />; })}
+    </g>
+    <Caption89 y={130} text="көз да, кулак да — Аллахтын аманаты" />
+  </g>
+);
+// A grandfather with a white beard smiles at his grandson, then both raise their hands in dua.
+const GrandpaDua: React.FC<P> = ({ frame, t }) => {
+  const dua = t > 0.45;
+  return (
+    <Room frame={frame}>
+      <Figure x={800} y={860} h={380} color="#5b7fa6" headwear="cap" />
+      <g transform="translate(800 537)"><path d="M-36 6 q0 40 36 46 q36 -6 36 -46 q-14 30 -36 26 q-22 4 -36 -26 z" fill="#f2f2f2" /><path d="M-14 0 q14 10 28 0" stroke="#8a3b3b" strokeWidth={4} fill="none" /></g>
+      {dua ? <g fill="#e9b98f"><ellipse cx={740} cy={640} rx={22} ry={34} /><ellipse cx={860} cy={640} rx={22} ry={34} /></g> : null}
+      <KidFigure x={1140} y={620} frame={frame} s={0.85} arm={dua ? -140 : 0} />
+      <Caption89 y={110} text={dua ? "чоң ата менен небере бирге дуба кылышат" : "ак чач — акыретке даярдан деген эскертүү"} size={50} />
+    </Room>
+  );
+};
+// A melon seller stacks and praises his melons; buyers cut one and smile at its sweetness; the seller looks puzzled.
+const MelonStall: React.FC<P> = ({ frame, t }) => {
+  const cut = t > 0.5;
+  return (
+    <g>
+      <rect width={1920} height={1080} fill="#f6e6c4" /><Sun x={1700} y={150} frame={frame} />
+      <path d="M520 360 L1400 360 L1460 440 L460 440 Z" fill="#c8443a" />{Array.from({ length: 8 }).map((_, i) => <rect key={i} x={480 + i * 120} y={440} width={60} height={30} fill="#fff" />)}
+      <rect x={540} y={700} width={840} height={180} fill="#8a6240" /><rect x={560} y={440} width={20} height={260} fill="#5a3a1a" /><rect x={1340} y={440} width={20} height={260} fill="#5a3a1a" />
+      {Array.from({ length: 9 }).map((_, i) => <g key={i}><ellipse cx={640 + (i % 5) * 150 + (i >= 5 ? 75 : 0)} cy={i >= 5 ? 590 : 650} rx={70} ry={52} fill="#e3c84a" /><path d={`M${600 + (i % 5) * 150 + (i >= 5 ? 75 : 0)} ${i >= 5 ? 570 : 630} q40 -16 80 0`} stroke="#c9a43a" strokeWidth={5} fill="none" /></g>)}
+      <rect y={880} width={1920} height={200} fill="#d9c49a" />
+      <Figure x={960} y={1000} h={300} color="#2a7f5a" headwear="cap" />
+      {cut ? <text x={1010} y={640} fontSize={90} fontWeight={800} fill="#1f3b57">?</text> : null}
+      <Figure x={1600} y={960} h={260} color="#7a6aa6" headwear="scarf" /><Figure x={1740} y={960} h={250} color="#a65b5b" />
+      {cut ? <g transform="translate(1670 760)"><path d="M-70 0 A70 70 0 0 0 70 0 Z" fill="#f1e08a" stroke="#c9a43a" strokeWidth={8} />{[0, 1, 2].map((i) => <Sparkle key={i} x={-40 + i * 40} y={-30 - Math.abs(Math.sin(frame / 5 + i)) * 20} s={0.6} />)}</g> : null}
+      <Caption89 y={130} text={cut ? "кардарлар даамын татты — сатуучу таткан эмес" : "отуз жыл сатат, мактайт…"} size={52} />
+    </g>
+  );
+};
+// A plug-in car charges overnight from a home socket: day → night → dawn, battery 20% → 100%.
+const CarCharge: React.FC<P> = ({ frame, t }) => {
+  const lv = 20 + 80 * easeInOut(Math.min(1, t * 1.1)), night = Math.sin(Math.min(1, t * 1.1) * Math.PI);
+  return (
+    <g>
+      <rect width={1920} height={1080} fill={SKY} /><rect width={1920} height={1080} fill={NIGHT} opacity={night * 0.9} />
+      {night > 0.4 ? <circle cx={1500} cy={200} r={60} fill="#f7f1c8" opacity={night} /> : null}
+      {night > 0.4 ? <Stars frame={frame} n={60} h={500} /> : null}
+      <rect x={1180} y={440} width={560} height={440} fill={WALL} /><path d="M1140 440 L1460 240 L1780 440 Z" fill={ROOF} />
+      <rect x={1300} y={720} width={60} height={80} rx={10} fill="#fff" stroke="#999" strokeWidth={4} />
+      <g transform="translate(700 820)">
+        <path d="M-360 0 L-340 -110 Q-300 -180 -180 -190 L160 -190 Q260 -180 320 -110 L360 -60 L360 0 Z" fill="#3a7bd5" />
+        <path d="M-260 -120 L-220 -170 L-20 -170 L-20 -120 Z M20 -120 L20 -170 L170 -170 L240 -120 Z" fill="#cfe6f5" />
+        <circle cx={-220} cy={0} r={56} fill="#222" /><circle cx={220} cy={0} r={56} fill="#222" />
+      </g>
+      <path d="M1060 760 C1150 860 1240 860 1330 780" stroke="#2a2a2a" strokeWidth={14} fill="none" />
+      <g transform="translate(700 470)">
+        <rect x={-110} y={-50} width={220} height={100} rx={16} fill="none" stroke="#fff" strokeWidth={10} /><rect x={110} y={-20} width={16} height={40} rx={4} fill="#fff" />
+        <rect x={-96} y={-36} width={192 * lv / 100} height={72} rx={8} fill={lv > 95 ? "#4caf50" : "#ffd34d"} />
+        <text x={0} y={-80} textAnchor="middle" fontSize={56} fontWeight={800} fill="#fff" stroke="#1f3b57" strokeWidth={4} paintOrder="stroke">{Math.round(lv)}%</text>
+      </g>
+      <rect y={880} width={1920} height={200} fill="#8a8f96" />
+      <Caption89 y={130} text="розеткага сайып, шашпай толтурсаң — 100%" color={night > 0.5 ? "#ffe08a" : "#1f3b57"} />
+    </g>
+  );
+};
+// Six cables around the heart light up one by one: Qur'an, dhikr, reflection, dua, fasting, charity.
+const HeartCables: React.FC<P> = ({ frame, t }) => {
+  const labels = ["Куран", "зикир", "тафаккур", "дуба", "орозо", "садака"];
+  const lit = Math.min(6, Math.floor(Math.min(1, t * 1.15) * 6.99));
+  return (
+    <g>
+      <rect width={1920} height={1080} fill="#1f2a44" />
+      {labels.map((lb, i) => { const [ex, ey] = [[330, 330], [270, 620], [360, 900], [1590, 330], [1650, 620], [1560, 900]][i], on = i < lit;
+        return (
+          <g key={i}>
+            <path d={`M960 600 Q${(960 + ex) / 2} ${ey + 60} ${ex} ${ey}`} stroke={on ? "#ffd34d" : "#4a5470"} strokeWidth={12} fill="none" strokeDasharray={on ? "30 16" : "none"} strokeDashoffset={-frame * 3} />
+            <rect x={ex - 120} y={ey - 44} width={240} height={88} rx={20} fill={on ? "#ffe08a" : "#2f3a58"} />
+            <text x={ex} y={ey + 16} textAnchor="middle" fontSize={42} fontWeight={800} fill={on ? "#1f3b57" : "#9aa7c0"}>{lb}</text>
+          </g>
+        ); })}
+      <HeartLamps x={960} y={660} s={1.5} n={Math.round(lit * 10 / 6)} frame={frame} fill="#c0392b" />
+      <Caption89 y={110} text="жүрөктүн заряддагычтары" color="#ffe08a" />
+    </g>
+  );
+};
+// In the schoolyard a boy bumps into Aizada and her books fall; she smiles and they pick them up together.
+const BookDrop: React.FC<P> = ({ frame, t }) => {
+  const fall = easeOut(Math.max(0, Math.min(1, (t - 0.15) * 4))), pick = t > 0.5;
+  return (
+    <g>
+      <rect width={1920} height={1080} fill="#e6f0f5" /><rect y={300} width={1920} height={420} fill="#e8d3b0" />
+      {[0, 1, 2, 3, 4].map((i) => <rect key={i} x={200 + i * 340} y={380} width={180} height={160} fill="#9ad1f0" stroke="#fff" strokeWidth={8} />)}
+      <Ground y={820} c="#c9c2b4" />
+      <KidFigure x={pick ? 820 : Kaz(Math.min(1, t * 3), 500, 760)} y={620} frame={frame} s={0.85} arm={pick ? -30 : 0} happy={pick} />
+      <KidFigure x={1100} y={620} frame={frame} s={0.85} girl arm={pick ? -30 : 0} />
+      {[0, 1, 2].map((i) => { const x0 = 1060 + i * 30, y0 = 690 - i * 26, x1 = 900 + i * 110, y1 = 880, x = x0 + (x1 - x0) * fall, y = y0 + (y1 - y0) * fall;
+        const up = pick ? easeOut(Math.min(1, (t - 0.5) * 3)) : 0;
+        return <rect key={i} x={x + (1060 - x) * up * 0.6} y={y - 180 * up} width={90} height={24} rx={4} fill={["#c8443a", "#2a7f5a", "#1f3b57"][i]} transform={`rotate(${(1 - up) * fall * (i - 1) * 25} ${x + 45} ${y})`} />; })}
+      <Caption89 y={130} text={pick ? "заряд толгондо — ачууланбайсың, кечиресиң" : "байкабай түртүп жиберди…"} size={52} />
+    </g>
+  );
+};
 
 const REGISTRY: Record<CutawayId, React.FC<P>> = {
   comet: Comet, iceberg: Iceberg, kidDua: KidDua, newPhone: NewPhone, carLadder: CarLadder, emptyHouse: EmptyHouse, phoneCall: PhoneCall,
@@ -2482,6 +3082,24 @@ const REGISTRY: Record<CutawayId, React.FC<P>> = {
   peaceValley: PeaceValley, azanDawn: AzanDawn, safeBridge: SafeBridge, mountainStorm: MountainStorm, sunEyesClosed: SunEyesClosed,
   beltFade: BeltFade, cosmicZoom: CosmicZoom, fruitBow: FruitBow, microscope: Microscope, antStar: AntStar,
   tasbih100: (p) => <Tasbih {...p} hundred />,
+  // 016 / 017
+  greasePan: GreasePan, signalPhone: SignalPhone, heartDrain: HeartDrain, heartFill: HeartFill, prayerMatNight: PrayerMatNight,
+  stoneHeart: StoneHeart, phoneUnplug: PhoneUnplug, calendar40: Calendar40, lettersPage: LettersPage, lionBush: LionBush,
+  helpBags: HelpBags, shadowChase: ShadowChase, toolsHeart: ToolsHeart, windTree: WindTree, fivePrayers: FivePrayers, gardenGate: GardenGate,
+  heartClouds: HeartClouds, twoPots: TwoPots, secretGood: SecretGood, fireClay: FireClay, medalHandshake: MedalHandshake,
+  benchFriend: BenchFriend, gradeClap: GradeClap, lockedHeart: LockedHeart, unlockHeart: (p) => <LockedHeart {...p} open />,
+  twoPages: TwoPages, eyeEar: EyeEar, grandpaDua: GrandpaDua, melonStall: MelonStall, carCharge: CarCharge, heartCables: HeartCables, bookDrop: BookDrop,
+  calendarStars: (p) => <Calendar40 {...p} stars cap="кырк күн: жаман сөз да, жаман көрүнүш да жок" />,
+  heartNur: (p) => <HeartLamp {...p} cap="ыйман — Аллахтан келген нур" />,
+  sleepDua: (p) => <SleepStars {...p} cap="уктаар алдында — кичинекей дуба" />,
+  kidDuaNear: (p) => <KidDua {...p} cap="«Мен жакынмын» — Аллах дубаны угат" />,
+  zikrFlower: (p) => <FlowerDew {...p} cap="ойлонуу да — зикир: «Субханаллах!»" />,
+  shareCoin: (p) => <CoinBox {...p} cap="аз болсо да — бөлүшөбүз" />,
+  lampChain: (p) => <LampRoad {...p} cap="бир жүрөктөн — миңдеген жүрөккө жарык" />,
+  azanNow: (p) => <AzanDawn {...p} cap="азан угулду — дароо намазга!" />,
+  greatCosmos: (p) => <CosmicZoom {...p} cap="Аллах ушунчалык улуу — Ага баш ийебиз" />,
+  leafCells: (p) => <Microscope {...p} cap="изилдегенибиздин баарын Аллах жараткан" />,
+  itikafNight: (p) => <NightMosque {...p} cap="итикаф — Аллахты гана эстөө" />,
 };
 
 export const Cutaway: React.FC<{ id: CutawayId; t: number; frame: number }> = ({ id, t, frame }) => {

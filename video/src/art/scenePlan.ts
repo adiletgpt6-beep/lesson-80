@@ -22,7 +22,13 @@ export type CutawayId =
   // lessons 014 / 015 (Studio VID-007 + VID-008)
   | "ninetyNine" | "windowsLight" | "cleanSlate" | "rainAll" | "nineSigns" | "hourglass" | "hourglassPath" | "lampRoad" | "rainRainbow"
   | "mareFoal" | "heartLamp" | "springWater" | "sevenEars" | "plantCycle" | "emptyHands" | "pureSpring" | "gardenTree" | "peaceValley"
-  | "azanDawn" | "safeBridge" | "mountainStorm" | "sunEyesClosed" | "beltFade" | "cosmicZoom" | "fruitBow" | "microscope" | "antStar" | "tasbih100";
+  | "azanDawn" | "safeBridge" | "mountainStorm" | "sunEyesClosed" | "beltFade" | "cosmicZoom" | "fruitBow" | "microscope" | "antStar" | "tasbih100"
+  // lessons 016 / 017 (Studio VID-009 + VID-010)
+  | "greasePan" | "signalPhone" | "heartDrain" | "heartFill" | "prayerMatNight" | "stoneHeart" | "phoneUnplug" | "calendar40" | "lettersPage"
+  | "lionBush" | "helpBags" | "shadowChase" | "toolsHeart" | "windTree" | "fivePrayers" | "gardenGate" | "heartClouds" | "twoPots" | "secretGood"
+  | "fireClay" | "medalHandshake" | "benchFriend" | "gradeClap" | "lockedHeart" | "unlockHeart" | "twoPages" | "eyeEar" | "grandpaDua"
+  | "melonStall" | "carCharge" | "heartCables" | "bookDrop" | "calendarStars" | "heartNur" | "sleepDua" | "kidDuaNear" | "zikrFlower"
+  | "shareCoin" | "lampChain" | "azanNow" | "greatCosmos" | "leafCells" | "itikafNight";
 
 export const visualCutaways: Record<string, CutawayId> = {
   "ch01-s01#1": "nature",
@@ -95,14 +101,17 @@ import dataR12 from "../timeline-R12.json";
 import dataR13 from "../timeline-R13.json";
 import dataR14 from "../timeline-R14.json";
 import dataR15 from "../timeline-R15.json";
+import dataR16 from "../timeline-R16.json";
+import dataR17 from "../timeline-R17.json";
 import { visual67, scene67, line67 } from "./scenePlan67";
 import { visual89, scene89, line89 } from "./scenePlan89";
 import { visual1011, scene1011, line1011 } from "./scenePlan1011";
 import { visual1213, scene1213, line1213 } from "./scenePlan1213";
 import { visual1415, scene1415, line1415 } from "./scenePlan1415";
+import { visual1617, scene1617, line1617 } from "./scenePlan1617";
 type B = { key: string; type: string; text: string };
 export const starBeats = new Set(
-  [data, dataR04, dataR05, dataR06, dataR07, dataR08, dataR09, dataR10, dataR11, dataR12, dataR13, dataR14, dataR15].flatMap((d) => (d as unknown as { scenes: { beats: B[] }[] }).scenes).flatMap((s) => s.beats)
+  [data, dataR04, dataR05, dataR06, dataR07, dataR08, dataR09, dataR10, dataR11, dataR12, dataR13, dataR14, dataR15, dataR16, dataR17].flatMap((d) => (d as unknown as { scenes: { beats: B[] }[] }).scenes).flatMap((s) => s.beats)
     .filter((b) => b.type === "visual" && /жылдыз/i.test(b.text) && /жан|жаркыра|жылт/i.test(b.text)).map((b) => b.key),
 );
 
@@ -126,3 +135,7 @@ Object.assign(lineCutaways, line1213);
 Object.assign(visualCutaways, visual1415);
 Object.assign(sceneCutaways, scene1415);
 Object.assign(lineCutaways, line1415);
+// lessons 016 / 017: production/lesson-016-017/cutaways.py
+Object.assign(visualCutaways, visual1617);
+Object.assign(sceneCutaways, scene1617);
+Object.assign(lineCutaways, line1617);
