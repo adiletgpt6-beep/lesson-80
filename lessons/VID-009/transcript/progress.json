@@ -1,0 +1,217 @@
+{
+ "source": {
+  "file": "source.mp4",
+  "size_bytes": 129528690,
+  "sha256": "e249049114202ada1e70795ba241ccfc9eca1e30b03527dd565ff829697932d4",
+  "duration_s": 4089.359093
+ },
+ "api": {
+  "model_id": "scribe_v2",
+  "language_code": "kir",
+  "timestamps_granularity": "word",
+  "tag_audio_events": true,
+  "diarize": false,
+  "paid_addons": "none (no keyterms, no entity detection)"
+ },
+ "chunk_seconds": 300.0,
+ "overlap_seconds": 14.0,
+ "planned_audio_seconds": 4271.359,
+ "chunks": [
+  {
+   "id": "c00",
+   "start": 0.0,
+   "end": 307.0,
+   "status": "done",
+   "audio_seconds": 307.0,
+   "words": 504,
+   "language_detected": "kir",
+   "language_probability": 1.0,
+   "response_headers": {
+    "character-cost": "94",
+    "fiat-cost-before-overages": "0.01709091"
+   }
+  },
+  {
+   "id": "c01",
+   "start": 293.0,
+   "end": 607.0,
+   "status": "done",
+   "audio_seconds": 314.0,
+   "words": 588,
+   "language_detected": "kir",
+   "language_probability": 1.0,
+   "response_headers": {
+    "character-cost": "96",
+    "fiat-cost-before-overages": "0.01745455"
+   }
+  },
+  {
+   "id": "c02",
+   "start": 593.0,
+   "end": 907.0,
+   "status": "done",
+   "audio_seconds": 314.0,
+   "words": 556,
+   "language_detected": "kir",
+   "language_probability": 1.0,
+   "response_headers": {
+    "character-cost": "96",
+    "fiat-cost-before-overages": "0.01745455"
+   }
+  },
+  {
+   "id": "c03",
+   "start": 893.0,
+   "end": 1207.0,
+   "status": "done",
+   "audio_seconds": 314.0,
+   "words": 502,
+   "language_detected": "kir",
+   "language_probability": 1.0,
+   "response_headers": {
+    "character-cost": "96",
+    "fiat-cost-before-overages": "0.01745455"
+   }
+  },
+  {
+   "id": "c04",
+   "start": 1193.0,
+   "end": 1507.0,
+   "status": "done",
+   "audio_seconds": 314.0,
+   "words": 506,
+   "language_detected": "kir",
+   "language_probability": 1.0,
+   "response_headers": {
+    "character-cost": "96",
+    "fiat-cost-before-overages": "0.01745455"
+   }
+  },
+  {
+   "id": "c05",
+   "start": 1493.0,
+   "end": 1807.0,
+   "status": "done",
+   "audio_seconds": 314.0,
+   "words": 635,
+   "language_detected": "kir",
+   "language_probability": 1.0,
+   "response_headers": {
+    "character-cost": "96",
+    "fiat-cost-before-overages": "0.01745455"
+   }
+  },
+  {
+   "id": "c06",
+   "start": 1793.0,
+   "end": 2107.0,
+   "status": "done",
+   "audio_seconds": 314.0,
+   "words": 647,
+   "language_detected": "kir",
+   "language_probability": 1.0,
+   "response_headers": {
+    "character-cost": "96",
+    "fiat-cost-before-overages": "0.01745455"
+   }
+  },
+  {
+   "id": "c07",
+   "start": 2093.0,
+   "end": 2407.0,
+   "status": "done",
+   "audio_seconds": 314.0,
+   "words": 575,
+   "language_detected": "kir",
+   "language_probability": 1.0,
+   "response_headers": {
+    "character-cost": "96",
+    "fiat-cost-before-overages": "0.01745455"
+   }
+  },
+  {
+   "id": "c08",
+   "start": 2393.0,
+   "end": 2707.0,
+   "status": "done",
+   "audio_seconds": 314.0,
+   "words": 614,
+   "language_detected": "kir",
+   "language_probability": 1.0,
+   "response_headers": {
+    "character-cost": "96",
+    "fiat-cost-before-overages": "0.01745455"
+   }
+  },
+  {
+   "id": "c09",
+   "start": 2693.0,
+   "end": 3007.0,
+   "status": "done",
+   "audio_seconds": 314.0,
+   "words": 585,
+   "language_detected": "kir",
+   "language_probability": 1.0,
+   "response_headers": {
+    "character-cost": "96",
+    "fiat-cost-before-overages": "0.01745455"
+   }
+  },
+  {
+   "id": "c10",
+   "start": 2993.0,
+   "end": 3307.0,
+   "status": "done",
+   "audio_seconds": 314.0,
+   "words": 548,
+   "language_detected": "kir",
+   "language_probability": 1.0,
+   "response_headers": {
+    "character-cost": "96",
+    "fiat-cost-before-overages": "0.01745455"
+   }
+  },
+  {
+   "id": "c11",
+   "start": 3293.0,
+   "end": 3607.0,
+   "status": "done",
+   "audio_seconds": 314.0,
+   "words": 476,
+   "language_detected": "kir",
+   "language_probability": 1.0,
+   "response_headers": {
+    "character-cost": "96",
+    "fiat-cost-before-overages": "0.01745455"
+   }
+  },
+  {
+   "id": "c12",
+   "start": 3593.0,
+   "end": 3907.0,
+   "status": "done",
+   "audio_seconds": 314.0,
+   "words": 546,
+   "language_detected": "kir",
+   "language_probability": 1.0,
+   "response_headers": {
+    "character-cost": "96",
+    "fiat-cost-before-overages": "0.01745455"
+   }
+  },
+  {
+   "id": "c13",
+   "start": 3893.0,
+   "end": 4089.359,
+   "status": "done",
+   "audio_seconds": 196.359,
+   "words": 345,
+   "language_detected": "kir",
+   "language_probability": 1.0,
+   "response_headers": {
+    "character-cost": "60",
+    "fiat-cost-before-overages": "0.01090909"
+   }
+  }
+ ]
+}
