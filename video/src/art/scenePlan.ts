@@ -101,6 +101,8 @@ import dataR12 from "../timeline-R12.json";
 import dataR13 from "../timeline-R13.json";
 import dataR14 from "../timeline-R14.json";
 import dataR15 from "../timeline-R15.json";
+import dataR16 from "../timeline-R16.json";
+import dataR17 from "../timeline-R17.json";
 import { visual67, scene67, line67 } from "./scenePlan67";
 import { visual89, scene89, line89 } from "./scenePlan89";
 import { visual1011, scene1011, line1011 } from "./scenePlan1011";
@@ -109,7 +111,7 @@ import { visual1415, scene1415, line1415 } from "./scenePlan1415";
 import { visual1617, scene1617, line1617 } from "./scenePlan1617";
 type B = { key: string; type: string; text: string };
 export const starBeats = new Set(
-  [data, dataR04, dataR05, dataR06, dataR07, dataR08, dataR09, dataR10, dataR11, dataR12, dataR13, dataR14, dataR15].flatMap((d) => (d as unknown as { scenes: { beats: B[] }[] }).scenes).flatMap((s) => s.beats)
+  [data, dataR04, dataR05, dataR06, dataR07, dataR08, dataR09, dataR10, dataR11, dataR12, dataR13, dataR14, dataR15, dataR16, dataR17].flatMap((d) => (d as unknown as { scenes: { beats: B[] }[] }).scenes).flatMap((s) => s.beats)
     .filter((b) => b.type === "visual" && /жылдыз/i.test(b.text) && /жан|жаркыра|жылт/i.test(b.text)).map((b) => b.key),
 );
 

@@ -11,6 +11,8 @@ import dataR12 from "./timeline-R12.json";
 import dataR13 from "./timeline-R13.json";
 import dataR14 from "./timeline-R14.json";
 import dataR15 from "./timeline-R15.json";
+import dataR16 from "./timeline-R16.json";
+import dataR17 from "./timeline-R17.json";
 
 export type BeatType = "line" | "pause" | "visual" | "title" | "cover";
 export type Speaker = "ustaz" | "bektur" | "aizada" | "both_children";
@@ -76,4 +78,6 @@ export const timelines: Record<string, Timeline> = {
   R13: dataR13 as unknown as Timeline, // lesson 013 (Studio VID-006, part 2)
   R14: dataR14 as unknown as Timeline, // lesson 014 (Studio VID-007 + VID-008 Q&A, part 1)
   R15: dataR15 as unknown as Timeline, // lesson 015 (Studio VID-007 + VID-008 Q&A, part 2)
+  R16: dataR16 as unknown as Timeline, // lesson 016 (Studio VID-009 + VID-010 Q&A, part 1)
+  R17: dataR17 as unknown as Timeline, // lesson 017 (Studio VID-009 + VID-010 Q&A, part 2)
 };

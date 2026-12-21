@@ -2,7 +2,7 @@
 """Build the private watch page (Claude Artifact) of a finished lesson: the release MP4 is cut into 960×540 parts of
 100 s (each < 15 MB) played back-to-back; chapters jump; title/description have copy buttons; download buttons point
 to the GitHub release. The page is published outside the repository (Artifact tool).
-    python3 production/lesson-014-015/watch_page.py N MP4 PACKAGE_DIR OUT_DIR
+    python3 production/lesson-016-017/watch_page.py N MP4 PACKAGE_DIR OUT_DIR
 """
 import html, json, subprocess, sys
 from pathlib import Path
