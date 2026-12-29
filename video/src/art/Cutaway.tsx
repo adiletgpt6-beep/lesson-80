@@ -2077,8 +2077,8 @@ const WindowsLight: React.FC<P> = ({ frame, t }) => {
   );
 };
 // A stain on the board is wiped clean by the eraser — again and again.
-const CleanSlate: React.FC<P & { cap?: string }> = ({ frame, t, cap = "«Йа Гаффар!» — тап-таза кечирилет" }) => {
-  const cyc = (t * 3) % 1, wipe = Math.max(0, Math.min(1, (cyc - 0.35) / 0.5));
+const CleanSlate: React.FC<P & { cap?: string }> = ({ frame, t, cap }) => {
+  const cyc = cap ? Math.min(1, t * 1.5) : (t * 3) % 1, wipe = Math.max(0, Math.min(1, (cyc - 0.35) / 0.5));
   return (
     <g>
       <rect width={1920} height={1080} fill="#e9dcc4" />
@@ -2086,7 +2086,7 @@ const CleanSlate: React.FC<P & { cap?: string }> = ({ frame, t, cap = "«Йа Г
       <clipPath id="cs-clip"><rect x={300 + 1320 * wipe} y={240} width={1400} height={660} /></clipPath>
       <g clipPath="url(#cs-clip)"><path d="M700 480 q80 -90 160 0 t160 0 t160 0 M760 640 q120 60 240 -10" stroke="#f3e7d3" strokeWidth={18} fill="none" strokeLinecap="round" /><circle cx={1180} cy={560} r={40} fill="#f3e7d3" opacity={0.7} /></g>
       <g transform={`translate(${300 + 1320 * wipe} ${560 + Math.sin(frame / 3) * 30 * (wipe > 0 && wipe < 1 ? 1 : 0)})`}><rect x={-70} y={-50} width={140} height={100} rx={14} fill="#c0392b" /><rect x={-70} y={10} width={140} height={40} rx={10} fill="#f3e7d3" /></g>
-      <Caption89 y={130} text={cap} />
+      <Caption89 y={130} text={cap ?? "«Йа Гаффар!» — тап-таза кечирилет"} />
     </g>
   );
 };
@@ -3262,7 +3262,7 @@ const RootsToStars: React.FC<P> = ({ frame, t }) => { const dy = Kaz(cl(t * 1.25
     <path d="M960 2170 C940 2400 800 2480 640 2620 M960 2170 C980 2420 1140 2500 1330 2620 M960 2170 V2760 M880 2420 q-90 20 -150 -10 M1060 2450 q100 0 150 -60" stroke="#c9a06a" strokeWidth={22} fill="none" strokeLinecap="round" />
     {[[420, 2560], [1560, 2480], [700, 2850], [1280, 2880]].map(([x, y], i) => <g key={i}>{i % 2 ? <path d={`M${x - 90} ${y} q30 ${-34 + Math.sin(frame / 6) * 14} 60 0 t60 0 t60 0`} stroke="#e8907a" strokeWidth={26} fill="none" strokeLinecap="round" /> : <Ant x={x} y={y} frame={frame} s={1.1} />}</g>)}
     {Array.from({ length: 14 }).map((_, i) => <g key={i} transform={`translate(${120 + i * 130} ${2960 + (i % 3) * 60 + Math.sin(frame / 10 + i) * 8})`}><rect x={-20} y={-10} width={40} height={20} rx={10} fill={["#8fd18a", "#f2b32a", "#9ad1f0"][i % 3]} /></g>)}
-    <g transform={`translate(0 ${-dy})`}><Caption89 y={150} text={t < 0.4 ? "жер астындагы кичинекей жандыкты да…" : t > 0.75 ? "…эң чоң жылдызды да бирдей көрөт" : ""} color="#ffe08a" /></g>
+    <g transform={`translate(0 ${-dy})`}>{t < 0.4 || t > 0.75 ? <rect x={260} y={84} width={1400} height={100} rx={26} fill="#14243c" opacity={0.72} /> : null}<Caption89 y={150} text={t < 0.4 ? "жер астындагы кичинекей жандыкты да…" : t > 0.75 ? "…эң чоң жылдызды да бирдей көрөт" : ""} color="#ffe08a" /></g>
   </g>
 ); };
 const Carpet: React.FC<P> = ({ frame, t }) => { const f = cl(t * 2.4 - 0.9), sx = Math.abs(Math.cos(f * Math.PI)), front = f > 0.5; return (
@@ -3313,10 +3313,10 @@ const Puppy: React.FC<P> = ({ frame, t }) => { const run = t > 0.45, k = easeInO
     </g><Caption89 y={150} text={run ? "жакшылыкты унутпайт!" : "бир жолу тойгузуп койсоң…"} />
   </g>
 ); };
-const Blessings: React.FC<P> = ({ frame, t }) => { const w = ["көз", "кулак", "дем", "суу", "нан", "ата-эне", "дос", "күн", "ай", "уйку", "үй", "акыл", "жүрөк", "тил", "кол", "бут", "жамгыр", "алма", "күлкү", "ыйман", "аба", "жаз", "гүл", "куш", "кар", "сүт", "бал", "от", "жер", "деңиз", "оюн", "китеп", "саламаттык", "тынчтык", "убакыт"]; return (
+const Blessings: React.FC<P> = ({ frame, t }) => { const w = ["көз", "кулак", "дем", "суу", "нан", "ата-эне", "дос", "күн", "ай", "уйку", "үй", "акыл", "жүрөк", "тил", "кол", "бут", "жамгыр", "алма", "күлкү", "ыйман", "аба", "жаз", "гүл", "куш", "кар", "сүт", "бал", "от", "жер", "деңиз", "оюн", "китеп", "билим", "тынчтык", "убакыт"]; return (
   <g>
     <rect width={1920} height={1080} fill="#1f4a3a" /><rect x={20} y={20} width={1880} height={1040} fill="none" stroke="#a5742f" strokeWidth={24} />
-    {w.map((s, i) => { const k = easeOut(cl(t * 2.2 - i * 0.045)); return <text key={i} x={200 + (i % 6) * 305 + (Math.floor(i / 6) % 2) * 30} y={320 + Math.floor(i / 6) * 135 + Math.sin(frame / 16 + i) * 4} textAnchor="middle" fontSize={s.length > 8 ? 42 : 58} fontWeight={700} fill={["#fff", "#ffe08a", "#bfe8c8", "#ffd3e0", "#bfe3f7"][i % 5]} opacity={k}>{s}</text>; })}
+    {w.map((s, i) => { const k = easeOut(cl(t * 2.2 - i * 0.045)); return <text key={i} x={260 + (i % 6) * 272 + (Math.floor(i / 6) % 2) * 30} y={300 + Math.floor(i / 6) * 104 + Math.sin(frame / 16 + i) * 4} textAnchor="middle" fontSize={s.length > 8 ? 42 : 58} fontWeight={700} fill={["#fff", "#ffe08a", "#bfe8c8", "#ffd3e0", "#bfe3f7"][i % 5]} opacity={k}>{s}</text>; })}
     <Caption89 y={170} text={t < 0.8 ? "Аллахтын жакшылыктарын санайлы…" : "…санап бүтө албайбыз!"} color="#ffe08a" />
   </g>
 ); };
@@ -3350,10 +3350,10 @@ const LightLaps: React.FC<P> = ({ frame, t }) => { const laps = Math.min(7.5, t 
 const ShipStars: React.FC<P> = ({ frame, t }) => (
   <g>
     <rect width={1920} height={1080} fill="#0b1330" />{Array.from({ length: 70 }).map((_, i) => { const x = 1920 - ((i * 271 + frame * (2 + (i % 4) * 2)) % 2000), y = (i * 173) % 1080; return <circle key={i} cx={x} cy={y} r={2 + (i % 3)} fill="#fff" opacity={0.7} />; })}
-    <Sparkle x={1640} y={330} s={2.6 + 0.3 * Math.sin(frame / 7)} c="#ffe08a" /><Label x={1640} y={470} t="эң жакын жылдыз" s={44} c="#ffe08a" />
+    <Sparkle x={1640} y={330} s={2.6 + 0.3 * Math.sin(frame / 7)} c="#ffe08a" /><Label x={1550} y={470} t="эң жакын жылдыз" s={44} c="#ffe08a" />
     <path d="M560 660 L1560 350" stroke="#9fb2d8" strokeWidth={5} strokeDasharray="16 20" />
     <g transform={`translate(${Kaz(t, 420, 680)} ${Kaz(t, 710, 630)}) rotate(-17)`}><path d={`M-170 0 L${-260 - 30 * Math.abs(Math.sin(frame / 2))} -14 L-260 14 Z`} fill="#ff9a3a" /><path d="M-170 -50 L60 -50 Q160 -40 190 0 Q160 40 60 50 L-170 50 Z" fill="#e8eef5" /><circle cx={50} r={24} fill="#5a8fc8" stroke="#8a97a8" strokeWidth={8} /><path d="M-170 -50 L-210 -100 L-90 -50 Z M-170 50 L-210 100 L-90 50 Z" fill="#c8443a" /></g>
-    <Caption89 y={150} text="жарык менен да — төрт жылдан ашык жол" color="#ffe08a" /><Label x={960} y={980} t="ар бир жылдыз — өзүнчө бир күн сыяктуу" s={50} c="#cfd8ef" o={cl(t * 3 - 1.2)} />
+    <Caption89 y={150} text="жарык менен да — төрт жылдан ашык жол" color="#ffe08a" /><Label x={1000} y={830} t="ар бир жылдыз — өзүнчө бир күн сыяктуу" s={50} c="#cfd8ef" o={cl(t * 3 - 1.2)} />
   </g>
 );
 const TelescopeKid: React.FC<P> = ({ frame }) => (
@@ -3448,10 +3448,10 @@ const DroughtRain: React.FC<P> = ({ frame, t }) => { const k = easeInOut(cl(t * 
 ); };
 const AnimalJobs: React.FC<P> = ({ frame, t }) => (
   <g>
-    <rect width={1920} height={1080} fill={SKY} /><Sun x={250} y={180} frame={frame} /><Hills y={660} /><rect y={800} width={1920} height={280} fill="#7a5230" /><rect y={790} width={1920} height={24} fill={GRASS_DARK} />
-    <path d={`M200 940 q60 ${-60 + Math.sin(frame / 6) * 24} 120 0 t120 0 t120 0`} stroke="#e8907a" strokeWidth={36} fill="none" strokeLinecap="round" /><Label x={390} y={1040} t="топуракты жумшартат" s={42} c="#fff" />
+    <rect width={1920} height={1080} fill={SKY} /><Sun x={250} y={180} frame={frame} /><g transform="translate(0 -130)"><Hills y={660} /><rect y={800} width={1920} height={430} fill="#7a5230" /><rect y={790} width={1920} height={24} fill={GRASS_DARK} />
+    <path d={`M200 910 q60 ${-60 + Math.sin(frame / 6) * 24} 120 0 t120 0 t120 0`} stroke="#e8907a" strokeWidth={36} fill="none" strokeLinecap="round" /><Label x={390} y={1000} t="топуракты жумшартат" s={42} c="#fff" />
     <Flower x={1000} y={800} s={2} /><Flower x={1120} y={800} s={1.6} c="#8a6fd0" /><Bee x={960 + Math.sin(frame / 18) * 120} y={470 + Math.cos(frame / 12) * 30} s={1.2} frame={frame} /><Label x={1060} y={900} t="гүлдү чаңдаштырат" s={42} c="#fff" />
-    <Tree x={1640} y={810} s={2.2} frame={frame} /><g transform={`translate(${Kaz((t * 2) % 1, 1300, 1560)} ${420 + Math.sin(frame / 7) * 14})`}><ellipse rx={56} ry={30} fill="#c8743a" /><circle cx={50} cy={-18} r={24} fill="#c8743a" /><path d="M70 -20 l26 6 l-26 8 Z" fill="#e0a21b" /><circle cx={98} cy={-10} r={8} fill="#5a3a1a" /><path d={`M0 -6 q-30 ${-60 - Math.sin(frame / 3) * 26} -60 -30`} fill="#a85a2a" /><circle cx={56} cy={-24} r={5} fill="#111" /></g><Label x={1620} y={900} t="үрөн ташыйт" s={42} c="#fff" />
+    <Tree x={1640} y={810} s={2.2} frame={frame} /><g transform={`translate(${Kaz((t * 2) % 1, 1300, 1560)} ${420 + Math.sin(frame / 7) * 14})`}><ellipse rx={56} ry={30} fill="#c8743a" /><circle cx={50} cy={-18} r={24} fill="#c8743a" /><path d="M70 -20 l26 6 l-26 8 Z" fill="#e0a21b" /><circle cx={98} cy={-10} r={8} fill="#5a3a1a" /><path d={`M0 -6 q-30 ${-60 - Math.sin(frame / 3) * 26} -60 -30`} fill="#a85a2a" /><circle cx={56} cy={-24} r={5} fill="#111" /></g><Label x={1620} y={900} t="үрөн ташыйт" s={42} c="#fff" /></g>
     <Caption89 y={150} text="ар биринин өз милдети бар" />
   </g>
 );
@@ -3513,8 +3513,8 @@ const Dandelion: React.FC<P> = ({ frame, t }) => (
 const GreenDoors: React.FC<P> = ({ frame, t }) => (
   <g>
     <rect width={1920} height={1080} fill="#f7efdc" /><rect y={960} width={1920} height={120} fill="#c9a77a" />
-    {Array.from({ length: 13 }).map((_, i) => { const row = Math.floor(i / 7), x = 170 + (i % 7) * 262 + (row ? 0 : 0), y = 560 + row * 400; return <DoorShape key={i} x={x} y={y} w={150} h={270} c="#4e9a46" open={easeOut(cl(t * 2.6 - i * 0.12))} />; })}
-    <DoorShape x={1742} y={960} w={150} h={270} c="#c8443a" open={0} /><path d="M1700 800 l84 84 M1784 800 l-84 84" stroke="#fff" strokeWidth={14} opacity={0.7 + 0.3 * Math.sin(frame / 8)} />
+    {Array.from({ length: 13 }).map((_, i) => { const row = Math.floor(i / 7), x = 216 + (i % 7) * 248, y = 560 + row * 400; return <DoorShape key={i} x={x} y={y} w={150} h={270} c="#4e9a46" open={easeOut(cl(t * 2.6 - i * 0.12))} />; })}
+    <DoorShape x={1704} y={960} w={150} h={270} c="#c8443a" open={0} /><path d="M1662 800 l84 84 M1746 800 l-84 84" stroke="#fff" strokeWidth={14} opacity={0.7 + 0.3 * Math.sin(frame / 8)} />
     <Caption89 y={150} text="адалдын эшиктери — көп, арамдыкы — аз" />
   </g>
 );
