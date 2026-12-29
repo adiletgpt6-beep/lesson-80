@@ -1,0 +1,145 @@
+{
+ "id": "r12",
+ "title_ky": "Байлыктын Ээси",
+ "planned_seconds": 110,
+ "source_ideas": [
+  "S70",
+  "S71",
+  "S72"
+ ],
+ "scenes": [
+  {
+   "id": "r12-s01",
+   "title_ky": "Бүт мүлк — Аллахтыкы",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "МАЛИКУЛЬ-МУЛЬК — бүт мүлктүн ЭЭСИ",
+    "АЛЬ-ГАНИЙ — БАЙ, муктаж эмес",
+    "АЛЬ-МУГНИЙ — жетиштүү КЫЛУУЧУ"
+   ],
+   "animation": [
+    "Доскага үй, тоо, алтын, мал тартылат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Маликуль-мульк — бардык мүлктүн, бийликтин Ээси. Зуль-жалали валь-икрам — улуулуктун, сый-урматтын Ээси.",
+     "source": [
+      "S70 00:36:07–00:36:39"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Менин велосипедим да Аллахтыкыбы?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ооба. Аллах аны сага убактылуу берген. Ошон үчүн аны сакта жана досторуң менен бөлүш.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Макул, иним сураса, ага да тептирем.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аль-Муксит — адилеттүү бөлүштүрүүчү. Аль-Жами — баарын бир жерге чогултуучу.",
+     "source": [
+      "S71 00:36:39–00:36:57"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аль-Ганий — бай, эч кимге муктаж эмес. Аль-Мугний — каалаганын бай, жетиштүү кылуучу.",
+     "source": [
+      "S72 00:36:57–00:37:35"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аль-Мани — кээде тосуп, бербей коюучу.",
+     "source": [
+      "S72 00:36:57–00:37:35"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Эмне үчүн бербей коёт?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кичинекей иниң бычакты сурап ыйласа, бересиңби?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Жок! Колун кесип алат.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мына ошондой. Аллах бизге зыян болчу нерсени кээде тосуп коёт. Биз анын себебин кийин гана түшүнөбүз.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Мен бир жолу автобустан кечигип, капа болгом. Анан ошол автобус жолдо бузулуп калыптыр!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мына, Бектур. Ошон үчүн бербесе да, берсе да — «Альхамдулиллах».",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    }
+   ]
+  }
+ ]
+}

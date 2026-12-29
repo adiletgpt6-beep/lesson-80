@@ -1,0 +1,270 @@
+{
+ "id": "q19",
+ "title_ky": "Жыйынтык жана дуба",
+ "planned_seconds": 160,
+ "source_ideas": [
+  "S04",
+  "S01"
+ ],
+ "scenes": [
+  {
+   "id": "q19-s01",
+   "title_ky": "Кайсы ачкыч туура келет?",
+   "setting": "класс, доска",
+   "camera": "доска ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "жолум тосулду → ?",
+    "ырыскы керек → ?",
+    "жаңылдым → ?"
+   ],
+   "animation": [
+    "Устаз суроолорду берет, балдар кол көтөрөт"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Эми оюн! Мен абалды айтам, силер ылайыктуу ысымды табасыңар. Экрандын алдындагылар да кошулгула!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Биринчиси: ишим жүрбөй, жолум тосулуп калды. Кандай кайрылам?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "pause",
+     "seconds": 3.0,
+     "reason": "балдар ойлонот"
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Йа Фаттах!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Туура! Экинчиси: үй-бүлөмө адал ырыскы керек.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "pause",
+     "seconds": 3.0,
+     "reason": "балдар ойлонот"
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Йа Раззак!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Туура! Үчүнчүсү: мен ката кетирип, өкүнүп турам.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "pause",
+     "seconds": 3.0,
+     "reason": "балдар ойлонот"
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Йа Гаффар!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азаматсыңар!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    }
+   ]
+  },
+  {
+   "id": "q19-s02",
+   "title_ky": "Үй тапшырма",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "1) адамга РАХМАТ айт",
+    "2) уктаар алдында 3 ЖАКШЫЛЫКТЫ сана",
+    "3) бир ысымды тандап, ДУБА кыл"
+   ],
+   "animation": [
+    "Доскага үч тапшырма жазылат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бүгүн көп нерсе үйрөндүк. Аллах — жоктон бар кылуучу. Ал ырыскы берет, жол ачат, кайра-кайра кечирет, эң акырын үндү да угат.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ал — ушунчалык улуу. Ошол эле учурда сенин дубаңды угуп турат.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Эстегиле: Аллахтын эң көркөм ысымдары бар, Ага ошолор менен дуба кылабыз.",
+     "source": [
+      "S01 00:00:18–00:01:34"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Үйгө үч тапшырма. Биринчиси: бүгүн бир адамга чын жүрөктөн рахмат айт.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Экинчиси: уктаар алдында Аллах берген үч жакшылыкты сана.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Үчүнчүсү: бүгүнкү ысымдардын бирин танда да, ошол ысым менен дуба кыл.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Мен «Йа Фаттах» деп дуба кылам!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Мен «Йа Шакур» деп шүгүр кылам!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    }
+   ]
+  },
+  {
+   "id": "q19-s03",
+   "title_ky": "Дуба",
+   "setting": "бөлмө: терезе, жарык",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "ДУБА ✦"
+   ],
+   "animation": [
+    "Устаз менен балдар кол жайышат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кана, колубузду жайып, дуба кылалы.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Йа Раззак, бизге адал ырыскы бер. Йа Фаттах, бизге жакшылыктын жолдорун ач. Йа Гаффар, каталарыбызды кечир.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Йа Аллах, Сен — аль-Азимсиң. Бизди Сени тааныган, Сага шүгүр кылган кулдарыңдан кыл. Аамийн!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Аамийн!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "visual",
+     "seconds": 3.0,
+     "description": "Терезеден жылуу жарык түшөт, балдар колдорун беттерине тийгизет"
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кийинки сабакта калган ысымдарды үйрөнөбүз: эң берешен, эң даанышман жана өтө сабырдуу Раббибиз жөнүндө. Ассалому алейкум ва рахматуллах!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Ваалейкум ассалам, устаз!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    }
+   ]
+  }
+ ]
+}
