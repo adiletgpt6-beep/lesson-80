@@ -23,6 +23,8 @@ export type CutawayId =
   | "ninetyNine" | "windowsLight" | "cleanSlate" | "rainAll" | "nineSigns" | "hourglass" | "hourglassPath" | "lampRoad" | "rainRainbow"
   | "mareFoal" | "heartLamp" | "springWater" | "sevenEars" | "plantCycle" | "emptyHands" | "pureSpring" | "gardenTree" | "peaceValley"
   | "azanDawn" | "safeBridge" | "mountainStorm" | "sunEyesClosed" | "beltFade" | "cosmicZoom" | "fruitBow" | "microscope" | "antStar" | "tasbih100"
+  // lessons 018 / 019 (Studio VID-011 + VID-012)
+  | "namesBook" | "keyDoors" | "nightVillage" | "mountKids" | "flyWing" | "manyFaces" | "fingerprints" | "giftBox" | "nestFeed" | "zamzam" | "rockRoad" | "antHill" | "rootsToStars" | "carpet" | "breathCalm" | "tenFlowers" | "hugMom" | "puppy" | "blessings" | "dawnMat" | "sunMoonPath" | "lightLaps" | "shipStars" | "telescopeKid" | "ringDesert" | "hillStars" | "manyWindows" | "starScales" | "sandWriting" | "wellRuma" | "duaBirds" | "droughtRain" | "animalJobs" | "antsTeam" | "springField" | "fireGarden" | "sunEnergy" | "treeSeasons" | "dandelion" | "greenDoors" | "taifDawn" | "climb" | "cubeTower" | "appleYears" | "appleGrow" | "namesBook2" | "slateAfuw" | "springBarr" | "gateWide" | "lampHadi" | "duaLatif" | "duaEnd18" | "duaEnd19" | "rainbowQadir"
   // lessons 016 / 017 (Studio VID-009 + VID-010)
   | "greasePan" | "signalPhone" | "heartDrain" | "heartFill" | "prayerMatNight" | "stoneHeart" | "phoneUnplug" | "calendar40" | "lettersPage"
   | "lionBush" | "helpBags" | "shadowChase" | "toolsHeart" | "windTree" | "fivePrayers" | "gardenGate" | "heartClouds" | "twoPots" | "secretGood"
@@ -103,15 +105,18 @@ import dataR14 from "../timeline-R14.json";
 import dataR15 from "../timeline-R15.json";
 import dataR16 from "../timeline-R16.json";
 import dataR17 from "../timeline-R17.json";
+import dataR18 from "../timeline-R18.json";
+import dataR19 from "../timeline-R19.json";
 import { visual67, scene67, line67 } from "./scenePlan67";
 import { visual89, scene89, line89 } from "./scenePlan89";
 import { visual1011, scene1011, line1011 } from "./scenePlan1011";
 import { visual1213, scene1213, line1213 } from "./scenePlan1213";
 import { visual1415, scene1415, line1415 } from "./scenePlan1415";
 import { visual1617, scene1617, line1617 } from "./scenePlan1617";
+import { visual1819, scene1819, line1819 } from "./scenePlan1819";
 type B = { key: string; type: string; text: string };
 export const starBeats = new Set(
-  [data, dataR04, dataR05, dataR06, dataR07, dataR08, dataR09, dataR10, dataR11, dataR12, dataR13, dataR14, dataR15, dataR16, dataR17].flatMap((d) => (d as unknown as { scenes: { beats: B[] }[] }).scenes).flatMap((s) => s.beats)
+  [data, dataR04, dataR05, dataR06, dataR07, dataR08, dataR09, dataR10, dataR11, dataR12, dataR13, dataR14, dataR15, dataR16, dataR17, dataR18, dataR19].flatMap((d) => (d as unknown as { scenes: { beats: B[] }[] }).scenes).flatMap((s) => s.beats)
     .filter((b) => b.type === "visual" && /жылдыз/i.test(b.text) && /жан|жаркыра|жылт/i.test(b.text)).map((b) => b.key),
 );
 
@@ -139,3 +144,7 @@ Object.assign(lineCutaways, line1415);
 Object.assign(visualCutaways, visual1617);
 Object.assign(sceneCutaways, scene1617);
 Object.assign(lineCutaways, line1617);
+// lessons 018 / 019: production/lesson-018-019/cutaways.py
+Object.assign(visualCutaways, visual1819);
+Object.assign(sceneCutaways, scene1819);
+Object.assign(lineCutaways, line1819);

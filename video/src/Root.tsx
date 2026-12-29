@@ -17,7 +17,7 @@ export const RemotionRoot: React.FC = () => (
         width={timeline.width} height={timeline.height} defaultProps={{ chapter: c.id }} />
     ))}
     {/* New lessons 004 / 005 (production ids R04 / R05), split from the one-hour lesson 003. */}
-    {(["R04", "R05", "R06", "R07", "R08", "R09", "R10", "R11", "R12", "R13", "R14", "R15", "R16", "R17"] as const).map((L) => {
+    {(["R04", "R05", "R06", "R07", "R08", "R09", "R10", "R11", "R12", "R13", "R14", "R15", "R16", "R17", "R18", "R19"] as const).map((L) => {
       const t = timelines[L];
       const n = String(t.lesson?.number ?? 0).padStart(3, "0");
       return (
@@ -34,7 +34,7 @@ export const RemotionRoot: React.FC = () => (
         </React.Fragment>
       );
     })}
-    <Composition id="QA-CutawaySheet1617" component={CutawaySheet} durationInFrames={SHEET_IDS.length * 3} fps={30}
+    <Composition id="QA-CutawaySheet1819" component={CutawaySheet} durationInFrames={SHEET_IDS.length * 3} fps={30}
       width={1920} height={1080} defaultProps={{}} />
     <Composition id="QA-BoardSheet" component={BoardSheet} durationInFrames={BOARD_SCENES.length} fps={timeline.fps}
       width={timeline.width} height={timeline.height} defaultProps={{}} />
