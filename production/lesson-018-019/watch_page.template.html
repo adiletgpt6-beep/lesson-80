@@ -24,7 +24,7 @@ ol button { width:100%; text-align:left; background:none; border:0; border-radiu
 ol button:hover, ol button.on { background:var(--chip); }
 ol button:focus-visible, .btn:focus-visible { outline:2px solid var(--gold); outline-offset:2px; }
 ol time { color:var(--muted); font-variant-numeric:tabular-nums; }
-.copy { display:grid; gap:8px; }
+.copy { display:grid; gap:8px; align-content:start; }
 .copy pre { white-space:pre-wrap; word-break:break-word; margin:0; background:var(--chip); border-radius:8px; padding:10px; font:13px/1.5 var(--body); max-height:240px; overflow:auto; }
 .row { display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between; }
 .btn { font:600 13px var(--body); border:1px solid var(--green); color:var(--green); background:transparent; border-radius:999px; padding:6px 14px; cursor:pointer; text-decoration:none; display:inline-block; }
@@ -47,7 +47,10 @@ ol time { color:var(--muted); font-variant-numeric:tabular-nums; }
 const v=document.getElementById("v"),nowEl=document.getElementById("now"),chapEl=document.getElementById("chap"),list=document.getElementById("ch");
 let idx=0,pendingSeek=null,wantPlay=false;
 const fmt=s=>String(Math.floor(s/60)).padStart(2,"0")+":"+String(Math.floor(s%60)).padStart(2,"0");
-function load(i,o,p){idx=i;pendingSeek=o||0;wantPlay=p;v.src=DATA.parts[i].file;v.load();}
+// Parts are fetched whole (≈3 MB) and played from memory, so chapter jumps do not depend on HTTP range support.
+const blobs={};let seq=0;
+const part=i=>blobs[i]||(blobs[i]=fetch(DATA.parts[i].file).then(r=>{if(!r.ok)throw 0;return r.blob();}).then(b=>URL.createObjectURL(new Blob([b],{type:"video/mp4"}))).catch(()=>{delete blobs[i];return DATA.parts[i].file;}));
+function load(i,o,p){const my=++seq;idx=i;pendingSeek=o||0;wantPlay=p;part(i).then(u=>{if(my!==seq)return;v.src=u;v.load();if(i+1<DATA.parts.length)part(i+1);});}
 v.addEventListener("loadedmetadata",()=>{if(pendingSeek){try{v.currentTime=pendingSeek;}catch(e){}}pendingSeek=null;if(wantPlay)v.play().catch(()=>{});});
 v.addEventListener("ended",()=>{if(idx+1<DATA.parts.length)load(idx+1,0,true);});
 v.addEventListener("timeupdate",()=>{const t=DATA.parts[idx].start+v.currentTime;nowEl.textContent=fmt(t);let c=0;DATA.chapters.forEach((x,k)=>{if(t>=x.t)c=k;});chapEl.textContent=DATA.chapters[c].title;list.querySelectorAll("button").forEach((b,k)=>b.classList.toggle("on",k===c));});

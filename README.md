@@ -2,6 +2,13 @@
 
 Курс из 80 анимационных уроков для детей 4–12 лет.
 
+## Уроки 018 и 019 — Studio VID-011 (Issue #24) + VID-012 (Issue #25)
+
+Лекция устаза о 99 именах Аллаха (запись 56:40) — основа двух уроков; вопросы и ответы VID-012 (40:10) вплетены в них как вопросы
+Бектура и Айзады: **018 «Аллахтын 99 ысымы: Ырыскы берүүчү, Жол ачуучу, Эң Улуу»** (29:37) и
+**019 «Аллахтын 99 ысымы: Берешен, Даанышман, Өтө Сабырдуу»** (29:22). Статус — [lessons/VID-011/STATUS.md](lessons/VID-011/STATUS.md),
+производство — [production/lesson-018-019/HANDOFF.md](production/lesson-018-019/HANDOFF.md), отчёт — [production/lesson-018-019/REPORT.md](production/lesson-018-019/REPORT.md).
+
 ## Уроки 016 и 017 — Studio VID-009 (Issue #21) + VID-010 (Issue #22)
 
 Девятый урок устаза — лекция об ыймане и жүрөке (запись 1:08:09) — основа двух уроков; вопросы и ответы VID-010 (32:06)
@@ -35,7 +42,7 @@
 **009 «Убакыт жана ийгиликтин төрт ачкычы: Аср сүрөсү»** (28:24). Статус — [lessons/VID-004/STATUS.md](lessons/VID-004/STATUS.md),
 производство — [production/lesson-008-009/HANDOFF.md](production/lesson-008-009/HANDOFF.md), отчёт — [production/lesson-008-009/REPORT.md](production/lesson-008-009/REPORT.md).
 
-## Реестр уроков курса (2026-12-21)
+## Реестр уроков курса (2026-12-29)
 
 Все PR #2, #4, #5, #6, #7, #9, #11, #12, #15, #17, #20, #23 слиты в main (014–015 — PR #20, 016–017 — PR #23); ветки других чатов сохранены. Готовые файлы — в релизах GitHub.
 
@@ -58,11 +65,13 @@
 | 015 | Аллахтын көркөм ысымдары: Чыныгы Падыша жана Жаратуучу | VID-007 + VID-008 | 32:46 | [lesson-015-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-015-final) | `lessons/R15` |
 | 016 | Ыйман — жүрөктүн нуру: Куран жана муттакийлердин белгилери | VID-009 (Issue #21) + VID-010 (Issue #22) | 29:28 | [lesson-016-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-016-final) | `lessons/R16`, `production/lesson-016-017` |
 | 017 | Жүрөктүн үч душманы: рия, кибир, хасад жана ыймандын даамы | VID-009 + VID-010 | 31:02 | [lesson-017-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-017-final) | `lessons/R17` |
+| 018 | Аллахтын 99 ысымы: Ырыскы берүүчү, Жол ачуучу, Эң Улуу | VID-011 (Issue #24) + VID-012 (Issue #25) | 29:37 | [lesson-018-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-018-final) | `lessons/R18`, `production/lesson-018-019` |
+| 019 | Аллахтын 99 ысымы: Берешен, Даанышман, Өтө Сабырдуу | VID-011 + VID-012 | 29:22 | [lesson-019-final](https://github.com/adiletgpt6-beep/lesson-80/releases/tag/lesson-019-final) | `lessons/R19` |
 
-Темы обложек — `shared/lesson-cover/lessons/001–015.json` (один шаблон для всех 80 уроков).
+Темы обложек — `shared/lesson-cover/lessons/001–019.json` (один шаблон для всех 80 уроков).
 **О «003»:** опубликованный урок 003 — «Таза жүрөк» из VID-002 (`lessons/R03`). Папка `lessons/003` — внутренний
 производственный проект старого часового урока VID-001, разделённого на 004–005; его озвучка переиспользуется R04/R05 по
-хешу, поэтому папка сохраняется. Следующий исходник Studio → уроки **016+**.
+хешу, поэтому папка сохраняется. Следующий исходник Studio → уроки **020+**.
 
 ## Уроки 006 и 007 — Studio VID-003 (Issue #8)
 
