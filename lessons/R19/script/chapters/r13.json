@@ -1,0 +1,170 @@
+{
+ "id": "r13",
+ "title_ky": "Токсон тогуз ачык эшик",
+ "planned_seconds": 100,
+ "source_ideas": [
+  "T19"
+ ],
+ "scenes": [
+  {
+   "id": "r13-s01",
+   "title_ky": "Адал көппү, арам көппү?",
+   "setting": "бак: көп эшик",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "АДАЛ эшиктер: 99 ✓ ✓ ✓",
+    "АРАМ эшик: 1 ✗",
+    "«Аллахым, аз болсо да АДАЛДАН бер»"
+   ],
+   "animation": [
+    "Доскага көп жашыл эшик жана бир кызыл эшик тартылат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Устаз, кээде «буга болбойт, тигиге болбойт» дешет. Адал көппү, арам көппү?",
+     "source": [
+      "T19 00:18:58–00:20:52"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Адалдын эшиктери алда канча көп! Мисалы, жүз эшик бар дейли: токсон тогузу адал, бирөө гана арам.",
+     "source": [
+      "T19 00:18:58–00:20:52"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "visual",
+     "seconds": 5.0,
+     "description": "Жашыл эшиктер катар-катар ачылат, четинде бир гана кызыл эшик жабык турат"
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Ой! Токсон тогуз эшик ачык туруп, эмнеге дал ошол бир эшикти каккылайбыз?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Туура айтасың. Алма, нан, сүт, бал, эт, балык — адалдын саны жок.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Устаз, дүкөндө мага кайтарымды ашык берип койсочу?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кайра барып, «Сиз мага ашык берип койдуңуз» дейсиң. Ал акча сеники эмес — ал жабык эшик.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "А кайтарып берсем — ачык эшиктен киргеним!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кана, кичинекей оюн: мен айтам, силер «адал» же «арам» дейсиңер. Экрандын алдындагылар да! Өз бакчаңдагы өрүк?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Адал!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кошунанын бакчасынан суроосуз алган өрүк?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Арам!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кошуна «ала бер» деп уруксат берсе?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Адал!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Көрдүңөрбү: бир ооз сурап коюу менен жабык эшик ачылат.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ошон үчүн мындай сура: «Аллахым, аз болсо да, адалдан бер».",
+     "source": [
+      "T19 00:18:58–00:20:52"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Аллахым, аз болсо да, адалдан бер!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "id": "r06",
+ "title_ky": "Ишенимдүү Камкорчу",
+ "planned_seconds": 130,
+ "source_ideas": [
+  "S55",
+  "S56"
+ ],
+ "scenes": [
+  {
+   "id": "r06-s01",
+   "title_ky": "Аш-Шахид, аль-Хакк",
+   "setting": "класс, доска",
+   "camera": "орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "АШ-ШАХИД — баарына КҮБӨ",
+    "АЛЬ-ХАКК — АКЫЙКАТ, чыныгы бар"
+   ],
+   "animation": [
+    "Устаз доскага жазат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аш-Шахид — баарына күбө. Аль-Хакк — Акыйкат: Аллахтын бар экени — чындык.",
+     "source": [
+      "S55 00:27:35–00:28:02"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кээде сен чындыкты айтасың, бирок ишенишпейт. Капа болбо: Аллах күбө.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Мага да ошондой болгон: терезени мен сындырган эмесмин, бирок эч ким ишенген жок.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах көрүп турган, Бектур. Акыйкат эртеби, кечпи — ачыкка чыгат.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    }
+   ]
+  },
+  {
+   "id": "r06-s02",
+   "title_ky": "Хасбуналлаху",
+   "setting": "класс, доска",
+   "camera": "устаз ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "«ХАСБУНАЛЛАХУ ВА НИЪМАЛ-ВАКИЛ»",
+    "= Аллах бизге ЖЕТИШТҮҮ, Ал кандай сонун КАМКОРЧУ"
+   ],
+   "animation": [
+    "Доскага дубанын сөздөрү жазылат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аль-Вакил — ишенимдүү Камкорчу. Ибрахим алейхиссалам кыйын учурда ушул дубаны окуган: «Хасбуналлаху ва ниъмал-вакил».",
+     "source": [
+      "S56 00:28:02–00:28:30"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Душмандары аны отко ташташканда ушинтип айткан. Аллах отко: «Салкын жана тынч бол!» — деп буюрган. От аны күйгүзгөн эмес.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "visual",
+     "seconds": 4.0,
+     "description": "Чоң от акырын өчүп, анын ордуна жашыл чөп менен гүлдөр чыгат"
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Субханаллах!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мааниси мындай: «Аллах бизге жетиштүү. Ал кандай сонун Камкорчу!»",
+     "source": [
+      "S56 00:28:02–00:28:30"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Коркконубузда, жалгыз калганыбызда ушуну айтабыз. Кана, чогуу кайталайлы: Хасбуналлаху ва ниъмал-вакил.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Хасбуналлаху ва ниъмал-вакил!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Эртең контролдук иште коркпой, ушуну айтам. Даярданып да барам!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ооба, даярдануу менен ишенүү эгиз. Төөңдү байла, анан Аллахка таян.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Мен караңгы короодон корком. Эми ушул дубаны айтам!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Айт, Айзада. Анан чоңдорду да жардамга чакыр.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    }
+   ]
+  }
+ ]
+}

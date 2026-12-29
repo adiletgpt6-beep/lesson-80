@@ -1,0 +1,273 @@
+{
+ "id": "r18",
+ "title_ky": "Жыйынтык жана дуба",
+ "planned_seconds": 200,
+ "source_ideas": [
+  "S83"
+ ],
+ "scenes": [
+  {
+   "id": "r18-s01",
+   "title_ky": "Кайсы ысым?",
+   "setting": "класс, доска",
+   "camera": "доска ири план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "коркуп турам → ?",
+    "туура жол издейм → ?",
+    "күнөөм өчсүн → ?"
+   ],
+   "animation": [
+    "Устаз суроолорду берет, балдар кол көтөрөт"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кана, ысым табуу оюну! Экрандын алдындагылар да үйдөн жооп бергиле.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Биринчиси: коркуп турам, мага ишенимдүү Камкорчу керек. Кайсы ысым?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "pause",
+     "seconds": 3.0,
+     "reason": "балдар ойлонот"
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Аль-Вакил! Хасбуналлаху ва ниъмал-вакил!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Экинчиси: кайсы жол туура экенин билбей турам.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "pause",
+     "seconds": 3.0,
+     "reason": "балдар ойлонот"
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Йа Хади, мени туура жолго башта!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Үчүнчүсү: күнөөмдүн изи да калбасын десем?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "pause",
+     "seconds": 3.0,
+     "reason": "балдар ойлонот"
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Аль-Афув!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азаматсыңар!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    }
+   ]
+  },
+  {
+   "id": "r18-s02",
+   "title_ky": "Үй тапшырма",
+   "setting": "класс, доска",
+   "camera": "орто план: устаз + доска",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "1) кечинде өзүңө 1 СУРОО: «Аллахка жактыбы?»",
+    "2) бир ишти ШАШПАЙ бүтүр",
+    "3) 5 ысымды МААНИСИ менен айт"
+   ],
+   "animation": [
+    "Доскага үч тапшырма жазылат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бүгүн эң берешен, эң даанышман жана өтө сабырдуу Раббибиз жөнүндө сүйлөштүк.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аль-Хасиб — эсеп алат, аль-Мужиб — дубага жооп берет, аль-Вакил — камкорчу. Аль-Афув — күнөөнү өчүрөт, ас-Сабур — жазалоого шашпайт.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Үйгө үч тапшырма. Биринчиси: уктаар алдында өзүңөн «Бүгүнкү ишим Аллахка жактыбы?» деп сура.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Экинчиси: бир ишти шашпай, кынтыксыз бүтүр.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Үчүнчүсү: үйдөгүлөргө Аллахтын беш ысымын мааниси менен айтып бер.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Мен шашпай китеп текчемди жыйнайм!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Мен чоң энеме беш ысымды айтып берем!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    }
+   ]
+  },
+  {
+   "id": "r18-s03",
+   "title_ky": "Дуба",
+   "setting": "бөлмө: терезе, жарык",
+   "camera": "жалпы план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "«СУБХАНАКА ЛА ИЛМА ЛАНА",
+    "ИЛЛА МА АЛЛАМТАНА…»",
+    "— Бакара, 32",
+    "Сен үйрөткөндөн башка",
+    "^БИЛИМИБИЗ ЖОК"
+   ],
+   "animation": [
+    "Устаз менен балдар кол жайышат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сабагыбызды Курандагы сөздөр менен бүтүрөлү.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "«Субханака ла илма лана илла ма алламтана, иннака анталь-алимуль-хаким».",
+     "source": [
+      "S83 00:56:20–00:56:40"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Мааниси: «Сен кемчиликтен таза Затсың. Сен үйрөткөндөн башка билимибиз жок. Чындыгында, Сен — Билүүчү, Даанышмансың».",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Йа Карим, бизге жакшылыктарыңды бер. Йа Хади, туура жолго башта. Йа Сабур, бизге да сабыр үйрөт. Аамийн!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Аамийн!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "visual",
+     "seconds": 3.0,
+     "description": "Терезеден жылуу жарык түшөт, балдар колдорун беттерине тийгизет"
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллахтын көркөм ысымдарын күн сайын эстеп жүргүлө, балдар. Ассалому алейкум ва рахматуллах!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Ваалейкум ассалам, устаз!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "q00",
+ "title_ky": "Ачылыш",
+ "planned_seconds": 80,
+ "source_ideas": [
+  "S04"
+ ],
+ "scenes": [
+  {
+   "id": "q00-s01",
+   "title_ky": "Салам, достор!",
+   "setting": "класс, доска",
+   "camera": "жалпы план → орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "бүгүн: АЛЛАХТЫН ЫСЫМДАРЫ ✦",
+    "ырыскы · жол · кечирим · улуулук"
+   ],
+   "animation": [
+    "Устаз кол булгалап учурашат",
+    "балдар жылмайып кол булгалашат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ассалому алейкум, балдар!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Ваалейкум ассалам, устаз!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сабакты «Аузу биллахи минаш-шайтанир-ражим. Бисмиллахир-Рахманир-Рахим» деп баштайлы.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Кана, эстейличи: он төртүнчү жана он бешинчи сабактарда Аллахтын кайсы ысымдарын үйрөнгөнбүз?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Ар-Рахман — баарына мээримдүү! Ар-Рахим — өзгөчө ырайымдуу!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Аль-Халик — Жаратуучу! Аль-Гаффар — Кечирүүчү!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Азаматсыңар! Бүгүн ошол жолду улантабыз.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Бүгүн Аллахтын ысымдарын катары менен окуп, маанисин түшүнөбүз. «Мындай ишим болгондо мына бул ысым менен кайрылышым керек экен» деп билип алабыз.",
+     "source": [
+      "S04 00:03:30–00:03:54"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Экрандын алдындагы балдар, силер да биз менен кошо кайталагыла. Макулбу?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "visual",
+     "seconds": 3.0,
+     "description": "Доскада алтын жылдызчалар бирден жанып, ысымдардын китеби ачылат"
+    }
+   ]
+  }
+ ]
+}

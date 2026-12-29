@@ -1,0 +1,111 @@
+{
+ "id": "r00",
+ "title_ky": "Ачылыш",
+ "planned_seconds": 90,
+ "source_ideas": [
+  "S79"
+ ],
+ "scenes": [
+  {
+   "id": "r00-s01",
+   "title_ky": "Салам, достор!",
+   "setting": "класс, доска",
+   "camera": "жалпы план → орто план",
+   "characters": [
+    "ustaz",
+    "bektur",
+    "aizada"
+   ],
+   "board": [
+    "БҮГҮН:",
+    "БЕРЕШЕН ✦ ДААНЫШМАН",
+    "^ӨТӨ САБЫРДУУ"
+   ],
+   "animation": [
+    "Устаз кол булгалап учурашат",
+    "балдар жылмайып кол булгалашат"
+   ],
+   "beats": [
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ассалому алейкум, балдар!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "both_children",
+     "text": "Ваалейкум ассалам, устаз!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Сабакты «Аузу биллахи минаш-шайтанир-ражим. Бисмиллахир-Рахманир-Рахим» деп баштайлы.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Өткөн сабакта Аллахтын ысымдары менен дуба кылууну үйрөндүк. Кана, ким кайсы ысым менен дуба кылды?",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "bektur",
+     "text": "Мен «Йа Фаттах» дедим! Чыкпай жаткан мисалым үчүнчү аракетте чыкты.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "aizada",
+     "text": "Мен апама рахмат айттым. Апам мени кучактап алды!",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Аллах кабыл кылсын! Бүгүн Аллахтын калган ысымдары менен таанышабыз.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Ысымдары аркылуу биз Аллахтын ким экенин тааныйбыз. Эң маанилүүсү — ушул.",
+     "source": [
+      "S79 00:41:23–00:42:24"
+     ],
+     "ped": false,
+     "blocked": null
+    },
+    {
+     "type": "line",
+     "speaker": "ustaz",
+     "text": "Экрандын алдындагы балдар, силер да биз менен кошо кайталагыла.",
+     "source": [],
+     "ped": true,
+     "blocked": null
+    },
+    {
+     "type": "visual",
+     "seconds": 3.0,
+     "description": "Ысымдардын китеби ачылып, жаңы беттери жаркырайт"
+    }
+   ]
+  }
+ ]
+}

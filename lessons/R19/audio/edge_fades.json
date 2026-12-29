@@ -1,0 +1,6 @@
+{
+ "_note": "Longer edge fade for one clip (scripts/mix_audio.py --edge-fades): low noise-floor step at the clip end flagged by audio_join_qa.py.",
+ "r17-s01#2": {
+  "fade_out_ms": 60
+ }
+}
