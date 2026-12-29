@@ -1,0 +1,5840 @@
+{
+ "source_sha256": "752420a54820d22bbced859cadc9bad0483c213e53aa0765ebf8e766acdc8e79",
+ "model_id": "scribe_v2",
+ "language_code": "kir",
+ "note": "Raw ASR, not corrected. Absolute source timecodes. See review-flags.csv before using any quote.",
+ "segments": [
+  {
+   "id": "s0001",
+   "start": 0.1,
+   "end": 1.28,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Жоқ, сақ-сеқ жоқ былай.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0002",
+   "start": 1.34,
+   "end": 1.76,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Ана менімен",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0003",
+   "start": 3.84,
+   "end": 4.86,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "мен екі жұма болмаймын.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0004",
+   "start": 5.34,
+   "end": 6.42,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Салақ болмайтын.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0005",
+   "start": 7.84,
+   "end": 11.88,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Жоқ, басқа әмелермен ана екі жұма каникул.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0006",
+   "start": 13.86,
+   "end": 14.9,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Күздгі каникул.",
+   "low_confidence_words": [
+    {
+     "word": "Күздгі",
+     "at": "00:00:13.860",
+     "logprob": -1.13
+    }
+   ]
+  },
+  {
+   "id": "s0007",
+   "start": 17.24,
+   "end": 17.92,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Күздгі каникул.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0008",
+   "start": 18.36,
+   "end": 19.64,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Иә, Истанбулден біздерге барам.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0009",
+   "start": 23.9,
+   "end": 25.3,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Жаны келгендер қош келдіңіздер!",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0010",
+   "start": 29.8,
+   "end": 35.8,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Басқа планеталар бізге кеше сатылып алған мақсатпен осылай Олимпия ойындарына дейін.",
+   "low_confidence_words": [
+    {
+     "word": "кеше",
+     "at": "00:00:31.760",
+     "logprob": -1.03
+    },
+    {
+     "word": "осылай",
+     "at": "00:00:33.160",
+     "logprob": -1.37
+    }
+   ]
+  },
+  {
+   "id": "s0011",
+   "start": 38.14,
+   "end": 39.96,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Аллага тала, мысал ғылым жаратпайтын.",
+   "low_confidence_words": [
+    {
+     "word": "Аллага",
+     "at": "00:00:38.140",
+     "logprob": -1.36
+    }
+   ]
+  },
+  {
+   "id": "s0012",
+   "start": 40.76,
+   "end": 43.36,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Бәлкім, маған маған дейін жашу болғандыр.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0013",
+   "start": 43.4,
+   "end": 44.64,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Ал жерде бізге белгісіз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0014",
+   "start": 45.1,
+   "end": 50.32,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Аналардың бар болуы, бір жердің жүруіне бір тасире етуі мүмкін жашу.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0015",
+   "start": 50.38,
+   "end": 54.52,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Астарина іске көп нәрселер бар да, біз білмеген.",
+   "low_confidence_words": [
+    {
+     "word": "іске",
+     "at": "00:00:52.360",
+     "logprob": -1.71
+    }
+   ]
+  },
+  {
+   "id": "s0016",
+   "start": 57.06,
+   "end": 61.48,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Қазір осы жерде болған.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0017",
+   "start": 61.98,
+   "end": 64.34,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Жақсы жаңалықтар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0018",
+   "start": 64.44,
+   "end": 68.42,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Бар планеталардың адамдарды жарату.",
+   "low_confidence_words": [
+    {
+     "word": "Бар",
+     "at": "00:01:04.440",
+     "logprob": -1.55
+    },
+    {
+     "word": "адамдарды",
+     "at": "00:01:07.100",
+     "logprob": -1.04
+    }
+   ]
+  },
+  {
+   "id": "s0019",
+   "start": 70.82,
+   "end": 71.44,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Жашашы делем.",
+   "low_confidence_words": [
+    {
+     "word": "делем.",
+     "at": "00:01:11.240",
+     "logprob": -1.02
+    }
+   ]
+  },
+  {
+   "id": "s0020",
+   "start": 72.74,
+   "end": 73.92,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Негізі біз білмейміз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0021",
+   "start": 74.08,
+   "end": 83.16,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Мысалы, мұндай ученыйлардың айтуы бойынша ең жақынғы жұлдыз төрт мың жарық жылына барабар дейді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0022",
+   "start": 85.18,
+   "end": 88.74,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Ең жақын, бүгінгі ең жақын болған жұлдыз төрт мың жарық жылына барабар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0023",
+   "start": 89.42,
+   "end": 93.66,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Бұл деген төрт мың жарық жылы деген му ғылдамдықпен жүрсең, төрт мың жылда жетіп барасың.",
+   "low_confidence_words": [
+    {
+     "word": "му",
+     "at": "00:01:30.920",
+     "logprob": -1.32
+    }
+   ]
+  },
+  {
+   "id": "s0024",
+   "start": 96.48,
+   "end": 97.32,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Төрт мың жылда.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0025",
+   "start": 98.44,
+   "end": 103.92,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Қазір, мысал, біз космосқа аппарат ұшырып жүрсек, ал қанша миллион жылдан кейін жетеді да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0026",
+   "start": 105.86,
+   "end": 107.18,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Алғаш сені алар жоқ болып кетсін.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0027",
+   "start": 108.82,
+   "end": 110.62,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Жеткенге дейін қиямат болып.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0028",
+   "start": 110.76,
+   "end": 111.86,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Жұлдыздар шығады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0029",
+   "start": 112.4,
+   "end": 113.88,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Жұлдыз, жұлдыз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0030",
+   "start": 114.16,
+   "end": 116.62,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Әрбір жұлдыз осылай күн, күндей, күннен шығады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0031",
+   "start": 119.64,
+   "end": 120.1,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Күн бар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0032",
+   "start": 120.86,
+   "end": 122.16,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Оны осылай.",
+   "low_confidence_words": [
+    {
+     "word": "Оны",
+     "at": "00:02:00.860",
+     "logprob": -1.21
+    }
+   ]
+  },
+  {
+   "id": "s0033",
+   "start": 124.18,
+   "end": 124.78,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Өте көп.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0034",
+   "start": 126.8,
+   "end": 128.759,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Алла тағала өзінің құдіретін көрсетіп қойды ма?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0035",
+   "start": 129.06,
+   "end": 131.94,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Әрбір жұлдыздың айналасында шундай планеталар болды.",
+   "low_confidence_words": [
+    {
+     "word": "шундай",
+     "at": "00:02:10.979",
+     "logprob": -1.51
+    }
+   ]
+  },
+  {
+   "id": "s0036",
+   "start": 131.98,
+   "end": 134.4,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Планеталарда мақұлықаттар жашашы мүмкін.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0037",
+   "start": 134.44,
+   "end": 135.22,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Біз білмейміз да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0038",
+   "start": 137.4,
+   "end": 138.32,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Аяқ Аллаһа алам.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0039",
+   "start": 138.4,
+   "end": 139.62,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Алла шұншалық құдіретті зат.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0040",
+   "start": 140.44,
+   "end": 141.42,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Ал үшін оңайыла.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0041",
+   "start": 143.54,
+   "end": 144.9,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Адамдар тағы ойлайды.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0042",
+   "start": 145.74,
+   "end": 149.18,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Алла бізді осыншама адамды қантип тірілтетін деп.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0043",
+   "start": 149.6,
+   "end": 151.76,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Ал біздің ақылымызға саламыз да, өзіміз ойлаймыз.",
+   "low_confidence_words": [
+    {
+     "word": "саламыз",
+     "at": "00:02:30.520",
+     "logprob": -1.04
+    }
+   ]
+  },
+  {
+   "id": "s0044",
+   "start": 152.36,
+   "end": 156.1,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Алла тағала барлық адамдарды бір адамды тірілткендей тірілткіп қояды қайра.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0045",
+   "start": 156.76,
+   "end": 157.56,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Кейбір адамдар ойлайды.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0046",
+   "start": 157.6,
+   "end": 158.68,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Алла бізді қантип тірілтеді?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0047",
+   "start": 158.74,
+   "end": 165.6,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Алла тірілтіп, біз өлгеннен қайра тірілмейміз деген, тірілмейміз деген түсінікте жүрсе де көпшілік адамдар өлгеннен қайра тірілбейміз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0048",
+   "start": 165.66,
+   "end": 166.4,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Ол үшінде қаламыз.",
+   "low_confidence_words": [
+    {
+     "word": "Ол",
+     "at": "00:02:45.660",
+     "logprob": -1.05
+    }
+   ]
+  },
+  {
+   "id": "s0049",
+   "start": 167.08,
+   "end": 168.9,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Қабірге кетіп, шиіп кеткен бойы жоқ болады.",
+   "low_confidence_words": [
+    {
+     "word": "кеткен",
+     "at": "00:02:47.880",
+     "logprob": -1.09
+    }
+   ]
+  },
+  {
+   "id": "s0050",
+   "start": 168.94,
+   "end": 171.84,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Жоқ, Алла тағала сені қайра қабірден оңайлап шығарып қояды.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0051",
+   "start": 173.04,
+   "end": 174.22,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Осынша әлемді жаратқан.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0052",
+   "start": 174.36,
+   "end": 175.16,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Құранда мұндай аят бар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0053",
+   "start": 175.72,
+   "end": 177.94,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Жұлдыздарды жарату, жарату оңай ма бұқараға?",
+   "low_confidence_words": [
+    {
+     "word": "ма",
+     "at": "00:02:57.700",
+     "logprob": -1.16
+    }
+   ]
+  },
+  {
+   "id": "s0054",
+   "start": 177.94,
+   "end": 180.2,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Сіздердің өлігіңдерді тірілту оңай ма деген аят бар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0055",
+   "start": 182.72,
+   "end": 183.48,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Салыстырады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0056",
+   "start": 185.52,
+   "end": 188.88,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Алла тағала жұлдыздардың тұрған жеріне ант етем дейді Алла.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0057",
+   "start": 189.76,
+   "end": 191.94,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Егер білсеңдер бұл өте ұлы бір ант дейді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0058",
+   "start": 191.98,
+   "end": 193.06,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Өте соншалықты дейді.",
+   "low_confidence_words": [
+    {
+     "word": "Өте",
+     "at": "00:03:11.980",
+     "logprob": -1.93
+    }
+   ]
+  },
+  {
+   "id": "s0059",
+   "start": 193.8,
+   "end": 196.5,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Анаң бұл аятты біз жиырмасыншы ғылымға келген түсіндік те.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0060",
+   "start": 196.54,
+   "end": 198.22,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Жұлдыздардың тұрған жері өте соншалықты екенін.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0061",
+   "start": 199.36,
+   "end": 201.16,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Иә, міне түсініп та алды адам баласы.",
+   "low_confidence_words": [
+    {
+     "word": "та",
+     "at": "00:03:19.940",
+     "logprob": -1.91
+    }
+   ]
+  },
+  {
+   "id": "s0062",
+   "start": 204.32,
+   "end": 205.46,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Өзі ашықтар жұлдыздар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0063",
+   "start": 207.66,
+   "end": 210.42,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Шайтандар жұлдызменен қылбайды шайтандар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0064",
+   "start": 211.3,
+   "end": 213.34,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Жұлдыздардың өзгеріуі, әмелелері бар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0065",
+   "start": 213.86,
+   "end": 217.02,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Мұндай ал ілімнің барлығын Ебіліс үйреткен негізі.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0066",
+   "start": 219.42,
+   "end": 226.2,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Мынау жаңағы санменен бірнәрсе қылып, психологияны анықтаған датаменен анықтаған ілімдер бар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0067",
+   "start": 226.24,
+   "end": 229.64,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Мысалға нумерология дағы не деген.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0068",
+   "start": 230.14,
+   "end": 231.44,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Бұлар бүтін Ебілістің ілімдері.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0069",
+   "start": 231.5,
+   "end": 232.62,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Ебіліс үйретеді осындай нәрселерді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0070",
+   "start": 232.7,
+   "end": 236.84,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Адамдарға үйреткен, байланысқан адамдар бар да, осыларға үйретеді негізі.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0071",
+   "start": 239.1,
+   "end": 240.74,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Бірде осындай біреулер таласып кетті.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0072",
+   "start": 241.46,
+   "end": 242.76,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Белбей тұрып емек қылмаңыз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0073",
+   "start": 242.94,
+   "end": 246.38,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Ана мен ал десеңе көп жыл анализдердің айтып береді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0074",
+   "start": 246.42,
+   "end": 247.16,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Біле кимге айтып береді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0075",
+   "start": 247.32,
+   "end": 248.18,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Саға айтып береді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0076",
+   "start": 249.26,
+   "end": 255.44,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Анализдеп, іздеп жүріп, Ебілістің ілімі Ебілістің үйреткен ілімі екенін анық көзімменен көрдім.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0077",
+   "start": 255.48,
+   "end": 262.96,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Ал нәрсені осы ол кейбір психология ілімдері ен осы әмелерді ал білді өте жақсы біледі да.",
+   "low_confidence_words": [
+    {
+     "word": "ол",
+     "at": "00:04:17.860",
+     "logprob": -1.26
+    }
+   ]
+  },
+  {
+   "id": "s0078",
+   "start": 264.98,
+   "end": 271.24,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Мұндай инсанды жер бетінде мақұлықат, мақұлықаттардың ішінен бізден жақсы білген бұл Ебіліс.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0079",
+   "start": 272.38,
+   "end": 274.3,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Біздің сезімдерімізді де өте жақсы біледі.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0080",
+   "start": 276.44,
+   "end": 281.44,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Болғаны осы сезімдерімізге тие алмайды да, өзгертіп алмайды.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0081",
+   "start": 283.76,
+   "end": 284.48,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Күші жоқ ағаш.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0082",
+   "start": 284.94,
+   "end": 289.74,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Бірақ бірнәрсені баяғы осы сезімдеріңді қантип алдағанның жолын біледі.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0083",
+   "start": 289.88,
+   "end": 290.62,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Өте жақсы біледі.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0084",
+   "start": 294.6,
+   "end": 297.64,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Адамдар Ебілістің ким екенін түсініспейді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0085",
+   "start": 298.7,
+   "end": 302.04,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Анымдай абстрактный әле мұндай жоқ деп ойлай береді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0086",
+   "start": 302.72,
+   "end": 308.44,
+   "chunk": "c00",
+   "asr_orthography": "kk",
+   "text": "Ал болғаны ал бар Болгону жөн эле көзүңүзгө көрүнбөйт да бизге.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0087",
+   "start": 310.92,
+   "end": 313.66,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Ондай көзүңүгө көрүнбөсө эле жок деген нерсе эмес бу.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0088",
+   "start": 314.96,
+   "end": 316.74,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Биздин көзүбүзгө көрүнбөгөн канча нерсе бар?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0089",
+   "start": 319.18,
+   "end": 320.42,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Кээ бирги алымдар айтат.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0090",
+   "start": 321.0,
+   "end": 324.04,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Адам баласынын көзү бир миллиондон алты эле нерсени көрө алат деп.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0091",
+   "start": 327.98,
+   "end": 328.62,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Алты онду дейт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0092",
+   "start": 329.74,
+   "end": 331.62,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Бир миллион нерсе бар болсо, анын алты онунду көрө алат.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0093",
+   "start": 332.64,
+   "end": 334.58,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Ушунчалык көп нерсе бар биз көрбөгөн.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0094",
+   "start": 341.02,
+   "end": 346.62,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Мына ушундай.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0095",
+   "start": 350.44,
+   "end": 350.76,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Мындай.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0096",
+   "start": 356.6,
+   "end": 356.92,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Адам.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0097",
+   "start": 357.54,
+   "end": 358.78,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Адамда шүгүрсүздык.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0098",
+   "start": 359.42,
+   "end": 361.5,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Анан шүгүрчүлүк сезим жашайт да негизи.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0099",
+   "start": 362.7,
+   "end": 369.64,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Анany адам баласы жаштыгынан өзү тарбиялайт же айлана-чөйрө тарбиялайт.",
+   "low_confidence_words": [
+    {
+     "word": "Анany",
+     "at": "00:06:02.700",
+     "logprob": -1.69
+    }
+   ]
+  },
+  {
+   "id": "s0100",
+   "start": 370.46,
+   "end": 372.46,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Жай бир адам шүгүрсүз адам болот.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0101",
+   "start": 373.8,
+   "end": 382.08,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Ар бир нерсеге нарааз болуп берген, тескери ойлонуп берген адамдай тескери негативдүү ойлонуп берген адам шүгүрсүз болуп баштайт.",
+   "low_confidence_words": [
+    {
+     "word": "нарааз",
+     "at": "00:06:14.940",
+     "logprob": -3.0
+    }
+   ]
+  },
+  {
+   "id": "s0102",
+   "start": 382.82,
+   "end": 384.06,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Шүгүрсүзлүгү өсүп баштайт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0103",
+   "start": 385.94,
+   "end": 386.42,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Бул бир да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0104",
+   "start": 387.0,
+   "end": 389.52,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Анан ачкөздүк.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0105",
+   "start": 393.3,
+   "end": 396.16,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Ошол тескери ойлонуп отуруп, адам ачкөз болуп баштайт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0106",
+   "start": 397.92,
+   "end": 400.66,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Аллахтын ырыскы берүүчү келине ишенбейт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0107",
+   "start": 403.04,
+   "end": 403.78,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Ал адам эмне болот?",
+   "low_confidence_words": [
+    {
+     "word": "эмне",
+     "at": "00:06:43.500",
+     "logprob": -2.18
+    }
+   ]
+  },
+  {
+   "id": "s0108",
+   "start": 404.06,
+   "end": 404.64,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Ачкөз болот.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0109",
+   "start": 405.78,
+   "end": 406.34,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Тоюбойт да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0110",
+   "start": 407.32,
+   "end": 408.02,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Кудайга ишенбейт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0111",
+   "start": 408.08,
+   "end": 411.44,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Анын ырыскысы белгиленген, эсептелген экенине ишенбейт дагы.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0112",
+   "start": 411.92,
+   "end": 412.78,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Адам ачкөз болот.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0113",
+   "start": 413.82,
+   "end": 415.52,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Ачкөз болгон адам сөзсүз эмне болот?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0114",
+   "start": 416.02,
+   "end": 416.98,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Шүгүрсүз болуп калат.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0115",
+   "start": 419.14,
+   "end": 419.68,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Шүгүрсүз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0116",
+   "start": 421.02,
+   "end": 431.26,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Бизде мындай да бирөө айтат да менин эмне бир нерсеге аракет кылбасам, шүгүр деп эле жатып берсем эмне түшүп кетпейби дейт да.",
+   "low_confidence_words": [
+    {
+     "word": "эмне",
+     "at": "00:07:03.880",
+     "logprob": -1.25
+    },
+    {
+     "word": "эмне",
+     "at": "00:07:09.640",
+     "logprob": -1.33
+    }
+   ]
+  },
+  {
+   "id": "s0117",
+   "start": 432.36,
+   "end": 434.82,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Мотивациям жок болуп кетүү эле жалкоо болуп калбаймынбы дейт да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0118",
+   "start": 435.24,
+   "end": 436.36,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Негизи инсан андай эмес.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0119",
+   "start": 440.64,
+   "end": 444.46,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Ал инсанга эще сүйүү, бир нерсеге ашыктык сезим коюлган.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0120",
+   "start": 445.66,
+   "end": 446.84,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Ал сага мотивация берет.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0121",
+   "start": 447.92,
+   "end": 448.58,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Ооба.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0122",
+   "start": 448.6,
+   "end": 449.86,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Гордуңа ыргыта тургазы.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0123",
+   "start": 453.9,
+   "end": 456.82,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Адам ар бир нерсени сүйүп-сүйүп, жакшы көрүүгө үйрөнүш керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0124",
+   "start": 458.46,
+   "end": 461.06,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Анан адам дайыма позитивдүү жүрүш керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0125",
+   "start": 461.12,
+   "end": 463.1,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Позитив, позитивдүү жүрүш керек да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0126",
+   "start": 464.98,
+   "end": 466.54,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Анан ырыскыны берүүчү Алла.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0127",
+   "start": 468.82,
+   "end": 469.86,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Ырыскыны берүүчү Алла.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0128",
+   "start": 472.44,
+   "end": 474.84,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Мен баягында силерге доскага чийип бердим бе.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0129",
+   "start": 476.36,
+   "end": 477.12,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Жүз миллионду.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0130",
+   "start": 479.38,
+   "end": 479.9,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Көрдүңөр а?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0131",
+   "start": 481.36,
+   "end": 482.66,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Түшүндүңөр да ошондо.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0132",
+   "start": 484.4,
+   "end": 486.22,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Ошончо бир цифра коюлган.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0133",
+   "start": 487.0,
+   "end": 488.08,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Ошодон кемит кете берет.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0134",
+   "start": 493.58,
+   "end": 495.5,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Бир гана садака ошону кемитпейт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0135",
+   "start": 497.9,
+   "end": 498.68,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Көп айтат кайра.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0136",
+   "start": 501.68,
+   "end": 506.26,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Аллатаала мындай да инсан Аллах менен эсептешип үйрөнүш керек да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0137",
+   "start": 506.88,
+   "end": 507.24,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Адилет.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0138",
+   "start": 508.06,
+   "end": 509.92,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Инсан Аллах менен эсептешип үйрөнүш керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0139",
+   "start": 510.64,
+   "end": 514.06,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Мына ушундай нерсе кылган ишим Аллага жакбайтбы же жокпу?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0140",
+   "start": 514.14,
+   "end": 516.04,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Куранда хадиске туура келеби, келбейби?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0141",
+   "start": 516.94,
+   "end": 518.24,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Эсептешесиң да кадимкидей.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0142",
+   "start": 518.9,
+   "end": 520.68,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Аллага жакса ушул ишти кылайын.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0143",
+   "start": 521.62,
+   "end": 523.38,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Аллага жакпаса, кой бул кылбайын.",
+   "low_confidence_words": [
+    {
+     "word": "бул",
+     "at": "00:08:42.820",
+     "logprob": -1.62
+    }
+   ]
+  },
+  {
+   "id": "s0144",
+   "start": 524.18,
+   "end": 525.68,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Кудай менен эсептешип турасың.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0145",
+   "start": 526.2,
+   "end": 527.94,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Эсептешүү дегенди биз башкача түшүнөбүз го.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0146",
+   "start": 528.32,
+   "end": 529.8,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Бул жерде башкача эсептешесиң да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0147",
+   "start": 531.94,
+   "end": 533.56,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Аллага туура келеби, келбейби бул кылганым?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0148",
+   "start": 534.9,
+   "end": 538.52,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Алла балким ушул нерсеме нааразы болуп калбайбы менин кылган ишиме.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0149",
+   "start": 539.86,
+   "end": 541.36,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Ушунга разы болобу, разы болбойбу?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0150",
+   "start": 541.86,
+   "end": 542.1,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Неге?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0151",
+   "start": 542.18,
+   "end": 545.32,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Немеде адам дайым өзүн ошон таразага салып туруш керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0152",
+   "start": 547.5,
+   "end": 551.38,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Анан инсан Алла Таалага шүгүр келтирип, разы болсо.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0153",
+   "start": 551.839,
+   "end": 553.8,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Аллам эмне берсе да ошого разы болуп жүрө алса.",
+   "low_confidence_words": [
+    {
+     "word": "да",
+     "at": "00:09:12.579",
+     "logprob": -1.38
+    }
+   ]
+  },
+  {
+   "id": "s0154",
+   "start": 555.42,
+   "end": 558.52,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Мисалы, бирөө бирөөгө бир нерсе берди да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0155",
+   "start": 559.34,
+   "end": 563.06,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Разычылык биринчи адамдардан башталат, адамдардан.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0156",
+   "start": 563.1,
+   "end": 566.0,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Мен мисалы баялга бир жакшылык кылдым да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0157",
+   "start": 566.82,
+   "end": 577.36,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Баял ошого \"Мен агайым мына мага жакшылык кылды\" деп ошону унутпай, разы болуп жүргөндү үйрөнүш керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0158",
+   "start": 579.5,
+   "end": 581.46,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Биз кээдей итчеликте болуп койбуз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0159",
+   "start": 581.82,
+   "end": 581.98,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Ит.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0160",
+   "start": 586.24,
+   "end": 587.56,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Ит ушундай макулук ит.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0161",
+   "start": 587.88,
+   "end": 593.0,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Аллатаала бизге ар бир жаныбызга койгон нерсени бизден өрнөк алгыла, үлгү алгыла деп койгон да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0162",
+   "start": 593.78,
+   "end": 598.06,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Иттин бир курсагын тойгузуп койсаңчы, кийин чакырсаң чуулгап келет да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0163",
+   "start": 598.56,
+   "end": 603.14,
+   "chunk": "c01",
+   "asr_orthography": "ky",
+   "text": "Сүйүп аңдап, өзүнүн настроениеси ушунчалык жакшы экенин көрсөтүп турат да ит.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0164",
+   "start": 604.46,
+   "end": 606.16,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Бул даай настроениеси жок келбейт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0165",
+   "start": 606.28,
+   "end": 607.32,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Эсиңерби итти чакырсаңар?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0166",
+   "start": 609.379,
+   "end": 610.78,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Не чакыртаткен дагы?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0167",
+   "start": 611.26,
+   "end": 613.02,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Тойгозуп кеткенде чакырып дебейтур да.",
+   "low_confidence_words": [
+    {
+     "word": "да.",
+     "at": "00:10:12.880",
+     "logprob": -1.39
+    }
+   ]
+  },
+  {
+   "id": "s0168",
+   "start": 613.78,
+   "end": 617.66,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Чакырып бар, кет, жат десең барып жатса кайра чакырсаң кайра сүйүнүп келип берет да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0169",
+   "start": 619.72,
+   "end": 621.18,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Ошол адамдын эмнеси?",
+   "low_confidence_words": [
+    {
+     "word": "эмнеси?",
+     "at": "00:10:20.820",
+     "logprob": -1.55
+    }
+   ]
+  },
+  {
+   "id": "s0170",
+   "start": 622.2,
+   "end": 623.04,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Ички сезимдери.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0171",
+   "start": 623.6,
+   "end": 629.44,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Баягы бирөө сага жакшылык кылган адамдын жакшылыгын баалоодо иттен үйрөнүш керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0172",
+   "start": 632.22,
+   "end": 634.6,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Ар бир жаныбардын бизге үйрөтө турган нерсеси бар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0173",
+   "start": 635.08,
+   "end": 642.9,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Мисалы, биримдикти, биримдик биргелешип иш кылууба адамдар биримдикке келүү үчүн арылар менен кумурскалардан үйрөнүш керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0174",
+   "start": 644.22,
+   "end": 648.5,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Ошолордун кумурскалар тизилиип алып кететпа, очеред-тин бузбайт.",
+   "low_confidence_words": [
+    {
+     "word": "тизилиип",
+     "at": "00:10:45.960",
+     "logprob": -1.08
+    }
+   ]
+  },
+  {
+   "id": "s0175",
+   "start": 649.36,
+   "end": 652.3,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Тизилип анан тынымбай иштешет.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0176",
+   "start": 652.36,
+   "end": 654.36,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Эртеден кечке иштеп, а?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0177",
+   "start": 654.88,
+   "end": 656.18,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Кечинде эс алып, бар эс алат.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0178",
+   "start": 657.94,
+   "end": 663.22,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Ундай арылар да ошондой да бардыгы тынымсыз кыймылдап, өздөрүнүн очеред-ти менен.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0179",
+   "start": 663.8,
+   "end": 667.46,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Анан баягы бирөө кол салса жаппырт эмне болушат?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0180",
+   "start": 668.72,
+   "end": 669.58,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Защита-га чыгышат.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0181",
+   "start": 670.74,
+   "end": 672.08,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Мен өлүп калам деп качып кетпейт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0182",
+   "start": 672.82,
+   "end": 673.58,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Сүйлөшөт да өздөрүнчө.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0183",
+   "start": 673.68,
+   "end": 674.32,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Кадимкидей сүйлөшөт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0184",
+   "start": 674.38,
+   "end": 675.06,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Бардыгы сүйлөшөт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0185",
+   "start": 676.02,
+   "end": 677.12,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Өздөрүнүн тили бар ал.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0186",
+   "start": 679.18,
+   "end": 686.32,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Ал шүгүрчүлүк, шүгүрчүлүктү, шүгүрчүлүктү оо иттен үйрөнүш керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0187",
+   "start": 688.6,
+   "end": 692.8,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Бардык муну ар бир жаныбардын бизге үйрөтө турган бир нерсеси бар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0188",
+   "start": 694.9,
+   "end": 697.6,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Жайланарыбызда жүргөн жаныбарлар эч бир жөн жаралган эмес.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0189",
+   "start": 697.64,
+   "end": 699.0,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Бардыгы бизге бир нерсе үйрөтөт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0190",
+   "start": 700.08,
+   "end": 703.5,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Карап, акылын иштетсем, кереметтер бар ичинде.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0191",
+   "start": 708.6,
+   "end": 710.72,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Анан мындай нерсе бар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0192",
+   "start": 710.88,
+   "end": 712.12,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Алымдар бир китепте айтат да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0193",
+   "start": 714.08,
+   "end": 715.92,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Эмнеге ит көйүбөйт?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0194",
+   "start": 716.58,
+   "end": 718.08,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Анан кой көйүйт?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0195",
+   "start": 721.979,
+   "end": 722.259,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Неге?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0196",
+   "start": 723.199,
+   "end": 724.28,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Ит түнү уктайт экен да.",
+   "low_confidence_words": [
+    {
+     "word": "экен",
+     "at": "00:12:04.020",
+     "logprob": -1.13
+    }
+   ]
+  },
+  {
+   "id": "s0197",
+   "start": 725.98,
+   "end": 727.46,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Түнү уктай үйүп жүрө берет да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0198",
+   "start": 728.74,
+   "end": 729.96,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Анан таң атканда уктайт экен.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0199",
+   "start": 731.8,
+   "end": 732.12,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Ошол",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0200",
+   "start": 734.14,
+   "end": 735.46,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "ырыскыны азайтат экен да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0201",
+   "start": 736.96,
+   "end": 741.72,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Адамдардын көйү-көйүйүсүн, жашоосун, өмүрүн азайта турган нерсе экен.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0202",
+   "start": 742.82,
+   "end": 744.06,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Түнү менен жүрүп бербеш керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0203",
+   "start": 745.12,
+   "end": 747.18,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Түнү мүмкүн болсо уктап, күндүзү.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0204",
+   "start": 748.26,
+   "end": 752.36,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Ал эми кой болсо оо шам киргенде жатат.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0205",
+   "start": 753.9,
+   "end": 757.0,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Мындай көрүң-бараң багымдат болгондо ордунан турат булар кайра.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0206",
+   "start": 760.34,
+   "end": 761.5,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Түнү как было укташат.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0207",
+   "start": 767.34,
+   "end": 778.84,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Ал эми болсо ит болсо бир жолу жакшылык кылып койгон, же кичинекейинде багып чоңойтуп койгон адамды өмүр бою унутпайт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0208",
+   "start": 780.88,
+   "end": 782.36,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Бар жакшылыкты түгөл унутпайт ит.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0209",
+   "start": 783.9,
+   "end": 784.78,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Биз унутуп калабыз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0210",
+   "start": 785.36,
+   "end": 787.18,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Адамдардын кылган жакшылыктарын унутуп калабыз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0211",
+   "start": 787.98,
+   "end": 788.72,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Ал ит унутпайт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0212",
+   "start": 789.4,
+   "end": 794.12,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Ошол биз адамдардын кылган жакшылыгын унутуп калганда итчерек да болбой калабыз да карагыла.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0213",
+   "start": 797.66,
+   "end": 798.74,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Итчерек да болбой калабыз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0214",
+   "start": 804.0,
+   "end": 806.48,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Анан эмнени айткым келди бул жерде?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0215",
+   "start": 807.42,
+   "end": 819.8,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Инсан ошол башка бир инсанга жакшылык кылган болсо, ошол жакшылыгына разы болгондо үйрөнсө, анан Алла Таалага шүгүр кыла алат.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0216",
+   "start": 821.48,
+   "end": 823.24,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Анан Алла Таалага шүгүрчүлүккө жетет.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0217",
+   "start": 825.46,
+   "end": 830.66,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Башка адамдар кылган, адамдардын кылган жакшылыгын баалай албаса, ал эмне?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0218",
+   "start": 831.22,
+   "end": 832.22,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Шүгүрчүлүккө жетпейт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0219",
+   "start": 834.56,
+   "end": 836.2,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Эч качан Аллага шүгүр келтири албайт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0220",
+   "start": 839.12,
+   "end": 841.04,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Адамдарга разы болгону.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0221",
+   "start": 841.56,
+   "end": 847.68,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Ээ, адамга шүгүр кыла албаган, разычылык айта албаган Алла Таалага да шүгүрчүлүк айта албайт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0222",
+   "start": 849.839,
+   "end": 850.56,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Ошол шүгүрчүлүк.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0223",
+   "start": 850.62,
+   "end": 853.86,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Эми бизде мындай нерсе болуп калган.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0224",
+   "start": 854.18,
+   "end": 856.16,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Бизде азыр биздин коомдо эмне проблема?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0225",
+   "start": 856.8,
+   "end": 860.76,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Биздин коомдогу проблема биз канаат кылып байкалганбыз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0226",
+   "start": 862.76,
+   "end": 866.48,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Мындай бардык нерсеге өзүбүз канаат кылып, сабыр кылып жашабайбыз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0227",
+   "start": 868.02,
+   "end": 869.28,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Канаат кылбагандыгыбыз үчүн",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0228",
+   "start": 871.44,
+   "end": 874.88,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "банктарга барып кредит алып беребиз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0229",
+   "start": 876.92,
+   "end": 877.68,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Сачып кетебиз да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0230",
+   "start": 879.58,
+   "end": 880.28,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Сачып кетебиз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0231",
+   "start": 880.72,
+   "end": 882.0,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Ошол жакшылыкка сачып беребиз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0232",
+   "start": 883.38,
+   "end": 887.24,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Ал сачпасаң деле жадаң айттым го, жүз миллион келет ал сачпасаң деле.",
+   "low_confidence_words": [
+    {
+     "word": "айттым",
+     "at": "00:14:45.040",
+     "logprob": -1.74
+    }
+   ]
+  },
+  {
+   "id": "s0233",
+   "start": 888.56,
+   "end": 889.58,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Бираз кечигип келет.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0234",
+   "start": 889.84,
+   "end": 890.64,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Бирок келет сага.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0235",
+   "start": 897.42,
+   "end": 898.98,
+   "chunk": "c02",
+   "asr_orthography": "ky",
+   "text": "Сачып беребиз, сачып беребиз, сачып беребиз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0236",
+   "start": 902.24,
+   "end": 904.68,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Анан итогу анын бизге эч эмне?",
+   "low_confidence_words": [
+    {
+     "word": "эмне?",
+     "at": "00:15:04.440",
+     "logprob": -1.97
+    }
+   ]
+  },
+  {
+   "id": "s0237",
+   "start": 906.42,
+   "end": 908.06,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Пайдасы жок болуп ата кабылып ата кабылып бараттур.",
+   "low_confidence_words": [
+    {
+     "word": "кабылып",
+     "at": "00:15:07.240",
+     "logprob": -1.44
+    }
+   ]
+  },
+  {
+   "id": "s0238",
+   "start": 911.14,
+   "end": 924.92,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Бул дүйнөдө жакшылык болгон нерсе сен өзүң пайдаланып, жакшылыкка иштетип, анан өзүңүн пайдаңа жарап, үй-бүлөңүн пайдасына жарап, анан сен бул дүйнөдөн өтүп кеткен болсаң, ошол нерсе сен үчүн бул дүйнөдө пайда келтирет.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0239",
+   "start": 927.5,
+   "end": 928.12,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Бирок эмне болот а?",
+   "low_confidence_words": [
+    {
+     "word": "эмне",
+     "at": "00:15:27.740",
+     "logprob": -1.59
+    }
+   ]
+  },
+  {
+   "id": "s0240",
+   "start": 928.24,
+   "end": 932.86,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Бүгүнкү күндө биздин коом арамдан болобу, адалдан болобу айырмасы жок.",
+   "low_confidence_words": [
+    {
+     "word": "Бүгүнкү",
+     "at": "00:15:28.240",
+     "logprob": -2.08
+    }
+   ]
+  },
+  {
+   "id": "s0241",
+   "start": 933.46,
+   "end": 936.66,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Эптеп бир байлык келсе болду деген түшүнүк өтүп алды.",
+   "low_confidence_words": [
+    {
+     "word": "бир",
+     "at": "00:15:33.860",
+     "logprob": -1.79
+    }
+   ]
+  },
+  {
+   "id": "s0242",
+   "start": 938.0,
+   "end": 947.04,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Качан адам ошол арам менен адалга көңүл бербей эптеп келсин деп калганда эле не коомдо кылмыштуулук көбөйөт, бири-бирин өлтүрүү көбөйөт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0243",
+   "start": 947.5,
+   "end": 951.74,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Мына эле эстетимде болбогон нерсе үчүн адамдар бири-бирин өлтүрүп атат.",
+   "low_confidence_words": [
+    {
+     "word": "эстетимде",
+     "at": "00:15:47.820",
+     "logprob": -1.01
+    }
+   ]
+  },
+  {
+   "id": "s0244",
+   "start": 954.94,
+   "end": 956.48,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Мына былтыры мурда жылы болду.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0245",
+   "start": 956.56,
+   "end": 962.64,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Былтыр болду да, былтыр жайында бир бала бирөөнүн үйүнө кирип бир он беш-жийырма миң сом үчүн эле эки адамды өлтүрүп койду.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0246",
+   "start": 963.86,
+   "end": 964.28,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Жөн эле.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0247",
+   "start": 965.96,
+   "end": 966.86,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Кийин өзү да өлдү.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0248",
+   "start": 968.18,
+   "end": 968.82,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Андай.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0249",
+   "start": 970.38,
+   "end": 972.84,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Карсаң, аны жөн эле таба алсаң болот да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0250",
+   "start": 973.22,
+   "end": 975.56,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Адал жол менен ундай оңой эле таба ала турган акча.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0251",
+   "start": 975.98,
+   "end": 979.68,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Жүз миң сом деле, бир миллион сом деле адал жол менен оңой эле таба ала турган акча.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0252",
+   "start": 982.14,
+   "end": 986.88,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Андай жолун, акылын иштетсен, элим алсаң ал нерсени оңой эле тыгыласың.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0253",
+   "start": 987.58,
+   "end": 989.9,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Ал бирөөнү барып башына бир чабып ала турган нерсе эмес.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0254",
+   "start": 990.68,
+   "end": 992.96,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Сен анын башына бир чабып алган нерсенин кайра эмне?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0255",
+   "start": 993.56,
+   "end": 994.44,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Эсеби өтө оор.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0256",
+   "start": 996.08,
+   "end": 997.24,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Ан адамдар түшүнбейт да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0257",
+   "start": 999.74,
+   "end": 1006.28,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Же болбосо мамлекеттин акчасына белгилүү бир адамдарды бир жерге шайлап койсо,",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0258",
+   "start": 1008.7,
+   "end": 1014.98,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "ал адам ошол жерге келген акчаларды миллет бизде ушундай да, мисалы, башка мамлекеттерден миллиондогон акчалар келет.",
+   "low_confidence_words": [
+    {
+     "word": "миллет",
+     "at": "00:16:50.520",
+     "logprob": -1.23
+    }
+   ]
+  },
+  {
+   "id": "s0259",
+   "start": 1015.88,
+   "end": 1023.0,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Аны ошол белгилүү бир орундукта отурган адамдар так биринчи жийырма процентин мен алайын, калган иштерди өргүлө.",
+   "low_confidence_words": [
+    {
+     "word": "иштерди",
+     "at": "00:17:02.139",
+     "logprob": -1.53
+    }
+   ]
+  },
+  {
+   "id": "s0260",
+   "start": 1024.94,
+   "end": 1029.26,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Мисалы, жигирми миллион доллар келсе, төрт миллион долларын мен алайын да калган ишеткиле.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0261",
+   "start": 1030.02,
+   "end": 1034.26,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Анан калган иштерди бөлүп-бөлүп бир беш миллион коротуп койсоң болот.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0262",
+   "start": 1035.1,
+   "end": 1036.34,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Деген нерсеге келип алды да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0263",
+   "start": 1036.9,
+   "end": 1038.86,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Ал болсо жалпы элдин акысы да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0264",
+   "start": 1039.92,
+   "end": 1042.7,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Бул сен жана бир адамдын акысынан хужуу акы бул.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0265",
+   "start": 1045.46,
+   "end": 1049.14,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Мамлекетке барып калсам, бир тиындын албашың керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0266",
+   "start": 1052.28,
+   "end": 1053.94,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Сен мамлекетте бир аманат берилди да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0267",
+   "start": 1054.28,
+   "end": 1055.4,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Сен бир тиын албашың керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0268",
+   "start": 1056.22,
+   "end": 1059.28,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Эгер ошол жерден тиын ала турган болсом, лучше барба.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0269",
+   "start": 1061.08,
+   "end": 1061.98,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Лучше башка иш кыл.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0270",
+   "start": 1063.38,
+   "end": 1065.42,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Айтат тем айлыгым жетпей атат, эмнелайын?",
+   "low_confidence_words": [
+    {
+     "word": "эмнелайын?",
+     "at": "00:17:45.000",
+     "logprob": -1.15
+    }
+   ]
+  },
+  {
+   "id": "s0271",
+   "start": 1065.78,
+   "end": 1068.56,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Айлыгың жетпей атырса, кет башка иш кыл.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0272",
+   "start": 1069.84,
+   "end": 1072.16,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Сен арамга кирип кетчиң керек эмес айлыгың жетпей атырса.",
+   "low_confidence_words": [
+    {
+     "word": "керек",
+     "at": "00:17:50.860",
+     "logprob": -1.12
+    }
+   ]
+  },
+  {
+   "id": "s0273",
+   "start": 1073.34,
+   "end": 1075.12,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Кары, бизде ошондой тургай эле түшүнүк болбоду.",
+   "low_confidence_words": [
+    {
+     "word": "бизде",
+     "at": "00:17:53.500",
+     "logprob": -1.85
+    },
+    {
+     "word": "эле",
+     "at": "00:17:54.300",
+     "logprob": -1.06
+    }
+   ]
+  },
+  {
+   "id": "s0274",
+   "start": 1075.88,
+   "end": 1079.46,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Бирөө бир жердеги ишке орношоюн деп атса, эй леви барбы экен?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0275",
+   "start": 1081.9,
+   "end": 1083.64,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Леви барбы деп сурашат да ундай.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0276",
+   "start": 1084.48,
+   "end": 1085.62,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Шабашкасы барбы экен деп.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0277",
+   "start": 1087.32,
+   "end": 1088.08,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Эй бул эмне деген?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0278",
+   "start": 1088.5,
+   "end": 1091.5,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Ошонунча элдин акысына кирип жашап өтөсүң.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0279",
+   "start": 1091.58,
+   "end": 1093.08,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Сендин өмүрүңө эмне пайда бул?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0280",
+   "start": 1093.94,
+   "end": 1095.32,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Эч бир пайдасы жок анын.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0281",
+   "start": 1096.24,
+   "end": 1098.28,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Антып жашагандан көрө жөн эле эмне?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0282",
+   "start": 1100.5,
+   "end": 1101.22,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Башка иш кыл.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0283",
+   "start": 1101.86,
+   "end": 1103.4,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Баш каа отурганың деле жакшыраак да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0284",
+   "start": 1105.84,
+   "end": 1107.04,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Себеби бул үйүңөн өтүп кетет.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0285",
+   "start": 1108.32,
+   "end": 1111.78,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Сен көп болсо ундай конкреттүү жашасан отуз-кырык жылдай жыл жашайсың.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0286",
+   "start": 1113.24,
+   "end": 1115.78,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Ундай да баа биз мектепте окуйбуз, анан университетте окуйбуз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0287",
+   "start": 1116.28,
+   "end": 1121.98,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Анан университет битирүү алты-екүч жыл эки жакка басып жүргөнүнө ундай биздин жашоо жигирма беш жаштан башталат да.",
+   "low_confidence_words": [
+    {
+     "word": "ундай",
+     "at": "00:18:39.440",
+     "logprob": -1.71
+    }
+   ]
+  },
+  {
+   "id": "s0288",
+   "start": 1123.44,
+   "end": 1125.56,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Анан ар жагына ачып барса бир кырык жыл жашайсың.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0289",
+   "start": 1128.42,
+   "end": 1129.16,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Ошол жашаң.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0290",
+   "start": 1129.7,
+   "end": 1129.98,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Бүттү.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0291",
+   "start": 1130.02,
+   "end": 1132.9,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Анан сен арамдан топтогон акчаң сага эч пайда бербейт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0292",
+   "start": 1134.18,
+   "end": 1137.38,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Сенен кийинки кимге калганы белгисиз болуп таштап кетесиң.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0293",
+   "start": 1138.08,
+   "end": 1139.86,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Ошол үчүн ошондой нерсеге киришиң керекпи?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0294",
+   "start": 1140.7,
+   "end": 1141.66,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Карсаң ундай адамдар эмне?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0295",
+   "start": 1142.16,
+   "end": 1143.76,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Акылын иштетпейт ошол нерсегечи.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0296",
+   "start": 1145.64,
+   "end": 1150.8,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Ал аз болсо дагы адалдан, адалдан келсин.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0297",
+   "start": 1151.5,
+   "end": 1157.48,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Эй Аллаһым мага аз берсе да адалдан бер деп ундай Алладан адал жол менен сура.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0298",
+   "start": 1159.5,
+   "end": 1160.46,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Аллатаала өзү эмне?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0299",
+   "start": 1160.58,
+   "end": 1163.4,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Сен адалга умтулсаң, Аллатаала адалдын эшиктирин ачат.",
+   "low_confidence_words": [
+    {
+     "word": "адалга",
+     "at": "00:19:20.820",
+     "logprob": -1.23
+    }
+   ]
+  },
+  {
+   "id": "s0300",
+   "start": 1164.08,
+   "end": 1169.38,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Өзүмүнүн ундай да адалдын эшиктири арамдын эшиктерine караганда көп.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0301",
+   "start": 1171.46,
+   "end": 1175.44,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Жашоодо эң эле аз дегенде он эсе көп болот адал.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0302",
+   "start": 1176.34,
+   "end": 1178.24,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Же болбосо жүз эсе көп.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0303",
+   "start": 1178.32,
+   "end": 1180.88,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Же болбосо адал болгон нерсе миң эсе көп.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0304",
+   "start": 1184.86,
+   "end": 1186.98,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Ундай да жүздөн бир нерсе арам.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0305",
+   "start": 1188.18,
+   "end": 1189.6,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Же миңден бир нерсе арам да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0306",
+   "start": 1190.24,
+   "end": 1195.36,
+   "chunk": "c03",
+   "asr_orthography": "ky",
+   "text": "Сен тогуз жүз токсон тогуз же токсон тогуз нерсе турса, жүзүнчү олу арамды алтасың баары.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0307",
+   "start": 1198.42,
+   "end": 1200.7,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Жашооңузду ушундай нерсеге өткөрүп алган адам бар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0308",
+   "start": 1201.32,
+   "end": 1204.58,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Эгер сен адал жол менен таба турган ырыскы таба турган жолуң толуп турат да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0309",
+   "start": 1205.62,
+   "end": 1207.94,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Балким жүздөн бир, балким миңден бир.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0310",
+   "start": 1209.56,
+   "end": 1211.76,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Эсептеп келе турган болсоң, миңден бирге чейин жетет.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0311",
+   "start": 1211.82,
+   "end": 1220.92,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Жалпы көп жашооңузда жей турган айланаңыздагы тамак-аштын түрлөрү миңге адалда бирөөсү араң да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0312",
+   "start": 1224.42,
+   "end": 1226.4,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Салыштырып келсең, ошончо көп адал нерсе бар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0313",
+   "start": 1228.68,
+   "end": 1229.62,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Анан insan эмне болот?",
+   "low_confidence_words": [
+    {
+     "word": "болот?",
+     "at": "00:20:29.380",
+     "logprob": -2.04
+    }
+   ]
+  },
+  {
+   "id": "s0314",
+   "start": 1231.94,
+   "end": 1233.9,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Ошол бардык ийим менен араңды тандайт.",
+   "low_confidence_words": [
+    {
+     "word": "менен",
+     "at": "00:20:32.920",
+     "logprob": -1.22
+    }
+   ]
+  },
+  {
+   "id": "s0315",
+   "start": 1239.04,
+   "end": 1243.02,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Бир чочконун этин жеп койбосом болбойт деп туруп, ошону жейт да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0316",
+   "start": 1243.08,
+   "end": 1244.82,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Болбосо канча түр эт турат да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0317",
+   "start": 1249.24,
+   "end": 1261.04,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Ошонун бардыгы адамдын ошол шүгүрсүзлүгүнен, канар кылбагандыгынан, Аллатаала берген нерселерге разы болбогондуктан адам аяка-баяка чуркап жүрөт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0318",
+   "start": 1261.88,
+   "end": 1265.82,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Өзүңөрдү шашпаганга үйрөтүшүңөр керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0319",
+   "start": 1266.9,
+   "end": 1267.52,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Шашпаганга.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0320",
+   "start": 1269.88,
+   "end": 1272.16,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Шашкан адамдар дайым уткура берет, ошону билгиле.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0321",
+   "start": 1273.2,
+   "end": 1275.62,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Сен шашып бул жерге жеттим, азыр жуу эте рахат жеп аламын.",
+   "low_confidence_words": [
+    {
+     "word": "эте",
+     "at": "00:21:14.860",
+     "logprob": -1.33
+    },
+    {
+     "word": "рахат",
+     "at": "00:21:15.060",
+     "logprob": -1.27
+    },
+    {
+     "word": "жеп",
+     "at": "00:21:15.180",
+     "logprob": -1.06
+    },
+    {
+     "word": "аламын.",
+     "at": "00:21:15.420",
+     "logprob": -1.5
+    }
+   ]
+  },
+  {
+   "id": "s0322",
+   "start": 1276.06,
+   "end": 1277.86,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Устаз адашкан окшойт деп ойлобогула.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0323",
+   "start": 1279.38,
+   "end": 1280.74,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Шашсаңар дайым уткурасыңар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0324",
+   "start": 1285.68,
+   "end": 1286.72,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Өт нерседен уткурасыңар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0325",
+   "start": 1287.14,
+   "end": 1289.04,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Ким шашылса, уткура берет.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0326",
+   "start": 1289.66,
+   "end": 1293.62,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Шашылбай ар бир нерсени өзүнүн убагы келгенде жасаган адам утат.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0327",
+   "start": 1294.98,
+   "end": 1299.1,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Карап көргүлөңөр, Аллатаала жараткан нерселердин ичинен бир шашкан нерсени көрдүңөрбү?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0328",
+   "start": 1302.96,
+   "end": 1305.3,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Сен туулганда сразу чоңойуп кеткен жоксуң го.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0329",
+   "start": 1306.66,
+   "end": 1309.04,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Шашпай убагы келгенде чоңоюп тастыр ал.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0330",
+   "start": 1310.3,
+   "end": 1311.8,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Туулуп түрлө сразу чоңойуп кеткен жок.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0331",
+   "start": 1311.86,
+   "end": 1312.96,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Буттарың кыйшайып кетмек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0332",
+   "start": 1313.28,
+   "end": 1321.979,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Үстүндөгү эмеңди көтөрө албай сөөктөрүң бышып, акырындык менен жетилип, ошол сенин үстүндө телен көтөрө турган болгонон бойүң өсүп чоңоёт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0333",
+   "start": 1322.94,
+   "end": 1326.52,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Бир алманын гүлү жазда гүлдеп туруп сразу бышып алган жок па?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0334",
+   "start": 1328.74,
+   "end": 1330.66,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Шашпай өзүнүн убакыты менен жетил.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0335",
+   "start": 1331.0,
+   "end": 1331.3,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Не болот?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0336",
+   "start": 1331.82,
+   "end": 1332.1,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Бышат.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0337",
+   "start": 1332.5,
+   "end": 1336.56,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Анан ошол эле алманы эрте рак бышырып койот го искусственный жол менен.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0338",
+   "start": 1337.32,
+   "end": 1338.16,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Даамы болбойт да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0339",
+   "start": 1341.12,
+   "end": 1341.96,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Шашып кетти да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0340",
+   "start": 1343.64,
+   "end": 1344.5,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Даамы жок болуп калат.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0341",
+   "start": 1344.9,
+   "end": 1346.64,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Ан эн өзүнүн убагы келгенде мисалы.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0342",
+   "start": 1347.62,
+   "end": 1352.26,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Мурда мен тез жаш кезимде алма терчүмүн дагы анан.",
+   "low_confidence_words": [
+    {
+     "word": "кезимде",
+     "at": "00:22:28.880",
+     "logprob": -1.32
+    }
+   ]
+  },
+  {
+   "id": "s0343",
+   "start": 1353.54,
+   "end": 1359.58,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Алмаларды терип алып койгондон кийин эң үстүнө бир шакты калтырып койчумунда он-он бешдей алманы.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0344",
+   "start": 1360.84,
+   "end": 1367.64,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Ана тез ноябрь айына келгенде кар жааганда жака кырылып баяна түшүрүп жечем да.",
+   "low_confidence_words": [
+    {
+     "word": "айына",
+     "at": "00:22:42.320",
+     "logprob": -1.17
+    }
+   ]
+  },
+  {
+   "id": "s0345",
+   "start": 1368.42,
+   "end": 1369.84,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Ушунчалык даамына кирет да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0346",
+   "start": 1370.36,
+   "end": 1371.42,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Өзүнүн убагы жетти да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0347",
+   "start": 1373.56,
+   "end": 1378.82,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Аллатаала жаратканына биздин келгенде природада эч нерсе шашпайт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0348",
+   "start": 1380.56,
+   "end": 1381.76,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Анан эмнеге сен шашып жүрөсүң?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0349",
+   "start": 1384.26,
+   "end": 1384.62,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Баян.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0350",
+   "start": 1389.8,
+   "end": 1390.68,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Эч нерсе шашпайт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0351",
+   "start": 1391.52,
+   "end": 1395.36,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Ошо адам өзүнүн ичин, içки сезимдер шашпаганга үйрөтүш керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0352",
+   "start": 1397.34,
+   "end": 1399.76,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Шашкан адамдардын бардыгы адашып жүрөт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0353",
+   "start": 1400.64,
+   "end": 1402.18,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Ажырашып кеткен үй-бүлөлөр деле кирет.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0354",
+   "start": 1402.36,
+   "end": 1404.3,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Устаз шашып кетип талагын берип жибердим.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0355",
+   "start": 1405.28,
+   "end": 1407.24,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Шашып кетип туура эмес кызга үйлөнүп алыпмын.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0356",
+   "start": 1408.22,
+   "end": 1409.4,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Толуп турат мындай нерселер.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0357",
+   "start": 1411.44,
+   "end": 1416.28,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Бир кызды көрүп калды да, ашык болуп калды да, шашылып жүрөгү элеп-желеп болуп барып үйлөнүп алды.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0358",
+   "start": 1417.1,
+   "end": 1419.2,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Эгер сен башка рухта ошо түшүнүккө жетишиң керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0359",
+   "start": 1420.46,
+   "end": 1423.34,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Ар бир адамдын түшүнүгүнө жараша жашоосу болот.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0360",
+   "start": 1425.18,
+   "end": 1428.32,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Сен ошон үчүн түшүнүгүңдү өзгөрт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0361",
+   "start": 1429.26,
+   "end": 1429.6,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Оңдо.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0362",
+   "start": 1431.04,
+   "end": 1434.98,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Көп окуп жашоодо түшүнүгүңдү өзгөртүшүң керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0363",
+   "start": 1435.66,
+   "end": 1436.36,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Үйрөнүшүң керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0364",
+   "start": 1440.18,
+   "end": 1442.2,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Шондун бардыгына шашпай жетиш керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0365",
+   "start": 1443.66,
+   "end": 1452.6,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Мисалы, кээ бир адамдарды окуйт десе, мисалы, бүгүнкү күндө биздин эмнеде мектептен, университеттен программаларда шашылыш окутылат.",
+   "low_confidence_words": [
+    {
+     "word": "университеттен",
+     "at": "00:24:09.579",
+     "logprob": -2.05
+    }
+   ]
+  },
+  {
+   "id": "s0366",
+   "start": 1455.74,
+   "end": 1456.78,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Шашылыш окутылат.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0367",
+   "start": 1456.86,
+   "end": 1462.66,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Мисалы, университетке барсаң деле, мектепке барсаң деле он, он эки, он беш предмет окутат да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0368",
+   "start": 1464.32,
+   "end": 1465.12,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Бул шашылуу да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0369",
+   "start": 1465.98,
+   "end": 1468.56,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Ал таптакыр сага кереги жок нерсени деле окутуп берет.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0370",
+   "start": 1470.44,
+   "end": 1477.24,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Ошонун ордуна бир окуучуга бир эмнеде төрт же беш эле предмет окутса, ошону мыктыгын өздөштүрөт да.",
+   "low_confidence_words": [
+    {
+     "word": "эле",
+     "at": "00:24:34.140",
+     "logprob": -2.58
+    }
+   ]
+  },
+  {
+   "id": "s0371",
+   "start": 1478.94,
+   "end": 1482.28,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Анан кийинкисин дагы беш өөнү берсе, дагы мыктыгын өздөштүрөт.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0372",
+   "start": 1482.74,
+   "end": 1483.26,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Негизи ошон.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0373",
+   "start": 1483.68,
+   "end": 1485.78,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Ал биз болсо шашылып баарын берип салабыз дагы.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0374",
+   "start": 1486.12,
+   "end": 1488.94,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Баягы кайсыны окушту билбей турганы окуганы болот да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0375",
+   "start": 1490.38,
+   "end": 1494.68,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Жана адам үчүн жана бала үчүн окубай койгон бутчу да окугандан көбүрөөк.",
+   "low_confidence_words": [
+    {
+     "word": "жана",
+     "at": "00:24:51.160",
+     "logprob": -1.25
+    },
+    {
+     "word": "бала",
+     "at": "00:24:51.400",
+     "logprob": -2.74
+    },
+    {
+     "word": "үчүн",
+     "at": "00:24:51.660",
+     "logprob": -1.11
+    }
+   ]
+  },
+  {
+   "id": "s0376",
+   "start": 1494.72,
+   "end": 1495.14,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Себеби эмнеге?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0377",
+   "start": 1495.66,
+   "end": 1496.5,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Ал жетишпей калат.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0378",
+   "start": 1496.72,
+   "end": 1499.28,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Себеби бардык эмне шашылып кетип аткан үчүн.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0379",
+   "start": 1499.82,
+   "end": 1502.04,
+   "chunk": "c04",
+   "asr_orthography": "ky",
+   "text": "Адамдар ошондой жашоону шашылыш кылып түзүп алган.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0380",
+   "start": 1506.12,
+   "end": 1508.72,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Барлық нәрсе өзінің орды, планымен болу керек.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0381",
+   "start": 1511.4,
+   "end": 1515.1,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Де, неге де он бесінші, он алтыншы жылдарды айтып жүрген.",
+   "low_confidence_words": [
+    {
+     "word": "неге",
+     "at": "00:25:12.000",
+     "logprob": -1.14
+    }
+   ]
+  },
+  {
+   "id": "s0382",
+   "start": 1515.74,
+   "end": 1519.94,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Біз Атамбаевтың заманында артта қалыптамыз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0383",
+   "start": 1520.86,
+   "end": 1521.94,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Алдыда болуымыз керек еді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0384",
+   "start": 1522.06,
+   "end": 1525.28,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Жашоуыыз алдыға кетіп тұрады, өзіміз артта кетіп тұрамыз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0385",
+   "start": 1526.64,
+   "end": 1528.52,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Он жыл артта қалып кеттік деп.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0386",
+   "start": 1529.06,
+   "end": 1529.28,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Неге?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0387",
+   "start": 1530.16,
+   "end": 1531.88,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Гөбею процесі жүре берді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0388",
+   "start": 1532.9,
+   "end": 1534.76,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Біздің өну процесі жүрмей қойды.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0389",
+   "start": 1535.0,
+   "end": 1537.24,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Мысалы, біз басқа да нәрселерге түсіп алдық.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0390",
+   "start": 1537.3,
+   "end": 1541.38,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Осылардың барлық адамдардың ішкі сезіммен шашылысының нәтижесі негізі.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0391",
+   "start": 1544.1,
+   "end": 1549.84,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Ол адамдарға бір аманат жүктелген сәтте де шашылып, бірінші өзіне алып алады да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0392",
+   "start": 1550.52,
+   "end": 1554.56,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Бірінші мемлекетте бұйырылған нәрсені атқар, анаң саған келеді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0393",
+   "start": 1555.32,
+   "end": 1556.32,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Ташпай тұрып тұр, келеді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0394",
+   "start": 1557.62,
+   "end": 1559.58,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Ал бірінші өзіне алып алады да, жаңа іс бітпейді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0395",
+   "start": 1560.1,
+   "end": 1562.32,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Азыр да еле қоғамымызда адамдар осындай жашайды.",
+   "low_confidence_words": [
+    {
+     "word": "еле",
+     "at": "00:26:00.480",
+     "logprob": -1.35
+    }
+   ]
+  },
+  {
+   "id": "s0396",
+   "start": 1563.96,
+   "end": 1566.22,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Кішкендей ақша келсе, бір ақша тиіссе бірінші не қылады?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0397",
+   "start": 1566.92,
+   "end": 1574.2,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Мысалы, бір адамға, бір іс жасап жатқан, бір проект қылып жатқан адамға бүгінгі күнде ақша берсең бірінші не?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0398",
+   "start": 1575.46,
+   "end": 1576.32,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Машина алып алады да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0399",
+   "start": 1577.38,
+   "end": 1581.72,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Жаңа істі бітіргеннің орнына өзіне машина алып алады не бір үй алып алады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0400",
+   "start": 1581.76,
+   "end": 1583.7,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Анаң қалғанымен бітірем, мұндай қылам деген.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0401",
+   "start": 1584.12,
+   "end": 1586.06,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Бүтін адамдардың ойы сондай болып қалады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0402",
+   "start": 1586.06,
+   "end": 1586.9,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Шашма болып қалады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0403",
+   "start": 1588.66,
+   "end": 1590.46,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Шашылу шайтаннан дейді бізде.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0404",
+   "start": 1591.54,
+   "end": 1593.9,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Бұл да хадиске лайық айтылған сөз негізі.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0405",
+   "start": 1594.36,
+   "end": 1595.56,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Шайтан шаштырады дайыма.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0406",
+   "start": 1596.7,
+   "end": 1601.78,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Ол үшін осы шашылу дағы шүкірсіздікке алып келеді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0407",
+   "start": 1603.0,
+   "end": 1605.02,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Адамның шүкірсіздігін алып келеді шашылу да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0408",
+   "start": 1606.1,
+   "end": 1607.58,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Сен шүкір қылмайсың, шашылып жатқаныңда.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0409",
+   "start": 1613.32,
+   "end": 1615.66,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Шүкіршілік деген бұл өте үлкен тема негізі.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0410",
+   "start": 1616.7,
+   "end": 1618.56,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Мұны кейін уағыз келгенде өтеміз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0411",
+   "start": 1618.72,
+   "end": 1620.04,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Шүкіршілік өзіңше бір тема.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0412",
+   "start": 1621.34,
+   "end": 1621.78,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Мысалы.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0413",
+   "start": 1622.44,
+   "end": 1626.18,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Ақида ішінде.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0414",
+   "start": 1626.24,
+   "end": 1626.62,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Шүкіршілік.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0415",
+   "start": 1626.66,
+   "end": 1632.88,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Біз бұл ақиданың өзінің негізін өтіп біткеннен кейін осыларға өтеміз да ақырын.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0416",
+   "start": 1634.04,
+   "end": 1637.96,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Әрбір немеге алды өзінше бір тема қылып өтеміз иншалла.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0417",
+   "start": 1638.76,
+   "end": 1644.18,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Мысалы, адам шүкіршілікке жеткен негізі шүкіршіліктің ең жоғарғы дәрежесі бұл намаз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0418",
+   "start": 1645.4,
+   "end": 1648.42,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Бір күнде бес уақыт намаз оқу Аллаһтағалаға шүкіршілік.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0419",
+   "start": 1649.1,
+   "end": 1654.94,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Аллаһ саған берген барлық нәрсеге разы болған адам сөзсіз бес уақыт намазға жығылады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0420",
+   "start": 1658.64,
+   "end": 1665.92,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Аллаһтағала \"Сіздер сұравасыңдар дағы мен сіздерге есепсіз сан жетпей тұрған неамат бердім\" дейді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0421",
+   "start": 1666.82,
+   "end": 1668.08,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Құранда аяттың мәнісінде.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0422",
+   "start": 1668.82,
+   "end": 1670.48,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Шұншалық көп неамат бердім.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0423",
+   "start": 1670.6,
+   "end": 1675.9,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "\"Егер мен берген неаматтарды есептей тұрған болсаңдар, саныңар төгіліп қалады\" дейді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0424",
+   "start": 1677.5,
+   "end": 1679.36,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Шұншалық көп неамат бердім дейді Аллаһтағала.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0425",
+   "start": 1679.7,
+   "end": 1684.06,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Шұншалық саған көп неамат берген Аллаһтағалаға сен разы болмайсың да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0426",
+   "start": 1685.64,
+   "end": 1689.54,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Намаз оқымаған адам Аллаһтың берген нәрседен разы болмаған адам.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0427",
+   "start": 1691.4,
+   "end": 1692.6,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Ол адам да шүкірсіз адам.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0428",
+   "start": 1700.96,
+   "end": 1703.98,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Намазға жеткен адам шүкіршілікке келген болады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0429",
+   "start": 1705.2,
+   "end": 1706.1,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Құдайға разы болады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0430",
+   "start": 1706.62,
+   "end": 1712.12,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Жашоысына разы болған, Аллаһ берген нәрселерге разы болған адам сөзсіз намаз оқиды.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0431",
+   "start": 1712.16,
+   "end": 1717.1,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "\"Әлhamдуллиләһ, Құдайға шүкір\" деп оймен жетпейді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0432",
+   "start": 1719.2,
+   "end": 1720.8,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Сен қимыл-әрекетпен көрсет.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0433",
+   "start": 1721.34,
+   "end": 1723.08,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Күнде бес уақыт тұрықты тұрып бер.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0434",
+   "start": 1723.6,
+   "end": 1724.28,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Аллаһның алдында.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0435",
+   "start": 1724.46,
+   "end": 1726.1,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Аллаһын мақтап, зікір қылып.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0436",
+   "start": 1727.56,
+   "end": 1729.34,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Міне осы шүкіршілік.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0437",
+   "start": 1735.4,
+   "end": 1736.02,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Біз осыған үшін",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0438",
+   "start": 1738.48,
+   "end": 1742.92,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "шүкірсіздікке балдарымызды дағы, айнала-шөрімізді де шүкірсіздікке тәрбиелейміз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0439",
+   "start": 1743.16,
+   "end": 1744.8,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Негізі қоғамымыз сондай болып бара жатыр да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0440",
+   "start": 1745.74,
+   "end": 1746.9,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Шүкіршілікті үйренбей жатыр.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0441",
+   "start": 1747.14,
+   "end": 1752.56,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Шүкір, шүкір, шүкір болған авалдардың жүректен шындап шүкіршілікке жеткенде адам өзгеріп кетеді сөзсіз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0442",
+   "start": 1755.32,
+   "end": 1756.9,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Шүкіршілік - бұл өзіңше бір керемет.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0443",
+   "start": 1757.4,
+   "end": 1758.54,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Осы үшін Аллаһтағала Құранда дейді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0444",
+   "start": 1758.64,
+   "end": 1759.84,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "[қазақша Құран аяты]",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0445",
+   "start": 1763.52,
+   "end": 1768.54,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "\"Егер шүкір қылған болсаңдар, мен арттырып, көбейтіп, кеңейтіп беремін\" дейді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0446",
+   "start": 1768.62,
+   "end": 1771.1,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "\"Үстіне қосып беремін тағы шүкір қылған болсаң\".",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0447",
+   "start": 1771.1,
+   "end": 1785.32,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "[қазақша Құран аяты] \"Егер сіздер менің берген нәрселеріме күпірлік қылып, нанқұрлық қыла тұрған болсаңдар, біліп қойлар менің азабым қатты дейді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0448",
+   "start": 1786.16,
+   "end": 1787.16,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Өте қатты азабым\".",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0449",
+   "start": 1788.72,
+   "end": 1793.28,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Яғни, insan шүкір қылған болса, Аллаһтағала осы шүкіршілігіне сөзсіз жауап береді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0450",
+   "start": 1795.06,
+   "end": 1801.18,
+   "chunk": "c05",
+   "asr_orthography": "kk",
+   "text": "Егер insan нанқұрлық қылып, күпірлік қылған болса, осы Аллаһтағала берген нәрселерге қапырлық қылған болса.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0451",
+   "start": 1805.24,
+   "end": 1807.34,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Қапыр деген сөзде кефәра деген сөз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0452",
+   "start": 1807.86,
+   "end": 1814.38,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Адамның өзінің ішіндегі разышылықты биліп тұрған нәрсені жасырып қою да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0453",
+   "start": 1815.48,
+   "end": 1822.44,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Құдайға болған шүкіршілікті жасырып, разы болмай қоюы сол кефәра өзі.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0454",
+   "start": 1823.48,
+   "end": 1824.14,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Қапырлық қылу.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0455",
+   "start": 1824.2,
+   "end": 1834.48,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "[хабарсыз] Ал, ішіндегі шүкір қыла тұрған нәрсе бар да, соны жабып, жасырып қойыпты.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0456",
+   "start": 1836.16,
+   "end": 1837.08,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Бияқа шығарып қояды.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0457",
+   "start": 1837.66,
+   "end": 1839.18,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Көрсе де, көрмекші емес болып көреді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0458",
+   "start": 1840.52,
+   "end": 1846.44,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Бияқтан баяғы өзінің нафсы қалауы басқа нәрсені, арзулары басқа нәрсені қалап тұрады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0459",
+   "start": 1846.52,
+   "end": 1851.14,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Анан insan Аллаға қыла тұрған шүкіршілігін арақа түртіп қойыпты.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0460",
+   "start": 1851.66,
+   "end": 1852.56,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Ол қапырлық.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0461",
+   "start": 1859.76,
+   "end": 1862.88,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Шет елдерде түсіп [хабарсыз]",
+   "low_confidence_words": [
+    {
+     "word": "түсіп",
+     "at": "00:31:00.820",
+     "logprob": -1.28
+    }
+   ]
+  },
+  {
+   "id": "s0462",
+   "start": 1865.36,
+   "end": 1869.54,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Библия егер қай-қайлы адамдар қанша жасы болып [хабарсыз]",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0463",
+   "start": 1874.1,
+   "end": 1876.46,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Бірінші түскен кітап бұл Торат.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0464",
+   "start": 1876.9,
+   "end": 1877.94,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Муса алейхисаламға түскен.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0465",
+   "start": 1878.78,
+   "end": 1883.7,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Бұл имелерден име так мағлұмат жоқ қайсы жылдарда.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0466",
+   "start": 1883.74,
+   "end": 1886.72,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Бірақ приблизительно бір жарым мың жыл біздің заманға дейін.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0467",
+   "start": 1887.52,
+   "end": 1888.88,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Ол уақыттарда түскен кітап.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0468",
+   "start": 1889.88,
+   "end": 1894.12,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Тораттан кейін дағы бір толықтырушы болып Забур түседі.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0469",
+   "start": 1894.94,
+   "end": 1895.98,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Бұл Дауыл алейхисаламға.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0470",
+   "start": 1897.14,
+   "end": 1898.12,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Дауыл алейхисаламға түседі.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0471",
+   "start": 1898.2,
+   "end": 1904.96,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Бұл осы ол жаңа Бани Израиль қоғамы имеге келіп, жайғасқаннан кейін біздерге, бұл территорияға келіп жайғасады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0472",
+   "start": 1905.0,
+   "end": 1905.82,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Осы Палестинаға.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0473",
+   "start": 1906.24,
+   "end": 1908.04,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Осы ол жерден Забур түседі.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0474",
+   "start": 1910.18,
+   "end": 1915.42,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Забур түскеннен кейін тағы бір топ жылдардан кейін Інжіл түскен.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0475",
+   "start": 1916.42,
+   "end": 1917.64,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Бұл Иса алейхисаламға түскен.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0476",
+   "start": 1918.38,
+   "end": 1920.14,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Орталарында да пайғамбарлар болған.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0477",
+   "start": 1920.76,
+   "end": 1923.479,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Сол пайғамбарлар да сол кітап бойынша үкім жүргізіп жүрген.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0478",
+   "start": 1926.4,
+   "end": 1929.34,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Анан бұлар қантип өзгеріп бастаған?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0479",
+   "start": 1931.72,
+   "end": 1937.46,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Негізінен қай-қайлы адамдардың нафси шүкірсіздігі араласқан болып жатыр.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0480",
+   "start": 1940.7,
+   "end": 1941.68,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Мындай, мысалы...",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0481",
+   "start": 1944.38,
+   "end": 1945.76,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Ал уақытта кітап жоқ болған.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0482",
+   "start": 1947.68,
+   "end": 1951.8,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Бір айылда, бір шаһарда, бірде екі-үш адамда кітап болған да негізі.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0483",
+   "start": 1952.92,
+   "end": 1961.14,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Ана осы ол кітапты же бір алым, же бір топ алымдар отырып өзгертіп жіберген.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0484",
+   "start": 1962.32,
+   "end": 1963.98,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Аларды сатып алған.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0485",
+   "start": 1964.0,
+   "end": 1964.82,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Мысалы, келіп тұрып.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0486",
+   "start": 1967.2,
+   "end": 1967.56,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Ораза.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0487",
+   "start": 1970.42,
+   "end": 1974.2,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Ораза тұтқанда жайындағы ыстықта қиналып кетті да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0488",
+   "start": 1975.18,
+   "end": 1976.3,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Ал жақ テ ン бұл ыстық болды.",
+   "low_confidence_words": [
+    {
+     "word": "テ",
+     "at": "00:32:55.500",
+     "logprob": -1.34
+    },
+    {
+     "word": "ン",
+     "at": "00:32:55.560",
+     "logprob": -1.34
+    }
+   ]
+  },
+  {
+   "id": "s0489",
+   "start": 1976.4,
+   "end": 1981.6,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Су ішіп болмай қалғанда мына бір құрдын алтынды алып келіп қойып, кітапқа жазып бер.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0490",
+   "start": 1982.8,
+   "end": 1985.04,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Отырып, еденде шоң имелер болған да, теологтар.",
+   "low_confidence_words": [
+    {
+     "word": "еденде",
+     "at": "00:33:03.160",
+     "logprob": -1.2
+    },
+    {
+     "word": "шоң",
+     "at": "00:33:03.460",
+     "logprob": -1.49
+    }
+   ]
+  },
+  {
+   "id": "s0491",
+   "start": 1986.68,
+   "end": 1987.66,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Су ішсе болады деп.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0492",
+   "start": 1989.48,
+   "end": 1990.68,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Осы алымдардың ортасында.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0493",
+   "start": 1991.74,
+   "end": 1992.88,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Оны сатып алған біреулер.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0494",
+   "start": 1994.6,
+   "end": 1999.52,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Осындай ақша төлеп отырып, біреулер аяттар, имелер өзгеріп бастаған.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0495",
+   "start": 2001.9,
+   "end": 2003.36,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Кітап өзгеріп бастаған.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0496",
+   "start": 2003.7,
+   "end": 2008.12,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Анан ел омый Господь деп қайырылса, омый атас деген.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0497",
+   "start": 2008.44,
+   "end": 2010.1,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Осы ол атас деген сөзді кіргізген.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0498",
+   "start": 2010.18,
+   "end": 2014.12,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Анан алай ойлайды да, біз Құдайдың баласы екенбіз деп кітапта атас деп тұрады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0499",
+   "start": 2015.92,
+   "end": 2022.76,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Осы ол кітап Тора, Забур, Інжілді өзгертуге берген вариантты бұлардың әдеп-ақылағын бұзып үлгерген.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0500",
+   "start": 2024.0,
+   "end": 2027.52,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Мен осы ол Тора, Забур, Інжілдің барлығын оқып отырып, мына сені түсіндім.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0501",
+   "start": 2028.42,
+   "end": 2034.54,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Осы ол кітапты тілеңдеп жасасаң, осы ол кітаптің логикасын атқарсаң, әдеп-ақылағың бұзылып кетеді екен да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0502",
+   "start": 2035.9,
+   "end": 2036.98,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Ішіндегі логикасы бар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0503",
+   "start": 2037.96,
+   "end": 2041.92,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Мысалы, Құранның өзінің логикасы бар да, хадистердің өзінің логикасы бар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0504",
+   "start": 2042.36,
+   "end": 2046.3,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Осындайлай Библияның ішіндегі логикамен жасасаң, әдебің бұзылып кетеді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0505",
+   "start": 2046.48,
+   "end": 2047.5,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Қадімгідей бұзылып кетеді да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0506",
+   "start": 2047.56,
+   "end": 2055.34,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "[хабарсыз] текстерді оқып жатқаны үшін Библияны оқыған адамдар бұзылып- О, бұзылып кетеді қадімгідей.",
+   "low_confidence_words": [
+    {
+     "word": "үшін",
+     "at": "00:34:10.959",
+     "logprob": -1.11
+    }
+   ]
+  },
+  {
+   "id": "s0507",
+   "start": 2055.42,
+   "end": 2057.22,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Себебі ол кітапта осындай рұқсат беріп жатыр.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0508",
+   "start": 2059.06,
+   "end": 2061.62,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Мысалы, Лұт алейхиссаламның оқиғасы бар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0509",
+   "start": 2061.68,
+   "end": 2063.0,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Лұт алейхиссаламның қоғамы не болады?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0510",
+   "start": 2064.06,
+   "end": 2065.9,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Тас жаяды, жер астын-үстін болады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0511",
+   "start": 2066.52,
+   "end": 2067.28,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Қоғамы жоқ болады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0512",
+   "start": 2067.82,
+   "end": 2072.44,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Лұт алейхиссаламның аялы да осы ол мушрик қапырлармен бірге жоқ болады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0513",
+   "start": 2072.94,
+   "end": 2075.3,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Лұт алейхиссалам қыздарын ертіп шығып кетеді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0514",
+   "start": 2077.3,
+   "end": 2081.58,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Ал Құранда осы ол Лұт алейхиссалам өзіне иман келтіргендермен бірге шығып кетеді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0515",
+   "start": 2082.6,
+   "end": 2084.26,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Ал шығып кеткеннен да шемін оқығаны жоқ.",
+   "low_confidence_words": [
+    {
+     "word": "да",
+     "at": "00:34:43.300",
+     "logprob": -1.41
+    },
+    {
+     "word": "шемін",
+     "at": "00:34:43.460",
+     "logprob": -2.3
+    }
+   ]
+  },
+  {
+   "id": "s0516",
+   "start": 2085.48,
+   "end": 2086.34,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Бірақ Библияда бар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0517",
+   "start": 2089.24,
+   "end": 2090.04,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Барып не қылады?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0518",
+   "start": 2091.46,
+   "end": 2092.98,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Ал қыздарымен кетті дейді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0519",
+   "start": 2093.86,
+   "end": 2096.02,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Тоға бар бір үңгірге барып жасайды, бір жерге барып.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0520",
+   "start": 2096.7,
+   "end": 2098.28,
+   "chunk": "c06",
+   "asr_orthography": "kk",
+   "text": "Анан қыздарынан балалы болды дейді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0521",
+   "start": 2100.06,
+   "end": 2101.54,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Бұл саған нені рұқсат беруде?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0522",
+   "start": 2102.46,
+   "end": 2104.32,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Не деген чоң күнәні рұқсат беруде?",
+   "low_confidence_words": [
+    {
+     "word": "чоң",
+     "at": "00:35:02.900",
+     "logprob": -1.42
+    }
+   ]
+  },
+  {
+   "id": "s0523",
+   "start": 2105.86,
+   "end": 2106.66,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Бұл Библияда келеді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0524",
+   "start": 2106.68,
+   "end": 2107.22,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Осы үшін айтамын.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0525",
+   "start": 2107.26,
+   "end": 2112.0,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Библияны оқыған адам да, басқа нәрсені түсінбей тұрып, Библияны оқыған адамның адеп-ақылдары бұзылып кетеді.",
+   "low_confidence_words": [
+    {
+     "word": "да,",
+     "at": "00:35:08.320",
+     "logprob": -1.17
+    }
+   ]
+  },
+  {
+   "id": "s0526",
+   "start": 2114.64,
+   "end": 2115.1,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Таң қалушы.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0527",
+   "start": 2115.16,
+   "end": 2116.06,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Мұндайлар өте көп.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0528",
+   "start": 2116.46,
+   "end": 2119.48,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Мен азай бір топ жерін ұмытып қалдым да, кітапты оқып қойып, көп жыл болды.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0529",
+   "start": 2119.52,
+   "end": 2126.62,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Бірақ осы бір уақытта әмелерге баптисттерге жақауын, өлеріні мені көп әмеге шақырып жүрді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0530",
+   "start": 2128.4,
+   "end": 2137.34,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Диалогқа шақырып, талас-тартысқа шақырған уақытта барғанымда даярдану үшін бір топ жыл оқығам, ізденетін Біблияны.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0531",
+   "start": 2139.32,
+   "end": 2140.8,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Аларға да әмел келтіру үшін.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0532",
+   "start": 2141.2,
+   "end": 2142.98,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Мысалы, қайсыбіреуін ұмытып қалдым.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0533",
+   "start": 2144.14,
+   "end": 2149.98,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Якуб алейхиссалам жолда боратып, Құдайға жолықып, Құдайменен күресіп кетеді деген жер бар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0534",
+   "start": 2150.04,
+   "end": 2155.5,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "[күлу] Таң қаласың да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0535",
+   "start": 2162.6,
+   "end": 2166.04,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Христиан дінінде де денге талып алмайды.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0536",
+   "start": 2166.78,
+   "end": 2172.84,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Мысалы, ислам дінінде денге талып білетін кісілер талып кетсе, көп күнге барып қайтырпайды.",
+   "low_confidence_words": [
+    {
+     "word": "талып",
+     "at": "00:36:09.640",
+     "logprob": -1.03
+    }
+   ]
+  },
+  {
+   "id": "s0537",
+   "start": 2172.94,
+   "end": 2176.28,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Біз біреуге кеткеніміз кезде барып, дінге шақыра аламыз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0538",
+   "start": 2176.86,
+   "end": 2181.68,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Негізі оған христиан дінінде де сол нәрсе жарамайды.",
+   "low_confidence_words": [
+    {
+     "word": "оған",
+     "at": "00:36:17.200",
+     "logprob": -1.12
+    }
+   ]
+  },
+  {
+   "id": "s0539",
+   "start": 2181.82,
+   "end": 2185.36,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Енджиль бастап Енджильден тарату үшін мынандай бір нәрсе болған.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0540",
+   "start": 2188.12,
+   "end": 2188.42,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Болады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0541",
+   "start": 2188.9,
+   "end": 2194.04,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Бұл енді негізінде Енджильдің Иса алейхиссаламнан айтам.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0542",
+   "start": 2194.14,
+   "end": 2197.58,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Иса алейхиссаламның негізгі бір миссиясы бірінші таухид болған.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0543",
+   "start": 2198.0,
+   "end": 2198.44,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Таухид.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0544",
+   "start": 2199.24,
+   "end": 2200.42,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Алланың жалғыздығын түсіндіру.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0545",
+   "start": 2200.62,
+   "end": 2203.58,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Екіншісі, ал сүйіншілеуші пайғамбар болған.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0546",
+   "start": 2205.0,
+   "end": 2205.74,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Елге не қылған?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0547",
+   "start": 2205.82,
+   "end": 2206.62,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Әй, адам баласы!",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0548",
+   "start": 2207.66,
+   "end": 2210.82,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Он мың жылдан бері күткен пайғамбар менен кейін келеді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0549",
+   "start": 2214.14,
+   "end": 2215.66,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Бүт жерге ескертілген.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0550",
+   "start": 2216.66,
+   "end": 2220.16,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Барлық пайғамбарлардан Алла Тағала сөз алған, уада алған.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0551",
+   "start": 2220.62,
+   "end": 2222.58,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Осы пайғамбар келгенде біз жардам береміз.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0552",
+   "start": 2223.0,
+   "end": 2226.14,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Өз өзіңді қолымызға ескертеміз деп уада берген барлық пайғамбарлар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0553",
+   "start": 2227.02,
+   "end": 2234.3,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Барлығы күткен барлық ел үшін пайғамбар Мұхаммед алейхиссалам деген бір пайғамбар келеді деп бүт барлығы хабардар болған.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0554",
+   "start": 2234.34,
+   "end": 2237.0,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Негізі бұл Құранда аят та келеді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0555",
+   "start": 2237.1,
+   "end": 2238.34,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Барлығы хабардар болған.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0556",
+   "start": 2239.54,
+   "end": 2241.82,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Жер, бүт жерде жасаған ел хабардар болған.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0557",
+   "start": 2242.48,
+   "end": 2244.48,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Ана барлығы күткен алғышыны келісі.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0558",
+   "start": 2245.66,
+   "end": 2249.52,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Ана күткен үшін осы ол кісі менен кейін келеді деп сүйіншілеген.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0559",
+   "start": 2250.62,
+   "end": 2251.66,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Ал сүйінші таратқан.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0560",
+   "start": 2254.76,
+   "end": 2256.84,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Бірінші таухидті үйреткен, ана сүйіншілеген.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0561",
+   "start": 2256.96,
+   "end": 2258.28,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Бүт жерге барғанда сондай болған.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0562",
+   "start": 2259.42,
+   "end": 2262.72,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Алланың жалғыздығын үйрету, үйретуші болды.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0563",
+   "start": 2263.06,
+   "end": 2265.84,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Олардың миссиясы сүйіншіні тарату, тарату керек болды да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0564",
+   "start": 2266.94,
+   "end": 2286.4,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Ана пайғамбар алты жүз он үшінші жылдарда пайғамбарлық келуде пайғамбарлық келіп тұрып, бияққа қарап Византия, Персия, Египет, Эфиопия жақтарға адамдарды жөнелткенде Ла илаха иллаллаһ Мухаммадур Расулуллах дегенде жаңағылар кітаптан қарап, осы пайғамбар келді дейтін түрлі иман келтіруі керек болды да.",
+   "low_confidence_words": [
+    {
+     "word": "жүз",
+     "at": "00:37:48.540",
+     "logprob": -1.05
+    }
+   ]
+  },
+  {
+   "id": "s0565",
+   "start": 2291.78,
+   "end": 2293.14,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Ананың не қылған?",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0566",
+   "start": 2293.58,
+   "end": 2297.7,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Иса алейхиссаламның хавариндеріндегі адамдар өлтіреміз деп тауып алмай тұрып алған.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0567",
+   "start": 2297.76,
+   "end": 2299.56,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Олар негізі оны тарату үшін кеткен.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0568",
+   "start": 2300.06,
+   "end": 2304.86,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Ананың бұл негізі христиан дінінде меңіндінші жылдардан кейін тараған.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0569",
+   "start": 2305.28,
+   "end": 2309.4,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Онда Уже пайғамбар келгеннен кейін ал діннен ешқандай смыслы қалмай.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0570",
+   "start": 2311.34,
+   "end": 2312.26,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Библияны оқысаңдар,",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0571",
+   "start": 2314.66,
+   "end": 2318.74,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "короче басынан аяғына дейін оқып шықсаңдар басыңдар вообще чатышып қалады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0572",
+   "start": 2318.9,
+   "end": 2320.82,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Құдайдың қандай екенін вообще түсінбей қаласыңдар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0573",
+   "start": 2321.22,
+   "end": 2322.28,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Кім екенін түсінбей қаласың.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0574",
+   "start": 2323.04,
+   "end": 2324.48,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Бір жерінде басқа нәрсені айтып береді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0575",
+   "start": 2324.56,
+   "end": 2325.96,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Бір жерінде басқа нәрсені айтып береді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0576",
+   "start": 2326.8,
+   "end": 2327.46,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Короче, мұндай.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0577",
+   "start": 2329.74,
+   "end": 2335.08,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Осы үшін Құдайдың атын айтып, әмелер, христиандар тамашалап береді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0578",
+   "start": 2336.26,
+   "end": 2337.18,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Кітапта сондай өзі.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0579",
+   "start": 2338.18,
+   "end": 2340.44,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Алардың кітабында сондай представление қалдырады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0580",
+   "start": 2341.04,
+   "end": 2348.74,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Кітапты оқи берсең, қаза берсең, серьезный мұндай Құранда Алла Тағала осыншалық мұндай бір серьезный қайырлады да бізге.",
+   "low_confidence_words": [
+    {
+     "word": "бір",
+     "at": "00:39:07.280",
+     "logprob": -1.19
+    }
+   ]
+  },
+  {
+   "id": "s0581",
+   "start": 2349.24,
+   "end": 2351.76,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Алланың кім екенін Құранда чётко түсінесің.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0582",
+   "start": 2352.079,
+   "end": 2353.019,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Қаншалық олуы келеді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0583",
+   "start": 2353.959,
+   "end": 2356.5,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Ал кітапта сондай не серьезный бір өтінесің короче.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0584",
+   "start": 2358.34,
+   "end": 2359.3,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Осындай болып қалады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0585",
+   "start": 2359.48,
+   "end": 2362.84,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Мұндай тура месс емес, әрдемесінде басқа-басқа нәрсе беріледі.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0586",
+   "start": 2363.58,
+   "end": 2364.58,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Өзі өзгертіліп, сондай.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0587",
+   "start": 2366.0,
+   "end": 2368.4,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Таңбай қаласыңда короче кіммен сөйлесіп жатқанын түсінбей қаласың.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0588",
+   "start": 2368.78,
+   "end": 2370.6,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Осындай ауал қалып келеді негізі кітап.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0589",
+   "start": 2372.7,
+   "end": 2377.36,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Ана осы үшін бұлар мұндай христиандар дініне не серьезный муамеле қылады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0590",
+   "start": 2378.08,
+   "end": 2379.56,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Құдайға да не серьезный муамеле жасады.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0591",
+   "start": 2380.52,
+   "end": 2383.08,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Мысалы, мұсылмандар серьезный муамеле қыламыз ғой.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0592",
+   "start": 2383.56,
+   "end": 2387.3,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Мысалы, дінді түсінген, Құранды түсінген адамдар уже мұнда серьезный муамеле.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0593",
+   "start": 2387.36,
+   "end": 2389.6,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Ал бұларда алдай нәрсе жоғалып кетеді.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0594",
+   "start": 2391.24,
+   "end": 2392.78,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Бізде бар нәрсе бұлардың ішінде бар екен.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0595",
+   "start": 2393.34,
+   "end": 2394.76,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Бары бар, бары бар.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0596",
+   "start": 2395.08,
+   "end": 2396.4,
+   "chunk": "c07",
+   "asr_orthography": "kk",
+   "text": "Жетерлік.",
+   "low_confidence_words": [
+    {
+     "word": "Жетерлік.",
+     "at": "00:39:55.080",
+     "logprob": -1.12
+    }
+   ]
+  },
+  {
+   "id": "s0597",
+   "start": 2398.54,
+   "end": 2399.12,
+   "chunk": "c08",
+   "asr_orthography": "",
+   "text": "Эй, мындай да.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0598",
+   "start": 2399.92,
+   "end": 2404.14,
+   "chunk": "c08",
+   "asr_orthography": "",
+   "text": "Ошол Муса алейхиссаламга ээрчиген адамдар деле мусулман болгон.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0599",
+   "start": 2405.08,
+   "end": 2408.0,
+   "chunk": "c08",
+   "asr_orthography": "",
+   "text": "Дауд алейхиссаламды ээрчиген адамдар деле мусулман болгон.",
+   "low_confidence_words": []
+  },
+  {
+   "id": "s0600",
+   "start": 2408.68,
+   "end": 2409.6,
+   "chunk": "c08",
+   "asr_orthography": "",
+   "text": "Иса алейхиссаламды ээрчиген",
+   "low_confidence_words": []
+  }
+ ]
+}
